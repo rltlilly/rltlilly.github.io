@@ -2,673 +2,957 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Expertise | Rosetta Lilly</title>
-
-  <meta name="description"
-        content="Explore Rosetta Lilly's expertise in
-        program leadership, strategic planning,
-        curriculum development, team leadership,
-        instructional design, and learning technology.">
-
-  <style>
-    :root {
-      --green: #243b32;
-      --green-light: #365748;
-      --cream: #f8f6f0;
-      --gold: #bc9a66;
-      --text: #303530;
-      --muted: #626b62;
-      --border: #dedbd2;
-      --white: #ffffff;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background: var(--cream);
-      color: var(--text);
-      font-family: "Segoe UI", Arial, sans-serif;
-      line-height: 1.7;
-    }
-
-    a {
-      color: inherit;
-    }
-
-    a:focus-visible {
-      outline: 3px solid var(--gold);
-      outline-offset: 5px;
-    }
-
-    .container {
-      width: min(1160px, 88%);
-      margin: 0 auto;
-    }
-
-    .eyebrow {
-      color: #866940;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 2.2px;
-      text-transform: uppercase;
-    }
-
-    h1, h2, h3 {
-      margin-top: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-weight: normal;
-      line-height: 1.2;
-    }
-
-    /* NAVIGATION */
-
-    header {
-      background: var(--cream);
-      border-bottom: 1px solid var(--border);
-    }
-
-    nav {
-      min-height: 88px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 25px;
-    }
-
-    .logo {
-      font-family: Georgia, serif;
-      font-size: 25px;
-      color: var(--green);
-      text-decoration: none;
-      letter-spacing: -0.7px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 30px;
-    }
-
-    .nav-links a {
-      color: var(--green);
-      font-size: 13px;
-      font-weight: 600;
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: #8f6d39;
-    }
-
-    .nav-links .nav-contact {
-      background: var(--green);
-      color: white;
-      padding: 10px 20px;
-      border-radius: 3px;
-    }
-
-    .nav-links .nav-contact:hover {
-      background: var(--green-light);
-      color: white;
-    }
-
-    /* HERO */
-
-    .hero {
-      padding: 95px 0 105px;
-      overflow: hidden;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      align-items: center;
-      gap: 75px;
-    }
-
-    .hero h1 {
-      color: var(--green);
-      font-size: clamp(48px, 5.5vw, 78px);
-      letter-spacing: -2px;
-      margin: 25px 0;
-    }
-
-    .hero h1 em {
-      display: block;
-      font-weight: normal;
-      color: #897046;
-    }
-
-    .hero p {
-      max-width: 620px;
-      color: #535c55;
-      font-size: 17px;
-      line-height: 1.9;
-    }
-
-    .hero-link {
-      display: inline-block;
-      margin-top: 18px;
-      color: var(--green);
-      font-size: 14px;
-      font-weight: 700;
-      text-decoration: none;
-      padding-bottom: 5px;
-      border-bottom: 1px solid var(--gold);
-    }
-
-    /* HERO FEATURE */
-
-    .hero-feature {
-      background: var(--green);
-      color: white;
-      padding: 40px;
-      min-height: 420px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-feature::after {
-      content: "";
-      position: absolute;
-      width: 260px;
-      height: 260px;
-      border: 1px solid rgba(214,185,132,0.25);
-      border-radius: 50%;
-      right: -110px;
-      top: 85px;
-      pointer-events: none;
-    }
-
-    .feature-label {
-      color: #d6b984;
-      font-size: 11px;
-      letter-spacing: 2px;
-      font-weight: 700;
-      text-transform: uppercase;
-    }
-
-    .feature-statement {
-      position: relative;
-      z-index: 1;
-      font-family: Georgia, serif;
-      font-size: clamp(34px, 3.4vw, 46px);
-      line-height: 1.25;
-      letter-spacing: -1px;
-      color: #f5eee1;
-      max-width: 370px;
-    }
-
-    .feature-bottom {
-      border-top: 1px solid rgba(255,255,255,0.22);
-      padding-top: 22px;
-      color: #dce5dd;
-      font-size: 14px;
-    }
-
-    /* METRICS */
-
-    .metrics-section {
-      background: #eae7dd;
-      padding: 55px 0;
-    }
-
-    .metrics-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-    }
-
-    .metric {
-      padding: 15px 38px;
-      border-right: 1px solid #c8c5b9;
-    }
-
-    .metric:first-child {
-      padding-left: 0;
-    }
-
-    .metric:last-child {
-      border-right: none;
-    }
-
-    .metric-number {
-      display: block;
-      color: var(--green);
-      font-family: Georgia, serif;
-      font-size: clamp(56px, 6vw, 80px);
-      line-height: 1;
-      letter-spacing: -2px;
-    }
-
-    .metric-label {
-      display: block;
-      color: #505a52;
-      font-size: 14px;
-      margin-top: 15px;
-      max-width: 260px;
-    }
-
-    /* CORE CAPABILITIES */
-
-    .capabilities {
-      padding: 105px 0 115px;
-    }
-
-    .section-heading {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: end;
-      gap: 60px;
-      margin-bottom: 48px;
-    }
-
-    .section-heading h2 {
-      color: var(--green);
-      font-size: clamp(38px, 4.5vw, 56px);
-      letter-spacing: -1.5px;
-      margin: 16px 0 0;
-    }
-
-    .section-heading p {
-      color: #59635b;
-      font-size: 16px;
-      line-height: 1.85;
-      margin: 0;
-    }
-
-    .capability-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .capability-card {
-      background: white;
-      padding: 37px;
-      border: 1px solid #e5e1d8;
-      transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
-    }
-
-    .capability-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 30px rgba(36,59,50,0.08);
-    }
-
-    .capability-card.featured {
-      background: var(--green);
-      color: white;
-      border-color: var(--green);
-    }
-
-    .card-number {
-      display: block;
-      color: #927249;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      margin-bottom: 30px;
-    }
-
-    .capability-card.featured .card-number {
-      color: #d6b984;
-    }
-
-    .capability-card h3 {
-      color: var(--green);
-      font-size: clamp(25px, 2.5vw, 32px);
-      margin-bottom: 18px;
-      max-width: 420px;
-    }
-
-    .capability-card.featured h3 {
-      color: white;
-    }
-
-    .capability-card p {
-      color: #59635b;
-      font-size: 15px;
-      line-height: 1.85;
-      margin-bottom: 22px;
-    }
-
-    .capability-card.featured p {
-      color: #dce5dd;
-    }
-
-    .capability-card ul {
-      padding-left: 19px;
-      margin: 0;
-    }
-
-    .capability-card li {
-      color: #45534a;
-      font-size: 14px;
-      line-height: 1.7;
-      margin-bottom: 8px;
-    }
-
-    .capability-card.featured li {
-      color: #e5ece6;
-    }
-
-    /* TECHNOLOGY */
-
-    .technology-section {
-      background: #efede6;
-      padding: 100px 0 110px;
-    }
-
-    .technology-heading {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: end;
-      gap: 60px;
-      margin-bottom: 45px;
-    }
-
-    .technology-heading h2 {
-      color: var(--green);
-      font-size: clamp(38px, 4.5vw, 55px);
-      letter-spacing: -1px;
-      margin: 17px 0 0;
-    }
-
-    .technology-heading p {
-      color: #59635b;
-      font-size: 16px;
-      margin: 0;
-    }
-
-    .tech-list {
-      border-top: 1px solid #cfcbbf;
-    }
-
-    .tech-row {
-      display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
-      gap: 45px;
-      padding: 32px 0;
-      border-bottom: 1px solid #cfcbbf;
-      align-items: start;
-    }
-
-    .tech-row h3 {
-      color: var(--green);
-      font-size: 24px;
-      margin: 0;
-    }
-
-    .tech-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .tech-tag {
-      background: white;
-      padding: 9px 15px;
-      border: 1px solid #dedbd2;
-      font-size: 13px;
-      color: var(--green);
-      font-weight: 600;
-    }
-
-    /* CLOSING SECTION */
-
-    .closing-section {
-      padding: 95px 0 105px;
-    }
-
-    .closing-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 75px;
-      align-items: center;
-    }
-
-    .closing-section h2 {
-      color: var(--green);
-      font-size: clamp(37px, 4vw, 53px);
-      letter-spacing: -1px;
-      margin: 18px 0;
-    }
-
-    .closing-section p {
-      color: #535c55;
-      font-size: 16px;
-      line-height: 1.9;
-      margin: 0 0 25px;
-    }
-
-    .button {
-      display: inline-block;
-      background: var(--green);
-      color: white;
-      padding: 14px 24px;
-      text-decoration: none;
-      border-radius: 3px;
-      font-size: 14px;
-      font-weight: 700;
-      transition:
-        transform 0.2s ease,
-        background 0.2s ease;
-    }
-
-    .button:hover {
-      background: var(--green-light);
-      transform: translateY(-2px);
-    }
-
-    .closing-note {
-      border-left: 3px solid var(--gold);
-      padding: 18px 30px;
-      font-family: Georgia, serif;
-      font-size: clamp(24px, 2.5vw, 34px);
-      line-height: 1.4;
-      color: var(--green);
-    }
-
-    /* FOOTER */
-
-    footer {
-      background: var(--green);
-      color: white;
-      padding: 85px 0 30px;
-    }
-
-    .footer-main {
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-      gap: 40px;
-      padding-bottom: 60px;
-    }
-
-    footer .eyebrow {
-      color: #d6b984;
-    }
-
-    footer h2 {
-      font-size: clamp(38px, 5vw, 62px);
-      margin: 18px 0;
-      color: white;
-    }
-
-    footer p {
-      max-width: 600px;
-      color: #d8e2da;
-      font-size: 16px;
-    }
-
-    .footer-button {
-      display: inline-block;
-      background: var(--gold);
-      color: #1b2c24;
-      padding: 15px 27px;
-      border-radius: 3px;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .footer-button:hover {
-      background: #d5b784;
-    }
-
-    .footer-bottom {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 15px;
-      padding-top: 25px;
-      border-top: 1px solid rgba(255,255,255,0.22);
-      color: #c8d3cb;
-      font-size: 12px;
-    }
-
-    .footer-bottom a {
-      color: #d6b984;
-      text-decoration: none;
-    }
-
-    /* TABLET */
-
-    @media (max-width: 900px) {
-      .hero-grid {
-        gap: 35px;
-      }
-
-      .hero-feature {
-        padding: 30px;
-      }
-
-      .capability-card {
-        padding: 27px;
-      }
-
-      .closing-grid {
-        gap: 35px;
-      }
-    }
-
-    /* MOBILE */
-
-    @media (max-width: 700px) {
-      nav {
-        padding: 20px 0;
-        min-height: auto;
-        align-items: flex-start;
-      }
-
-      .nav-links {
-        gap: 14px;
-      }
-
-      .nav-links a {
-        font-size: 12px;
-      }
-
-      .nav-links .nav-contact {
-        padding: 7px 12px;
-      }
-
-      .hero {
-        padding: 60px 0 70px;
-      }
-
-      .hero-grid,
-      .section-heading,
-      .technology-heading,
-      .closing-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero h1 {
-        font-size: clamp(45px, 10vw, 62px);
-      }
-
-      .hero-feature {
-        min-height: 300px;
-      }
-
-      .metrics-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .metric,
-      .metric:first-child {
-        padding: 22px 0;
-        border-right: none;
-        border-bottom: 1px solid #c8c5b9;
-      }
-
-      .metric:last-child {
-        border-bottom: none;
-      }
-
-      .capabilities,
-      .technology-section,
-      .closing-section {
-        padding: 70px 0;
-      }
-
-      .capability-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .tech-row {
-        grid-template-columns: 1fr;
-        gap: 15px;
-      }
-
-      .closing-note {
-        margin-top: 15px;
-      }
-
-      .footer-main {
-        display: block;
-      }
-
-      .footer-button {
-        margin-top: 20px;
-      }
-
-      footer {
-        padding-top: 65px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      *,
-      *::before,
-      *::after {
-        transition: none !important;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Professional Expertise | Rosetta Lilly</title>
+
+<meta name="description"
+content="Rosetta Lilly's professional expertise in program leadership, curriculum development, learning and development, team leadership, academic operations, data analytics, process improvement, instructional design, and learning technology.">
+
+<style>
+
+:root {
+  --green: #243b32;
+  --green-light: #365748;
+  --cream: #f8f6f0;
+  --gold: #bc9a66;
+  --text: #303530;
+  --muted: #626b62;
+  --border: #dedbd2;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.75;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 5px;
+}
+
+.container {
+  width: min(1160px, 88%);
+  margin: 0 auto;
+}
+
+.eyebrow {
+  color: #866940;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+h2 {
+  color: var(--green);
+  font-size: clamp(35px, 4.5vw, 55px);
+  letter-spacing: -1px;
+}
+
+h3 {
+  color: var(--green);
+}
+
+p {
+  margin-top: 0;
+}
+
+/* NAVIGATION */
+
+header {
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
+}
+
+nav {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  color: var(--green);
+  text-decoration: none;
+  letter-spacing: -0.7px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #8f6d39;
+}
+
+.nav-links .nav-contact {
+  background: var(--green);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 3px;
+}
+
+.nav-links .nav-contact:hover {
+  background: var(--green-light);
+  color: white;
+}
+
+/* HERO */
+
+.hero {
+  padding: 95px 0 105px;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.hero h1 {
+  color: var(--green);
+  font-size: clamp(46px, 5.5vw, 78px);
+  letter-spacing: -2px;
+  margin: 25px 0;
+}
+
+.hero h1 em {
+  display: block;
+  font-weight: normal;
+  color: #897046;
+}
+
+.hero p {
+  max-width: 650px;
+  color: #535c55;
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 23px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--green);
+  color: white;
+  padding: 14px 24px;
+  text-decoration: none;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 700;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.button:hover {
+  background: var(--green-light);
+  transform: translateY(-2px);
+}
+
+.text-link {
+  display: inline-block;
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--gold);
+}
+
+.text-link:hover {
+  color: #866940;
+}
+
+/* HERO FEATURE */
+
+.hero-feature {
+  background: var(--green);
+  color: white;
+  padding: 40px;
+  min-height: 440px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-feature::after {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border: 1px solid rgba(214,185,132,0.25);
+  border-radius: 50%;
+  right: -110px;
+  top: 85px;
+  pointer-events: none;
+}
+
+.feature-label {
+  color: #d6b984;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.feature-statement {
+  position: relative;
+  z-index: 1;
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 3.5vw, 48px);
+  line-height: 1.25;
+  letter-spacing: -1px;
+  color: #f5eee1;
+  max-width: 380px;
+  margin: 35px 0;
+}
+
+.feature-bottom {
+  border-top: 1px solid rgba(255,255,255,0.22);
+  padding-top: 22px;
+  color: #dce5dd;
+  font-size: 14px;
+}
+
+/* LEADERSHIP METRICS */
+
+.metrics-section {
+  background: #eae7dd;
+  padding: 55px 0;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+}
+
+.metric {
+  padding: 15px 28px;
+  border-right: 1px solid #c8c5b9;
+}
+
+.metric:first-child {
+  padding-left: 0;
+}
+
+.metric:last-child {
+  border-right: none;
+}
+
+.metric-number {
+  display: block;
+  color: var(--green);
+  font-family: Georgia, serif;
+  font-size: clamp(43px, 5vw, 70px);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.metric-label {
+  display: block;
+  color: #505a52;
+  font-size: 14px;
+  margin-top: 15px;
+  max-width: 260px;
+}
+
+/* SHARED SECTION HEADINGS */
+
+.section-heading {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 60px;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  margin: 16px 0 0;
+}
+
+.section-heading p {
+  color: #59635b;
+  font-size: 16px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* CORE CAPABILITIES */
+
+.capabilities {
+  padding: 100px 0 110px;
+}
+
+.capability-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 24px;
+}
+
+.capability-card {
+  background: white;
+  padding: 35px;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.capability-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(36,59,50,0.08);
+}
+
+.capability-card.featured {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+  border-top: 3px solid var(--gold);
+}
+
+.card-number {
+  display: block;
+  color: #927249;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+.capability-card.featured .card-number {
+  color: #d6b984;
+}
+
+.capability-card h3 {
+  color: var(--green);
+  font-size: clamp(25px, 2.5vw, 32px);
+  margin-bottom: 18px;
+}
+
+.capability-card.featured h3 {
+  color: white;
+}
+
+.capability-card p {
+  color: #59635b;
+  font-size: 15px;
+  line-height: 1.85;
+  margin-bottom: 20px;
+}
+
+.capability-card.featured p {
+  color: #dce5dd;
+}
+
+.capability-card ul {
+  padding-left: 19px;
+  margin: 0 0 25px;
+}
+
+.capability-card li {
+  color: #45534a;
+  font-size: 14px;
+  line-height: 1.75;
+  margin-bottom: 8px;
+}
+
+.capability-card.featured li {
+  color: #e5ece6;
+}
+
+.evidence {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.evidence strong {
+  display: block;
+  color: #866940;
+  font-size: 11px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.evidence p {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.evidence a {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 4px;
+}
+
+.capability-card.featured .evidence {
+  border-color: rgba(255,255,255,0.25);
+}
+
+.capability-card.featured .evidence strong,
+.capability-card.featured .evidence a {
+  color: #e8d3aa;
+}
+
+/* LEADERSHIP RESULTS */
+
+.results-section {
+  padding: 85px 0;
+  background: var(--green);
+  color: white;
+}
+
+.results-section .eyebrow {
+  color: #d6b984;
+}
+
+.results-section h2 {
+  color: white;
+  margin: 18px 0 24px;
+}
+
+.results-intro {
+  max-width: 800px;
+  color: #dce5de;
+  line-height: 1.85;
+  margin-bottom: 35px;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 30px;
+}
+
+.result {
+  border-top: 2px solid var(--gold);
+  padding: 25px 15px 0 0;
+}
+
+.result strong {
+  display: block;
+  color: #e8d3aa;
+  font: clamp(45px, 5vw, 70px)/1.1 Georgia, serif;
+  margin-bottom: 20px;
+}
+
+.result h3 {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.result p {
+  color: #dce5de;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.results-note {
+  margin: 30px 0 0;
+  border-top: 1px solid rgba(255,255,255,0.22);
+  padding-top: 24px;
+  color: #dce5de;
+  font-size: 13px;
+}
+
+.results-link {
+  display: inline-block;
+  color: #e8d3aa;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 5px;
+  margin-top: 20px;
+}
+
+/* TECHNOLOGY */
+
+.technology-section {
+  background: #efede6;
+  padding: 100px 0 110px;
+}
+
+.technology-heading {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 60px;
+  margin-bottom: 45px;
+}
+
+.technology-heading h2 {
+  margin: 17px 0 0;
+}
+
+.technology-heading p {
+  color: #59635b;
+  font-size: 16px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+.tech-list {
+  border-top: 1px solid #cfcbbf;
+}
+
+.tech-row {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 45px;
+  padding: 32px 0;
+  border-bottom: 1px solid #cfcbbf;
+  align-items: start;
+}
+
+.tech-row h3 {
+  color: var(--green);
+  font-size: 25px;
+  margin: 0 0 13px;
+}
+
+.tech-description {
+  color: #59635b;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tech-tag {
+  background: white;
+  padding: 9px 15px;
+  border: 1px solid #dedbd2;
+  font-size: 13px;
+  color: var(--green);
+  font-weight: 600;
+}
+
+.tech-note {
+  margin-top: 28px;
+  color: #59635b;
+  font-size: 13px;
+}
+
+/* EDUCATION */
+
+.education-section {
+  padding: 95px 0;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 22px;
+}
+
+.education-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  padding: 32px;
+}
+
+.education-card h3 {
+  font-size: 27px;
+  margin: 20px 0 15px;
+}
+
+.education-card p {
+  color: #59635b;
+  font-size: 15px;
+  margin: 0;
+}
+
+.degree-label {
+  color: #866940;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.certification-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 22px;
+  margin-top: 24px;
+}
+
+.certification-card {
+  background: #e8e2d6;
+  border-left: 3px solid var(--gold);
+  padding: 28px;
+}
+
+.certification-card h3 {
+  font-size: 24px;
+  margin: 15px 0 10px;
+}
+
+.certification-card p {
+  color: #59635b;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* COMMUNITY LEADERSHIP */
+
+.community-section {
+  background: #efede6;
+  padding: 95px 0;
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 24px;
+}
+
+.community-card {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+}
+
+.community-card h3 {
+  font-size: 30px;
+  margin: 20px 0 18px;
+}
+
+.community-card p {
+  color: #59635b;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.community-card ul {
+  color: #59635b;
+  font-size: 14px;
+  line-height: 1.85;
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+
+.community-card li {
+  margin-bottom: 8px;
+}
+
+.community-card .text-link {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* CLOSING SECTION */
+
+.closing-section {
+  padding: 95px 0 105px;
+}
+
+.closing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.closing-section h2 {
+  margin: 18px 0;
+}
+
+.closing-section p {
+  color: #535c55;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 0 25px;
+}
+
+.closing-note {
+  border-left: 3px solid var(--gold);
+  padding: 18px 30px;
+  font-family: Georgia, serif;
+  font-size: clamp(24px, 2.5vw, 34px);
+  line-height: 1.4;
+  color: var(--green);
+}
+
+.closing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  margin-top: 30px;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--green);
+  color: white;
+  padding: 85px 0 30px;
+}
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 40px;
+  padding-bottom: 60px;
+}
+
+footer .eyebrow {
+  color: #d6b984;
+}
+
+footer h2 {
+  font-size: clamp(38px, 5vw, 62px);
+  margin: 18px 0;
+  color: white;
+}
+
+footer p {
+  max-width: 600px;
+  color: #d8e2da;
+  font-size: 16px;
+}
+
+.footer-button {
+  display: inline-block;
+  background: var(--gold);
+  color: #1b2c24;
+  padding: 15px 27px;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.footer-button:hover {
+  background: #d5b784;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255,255,255,0.22);
+  color: #c8d3cb;
+  font-size: 12px;
+}
+
+.footer-bottom a {
+  color: #d6b984;
+  text-decoration: none;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+  .hero-grid,
+  .closing-grid,
+  .section-heading,
+  .technology-heading {
+    gap: 35px;
+  }
+
+  .hero-feature {
+    padding: 30px;
+  }
+
+  .capability-card {
+    padding: 27px;
+  }
+
+  .metrics-grid,
+  .education-grid {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+
+  .metric,
+  .metric:first-child {
+    padding: 22px 15px;
+    border-right: none;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+  nav {
+    padding: 20px 0;
+    min-height: auto;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .nav-links .nav-contact {
+    padding: 7px 12px;
+  }
+
+  .hero {
+    padding: 60px 0 70px;
+  }
+
+  .hero-grid,
+  .section-heading,
+  .technology-heading,
+  .closing-grid,
+  .education-grid,
+  .certification-grid,
+  .community-grid,
+  .results-grid,
+  .capability-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: clamp(43px, 10vw, 60px);
+  }
+
+  .hero-feature {
+    min-height: 310px;
+    padding: 28px;
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 20px;
+  }
+
+  .metric,
+  .metric:first-child {
+    padding: 20px 0;
+    border-bottom: 1px solid #c8c5b9;
+  }
+
+  .capabilities,
+  .technology-section,
+  .closing-section,
+  .results-section,
+  .education-section,
+  .community-section {
+    padding: 65px 0;
+  }
+
+  .tech-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .closing-note {
+    margin-top: 15px;
+  }
+
+  .footer-main {
+    display: block;
+  }
+
+  .footer-button {
+    margin-top: 20px;
+  }
+
+  footer {
+    padding-top: 65px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+
+}
+
+</style>
 </head>
 
 <body>
@@ -676,6 +960,7 @@
 <!-- NAVIGATION -->
 
 <header>
+
   <nav class="container">
 
     <a href="index.html" class="logo">
@@ -683,17 +968,28 @@
     </a>
 
     <div class="nav-links">
+
       <a href="index.html">Home</a>
+
       <a href="about.html">About</a>
+
       <a href="portfolio.html">Portfolio</a>
-      <a href="expertise.html" class="active"
-         aria-current="page">Expertise</a>
-      <a href="contact.html" class="nav-contact">
+
+      <a href="expertise.html"
+         class="active"
+         aria-current="page">
+        Expertise
+      </a>
+
+      <a href="contact.html"
+         class="nav-contact">
         Contact
       </a>
+
     </div>
 
   </nav>
+
 </header>
 
 <main>
@@ -701,12 +997,14 @@
 <!-- HERO -->
 
 <section class="hero">
+
   <div class="container hero-grid">
 
     <div>
 
       <div class="eyebrow">
-        Leadership | Strategy | Learning Innovation
+        Leadership | Curriculum | Operations |
+        Learning &amp; Development
       </div>
 
       <h1>
@@ -716,285 +1014,924 @@
       </h1>
 
       <p>
-        I bring together program leadership,
-        strategic planning, team development,
-        curriculum expertise, and learning
-        technology to build effective programs,
-        improve processes, and support
-        organizational goals.
+        My professional background combines
+        more than 15 years of experience
+        in education, technology,
+        instructional design, and
+        program development.
       </p>
 
-      <a class="hero-link" href="#capabilities">
-        Explore My Capabilities &rarr;
-      </a>
+      <p>
+        As Program Director, I developed
+        curriculum, launched academic programs,
+        led faculty teams, managed academic
+        operations, and took responsibility
+        for student retention and
+        academic performance.
+      </p>
+
+      <p>
+        My experience includes identifying
+        challenges through data analysis,
+        developing processes to address
+        those challenges, and working
+        across departments to improve
+        the student experience.
+      </p>
+
+      <div class="hero-actions">
+
+        <a class="button"
+           href="#capabilities">
+
+          Explore My Capabilities &rarr;
+
+        </a>
+
+        <a class="text-link"
+           href="#technology">
+
+          View Technical Skills
+
+        </a>
+
+      </div>
 
     </div>
 
     <div class="hero-feature">
 
       <div class="feature-label">
-        Leadership &amp; Learning
+        Leadership Supported by Experience
       </div>
 
       <div class="feature-statement">
-        From strategy
-        to execution,
-        with a focus
-        on results.
+        Developing programs.
+        Leading people.
+        Solving problems.
+        Improving outcomes.
       </div>
 
       <div class="feature-bottom">
-        Program Development |
-        Team Leadership |
-        Learning Innovation
+        Program Leadership |
+        Curriculum Development |
+        Learning Technology |
+        Analytics |
+        Operational Improvement
       </div>
 
     </div>
 
   </div>
+
 </section>
 
 <!-- LEADERSHIP METRICS -->
 
 <section class="metrics-section">
+
   <div class="container metrics-grid">
 
     <div class="metric">
-      <span class="metric-number">04</span>
+
+      <span class="metric-number">15+</span>
+
       <span class="metric-label">
-        Online degree and certificate
-        programs developed and launched
+        Years of experience in
+        education and technology
       </span>
+
     </div>
 
     <div class="metric">
-      <span class="metric-number">17</span>
+
+      <span class="metric-number">04</span>
+
       <span class="metric-label">
-        Faculty supervised
+        Online academic programs developed
+        and launched within five months
+      </span>
+
+    </div>
+
+    <div class="metric">
+
+      <span class="metric-number">18</span>
+
+      <span class="metric-label">
+        Faculty members supervised
         and supported
       </span>
+
     </div>
 
     <div class="metric">
-      <span class="metric-number">150</span>
+
+      <span class="metric-number">~130</span>
+
       <span class="metric-label">
-        Students under program
-        oversight at peak enrollment
+        Students supported through
+        academic and program operations
       </span>
+
     </div>
 
   </div>
+
 </section>
 
-<!-- CORE CAPABILITIES -->
+<!-- CORE LEADERSHIP CAPABILITIES -->
 
-<section class="capabilities" id="capabilities">
+<section class="capabilities"
+         id="capabilities">
+
   <div class="container">
 
     <div class="section-heading">
 
       <div>
+
         <div class="eyebrow">
-          Core Capabilities / 01 - 06
+          01 / Professional Capabilities
         </div>
 
         <h2>
-          Where I bring
-          value.
+          Where I bring value.
         </h2>
+
       </div>
 
       <p>
-        My experience spans the strategic,
-        operational, and instructional
-        aspects of program leadership
-        and development.
+        These capabilities reflect the
+        responsibilities I have held,
+        the initiatives I have developed,
+        and the work I have performed
+        throughout my professional career.
       </p>
 
     </div>
 
     <div class="capability-grid">
 
-      <!-- 01: PROGRAM DEVELOPMENT -->
+      <!-- 01 PROGRAM DEVELOPMENT -->
 
       <article class="capability-card featured">
 
         <span class="card-number">
-          01 / PROGRAM DEVELOPMENT
+          01 / Program Development
         </span>
 
         <h3>
-          Program Development &amp; Launch
+          Program Development &amp; Implementation
         </h3>
 
         <p>
-          Leading programs from initial concept
-          through implementation, launch,
-          ongoing management, and improvement.
+          Developed curriculum and led
+          the launch of online academic
+          programs, coordinating the
+          people, resources, and processes
+          required for implementation.
         </p>
 
         <ul>
+
           <li>Program strategy and planning</li>
-          <li>End-to-end program development</li>
-          <li>Launch planning and implementation</li>
-          <li>Program operations and evaluation</li>
-          <li>Continuous program improvement</li>
+
+          <li>Program development and launch</li>
+
+          <li>Implementation planning</li>
+
+          <li>Resource and staffing coordination</li>
+
+          <li>Ongoing program management</li>
+
+          <li>Program evaluation and improvement</li>
+
         </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Developed and launched four
+            online certificate and associate
+            degree programs in UX/UI Design
+            and Graphic Design within five months.
+          </p>
+
+          <a href="program-development.html">
+            Explore Program Development &rarr;
+          </a>
+
+        </div>
 
       </article>
 
-      <!-- 02: STRATEGIC MANAGEMENT -->
+      <!-- 02 CURRICULUM LEADERSHIP -->
 
       <article class="capability-card">
 
         <span class="card-number">
-          02 / STRATEGY &amp; OPERATIONS
+          02 / Curriculum Leadership
         </span>
 
         <h3>
-          Strategic Planning &amp;
-          Program Management
+          Curriculum Development &amp; Learning Strategy
         </h3>
 
         <p>
-          Connecting organizational priorities
-          with practical plans, coordinated
-          implementation, and measurable outcomes.
+          Developed curriculum at both the
+          program and course levels, connecting
+          learning objectives, instructional
+          content, assessments, and
+          workforce expectations.
         </p>
 
         <ul>
-          <li>Strategic initiative leadership</li>
-          <li>Cross-functional project coordination</li>
-          <li>Operational planning and execution</li>
-          <li>Stakeholder communication</li>
-          <li>Process improvement</li>
-        </ul>
 
-      </article>
+          <li>Curriculum development</li>
 
-      <!-- 03: TEAM LEADERSHIP -->
+          <li>Curriculum mapping and sequencing</li>
 
-      <article class="capability-card">
+          <li>Program and course learning outcomes</li>
 
-        <span class="card-number">
-          03 / PEOPLE LEADERSHIP
-        </span>
+          <li>Assessment alignment and development</li>
 
-        <h3>
-          Team Leadership &amp; Development
-        </h3>
-
-        <p>
-          Building, supporting, and guiding
-          teams to deliver consistent
-          performance and quality.
-        </p>
-
-        <ul>
-          <li>Faculty recruitment and onboarding</li>
-          <li>Team supervision and performance feedback</li>
-          <li>Professional development and coaching</li>
-          <li>Collaboration across departments</li>
-          <li>Change management and implementation</li>
-        </ul>
-
-      </article>
-
-      <!-- 04: CURRICULUM -->
-
-      <article class="capability-card">
-
-        <span class="card-number">
-          04 / CURRICULUM STRATEGY
-        </span>
-
-        <h3>
-          Curriculum &amp; Learning Strategy
-        </h3>
-
-        <p>
-          Developing learning programs
-          that align instructional outcomes
-          with industry expectations
-          and practical application.
-        </p>
-
-        <ul>
-          <li>Curriculum architecture and sequencing</li>
-          <li>Program learning outcomes assessment</li>
-          <li>Programmatic reviews</li>
           <li>Project-based learning</li>
-          <li>Quality and accessibility standards</li>
+
+          <li>Industry and workforce alignment</li>
+
         </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Developed curriculum structures
+            and outcomes matrices and led
+            curriculum improvements emphasizing
+            practical projects and professional
+            portfolio development.
+          </p>
+
+          <a href="program-development.html#curriculum">
+            View Curriculum Development Work &rarr;
+          </a>
+
+        </div>
 
       </article>
 
-      <!-- 05: ANALYTICS -->
+      <!-- 03 PEOPLE LEADERSHIP -->
 
       <article class="capability-card">
 
         <span class="card-number">
-          05 / ANALYTICS &amp; IMPROVEMENT
+          03 / People Leadership
         </span>
 
         <h3>
-          Performance Analytics &amp; Improvement
+          Team Leadership &amp; Professional Development
         </h3>
 
         <p>
-          Using data and stakeholder feedback
-          to guide decisions, identify challenges,
-          and improve program outcomes.
+          Built and supported faculty teams
+          responsible for delivering
+          online academic programs.
         </p>
 
         <ul>
-          <li>Learning analytics and reporting</li>
-          <li>Performance monitoring</li>
-          <li>Retention and intervention strategies</li>
-          <li>Data-informed decision-making</li>
-          <li>Program evaluation</li>
+
+          <li>Faculty recruitment and selection</li>
+
+          <li>Employee and faculty onboarding</li>
+
+          <li>Training and professional development</li>
+
+          <li>Coaching and performance feedback</li>
+
+          <li>Faculty supervision and evaluation</li>
+
+          <li>Team communication and collaboration</li>
+
         </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Supervised 18 faculty members,
+            providing training, coaching,
+            performance feedback, and support
+            related to instructional delivery
+            and student success.
+          </p>
+
+        </div>
 
       </article>
 
-      <!-- 06: INSTRUCTIONAL DESIGN -->
+      <!-- 04 OPERATIONS -->
+
+      <article class="capability-card">
+
+        <span class="card-number">
+          04 / Strategy &amp; Operations
+        </span>
+
+        <h3>
+          Academic Operations &amp; Program Management
+        </h3>
+
+        <p>
+          Managed the operational responsibilities
+          associated with delivering and
+          maintaining online academic programs.
+        </p>
+
+        <ul>
+
+          <li>Academic and operational planning</li>
+
+          <li>Faculty staffing and assignments</li>
+
+          <li>Course scheduling</li>
+
+          <li>Resource coordination</li>
+
+          <li>Cross-functional communication</li>
+
+          <li>Implementation and change management</li>
+
+        </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Managed academic operations
+            supporting approximately 130
+            students while coordinating
+            faculty, curriculum, course
+            delivery, and student support.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 05 DATA ANALYTICS -->
 
       <article class="capability-card featured">
 
         <span class="card-number">
-          06 / INSTRUCTIONAL DESIGN
+          05 / Data Analytics
         </span>
 
         <h3>
-          Instructional Design &amp;
-          Learning Technology
+          Performance Analysis &amp; Decision Making
         </h3>
 
         <p>
-          Combining hands-on instructional
-          design experience with learning
-          technology to develop engaging,
-          accessible, and effective learning.
+          Used learning analytics and
+          academic performance information
+          to identify potential risks,
+          evaluate student needs,
+          and guide operational decisions.
         </p>
 
         <ul>
-          <li>Instructional design and course development</li>
-          <li>Digital learning experiences</li>
-          <li>LMS implementation and administration</li>
-          <li>Interactive learning content</li>
-          <li>Universal Design for Learning</li>
+
+          <li>Learning analytics</li>
+
+          <li>Data analysis and reporting</li>
+
+          <li>Performance monitoring</li>
+
+          <li>Trend identification</li>
+
+          <li>Risk identification</li>
+
+          <li>Data-informed decision making</li>
+
         </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Analyzed data from students
+            entering the Launch Pad course
+            to identify potential withdrawals
+            and developed an early intervention
+            process to assist those students.
+          </p>
+
+          <a href="student-success.html#launch-pad">
+            Explore Launch Pad Analytics &rarr;
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 06 PROCESS IMPROVEMENT -->
+
+      <article class="capability-card">
+
+        <span class="card-number">
+          06 / Operational Improvement
+        </span>
+
+        <h3>
+          Process Development &amp; Improvement
+        </h3>
+
+        <p>
+          Identified challenges affecting
+          students and program operations
+          and worked with the appropriate
+          departments to develop
+          practical solutions.
+        </p>
+
+        <ul>
+
+          <li>Problem identification and analysis</li>
+
+          <li>Process development</li>
+
+          <li>Workflow improvement</li>
+
+          <li>Cross-functional collaboration</li>
+
+          <li>Implementation of new processes</li>
+
+          <li>Continuous improvement</li>
+
+        </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Worked with Admissions and IT
+            to improve the laptop and
+            technology readiness process,
+            contributing to an approximate
+            95% reduction in technology-related
+            late cancellations.
+          </p>
+
+          <a href="student-success.html#technology-readiness">
+            Explore Process Improvement &rarr;
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 07 STUDENT RETENTION -->
+
+      <article class="capability-card">
+
+        <span class="card-number">
+          07 / Performance &amp; Retention
+        </span>
+
+        <h3>
+          Student Retention &amp; Academic Performance
+        </h3>
+
+        <p>
+          Held responsibility for student
+          retention, academic performance,
+          and developing processes
+          to improve the student experience.
+        </p>
+
+        <ul>
+
+          <li>Student retention management</li>
+
+          <li>Early intervention strategies</li>
+
+          <li>Academic performance monitoring</li>
+
+          <li>Student engagement analysis</li>
+
+          <li>Collaborative support processes</li>
+
+          <li>Academic progress evaluation</li>
+
+        </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Developed support processes involving
+            faculty, student success coaches,
+            and tutors that contributed to
+            approximately 85% retention and
+            maintained the proportion of students
+            below SAP standards at less than 3%.
+          </p>
+
+          <a href="student-success.html">
+            Explore Student Success Initiatives &rarr;
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 08 INSTRUCTIONAL DESIGN -->
+
+      <article class="capability-card featured">
+
+        <span class="card-number">
+          08 / Instructional Design
+        </span>
+
+        <h3>
+          Instructional Design &amp; Learning Development
+        </h3>
+
+        <p>
+          Developed complete online courses,
+          interactive learning materials,
+          instructional videos, assignments,
+          assessments, and digital
+          learning environments.
+        </p>
+
+        <ul>
+
+          <li>Online course development</li>
+
+          <li>Self-paced learning experiences</li>
+
+          <li>Learning experience design</li>
+
+          <li>Interactive eLearning development</li>
+
+          <li>Assessment and rubric development</li>
+
+          <li>Learning management systems</li>
+
+          <li>SCORM publishing and integration</li>
+
+        </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Developed complete Canvas courses
+            and interactive Articulate Rise
+            modules that can be explored
+            directly through this portfolio.
+          </p>
+
+          <a href="inclusive-design.html">
+            Explore Instructional Design Samples &rarr;
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 09 WORKFORCE DEVELOPMENT -->
+
+      <article class="capability-card">
+
+        <span class="card-number">
+          09 / Workforce Preparation
+        </span>
+
+        <h3>
+          Workforce Development &amp; Career Readiness
+        </h3>
+
+        <p>
+          Developed learning experiences
+          that connected academic knowledge
+          and technical skills with
+          professional expectations.
+        </p>
+
+        <ul>
+
+          <li>Career preparation</li>
+
+          <li>Industry-aligned curriculum</li>
+
+          <li>Professional portfolio development</li>
+
+          <li>Applied and experiential learning</li>
+
+          <li>Resume and interview preparation</li>
+
+          <li>Employer and community engagement</li>
+
+        </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Created Designing Change Together,
+            connecting students with nonprofit
+            organizations and providing
+            opportunities to work on
+            real client website projects.
+          </p>
+
+          <a href="designing-change.html">
+            Explore Workforce Preparation Initiative &rarr;
+          </a>
+
+        </div>
+
+      </article>
+
+      <!-- 10 PROJECT MANAGEMENT -->
+
+      <article class="capability-card">
+
+        <span class="card-number">
+          10 / Project Management
+        </span>
+
+        <h3>
+          Project Management &amp; Strategic Initiatives
+        </h3>
+
+        <p>
+          Coordinated academic development,
+          operational improvements,
+          community initiatives, and
+          projects involving multiple
+          stakeholders.
+        </p>
+
+        <ul>
+
+          <li>Project planning and coordination</li>
+
+          <li>Timeline and resource management</li>
+
+          <li>Stakeholder communication</li>
+
+          <li>Cross-functional implementation</li>
+
+          <li>Vendor and partner coordination</li>
+
+          <li>Event planning and budget coordination</li>
+
+        </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Led academic program launches,
+            coordinated student success initiatives,
+            and co-chaired community fundraising
+            events involving sponsors, vendors,
+            volunteers, and event logistics.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 11 QUALITY ASSURANCE -->
+
+      <article class="capability-card">
+
+        <span class="card-number">
+          11 / Learning Quality
+        </span>
+
+        <h3>
+          Quality Assurance, Assessment &amp; Accessibility
+        </h3>
+
+        <p>
+          Evaluated curriculum, instructional
+          alignment, program performance,
+          and learning experiences to
+          identify opportunities for improvement.
+        </p>
+
+        <ul>
+
+          <li>Program Learning Outcomes Assessment Plans</li>
+
+          <li>Performance benchmarks and evaluation</li>
+
+          <li>Curriculum and program reviews</li>
+
+          <li>Accreditation documentation support</li>
+
+          <li>Universal Design for Learning</li>
+
+          <li>ADA and accessibility practices</li>
+
+          <li>Quality Matters principles</li>
+
+          <li>Regular and Substantive Interaction</li>
+
+        </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Developed program assessment plans,
+            reviewed curriculum and learning
+            outcomes, and supported instructional
+            quality and accessibility throughout
+            online academic programs.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 12 TECHNOLOGY AND INNOVATION -->
+
+      <article class="capability-card">
+
+        <span class="card-number">
+          12 / Technology &amp; Innovation
+        </span>
+
+        <h3>
+          Technology Integration &amp; Digital Innovation
+        </h3>
+
+        <p>
+          Applied technology to support
+          curriculum development, learning
+          delivery, communication, program
+          operations, and workflow improvements.
+        </p>
+
+        <ul>
+
+          <li>Learning technology integration</li>
+
+          <li>Canvas customization</li>
+
+          <li>Digital content development</li>
+
+          <li>Website development and management</li>
+
+          <li>AI-assisted content development</li>
+
+          <li>Technology-supported process improvement</li>
+
+        </ul>
+
+        <div class="evidence">
+
+          <strong>Experience in Practice</strong>
+
+          <p>
+            Developed digital learning resources,
+            customized Canvas environments,
+            incorporated AI-assisted multimedia,
+            and created an AI-supported
+            course development guide.
+          </p>
+
+        </div>
 
       </article>
 
     </div>
 
   </div>
+
 </section>
 
-<!-- TECHNOLOGY -->
+<!-- MEASURABLE LEADERSHIP OUTCOMES -->
 
-<section class="technology-section">
+<section class="results-section">
+
+  <div class="container">
+
+    <div class="eyebrow">
+      02 / Leadership Outcomes
+    </div>
+
+    <h2>
+      Connecting capabilities
+      with actual results.
+    </h2>
+
+    <p class="results-intro">
+      These outcomes reflect my experience
+      using analytics, developing operational
+      processes, and coordinating student
+      support across academic programs
+      and university departments.
+    </p>
+
+    <div class="results-grid">
+
+      <article class="result">
+
+        <strong>~95%</strong>
+
+        <h3>
+          Reduction in Technology-Related
+          Late Cancellations
+        </h3>
+
+        <p>
+          Improved the laptop and technology
+          readiness process in collaboration
+          with Admissions and IT to address
+          barriers affecting incoming students.
+        </p>
+
+      </article>
+
+      <article class="result">
+
+        <strong>~85%</strong>
+
+        <h3>
+          Student Retention
+        </h3>
+
+        <p>
+          Developed and supported student
+          retention initiatives, early
+          intervention processes, and
+          coordinated academic support.
+        </p>
+
+      </article>
+
+      <article class="result">
+
+        <strong>&lt;3%</strong>
+
+        <h3>
+          Students Below SAP Standards
+        </h3>
+
+        <p>
+          Collaborated with faculty,
+          coaches, and tutors to support
+          students experiencing academic
+          difficulties and monitor progress.
+        </p>
+
+      </article>
+
+    </div>
+
+    <p class="results-note">
+      Figures reflect approximate program
+      outcomes associated with the respective
+      initiatives and reporting periods.
+      Retention and academic progress
+      measures reflect combined student
+      support efforts.
+    </p>
+
+    <a class="results-link"
+       href="student-success.html">
+
+      Explore the Work Behind These Results &rarr;
+
+    </a>
+
+  </div>
+
+</section>
+
+<!-- TECHNOLOGY AND PROFESSIONAL TOOLS -->
+
+<section class="technology-section"
+         id="technology">
 
   <div class="container">
 
@@ -1003,7 +1940,7 @@
       <div>
 
         <div class="eyebrow">
-          Tools &amp; Technology
+          03 / Professional Technology &amp; Tools
         </div>
 
         <h2>
@@ -1014,63 +1951,614 @@
       </div>
 
       <p>
-        I use technology to support
-        program operations, learning
-        development, collaboration,
-        and data-informed decisions.
+        My technical experience supports
+        the work I perform as a leader,
+        curriculum developer, educator,
+        instructional designer, and
+        project coordinator.
       </p>
 
     </div>
 
     <div class="tech-list">
 
-      <!-- LMS -->
+      <!-- LEARNING MANAGEMENT SYSTEMS -->
 
       <div class="tech-row">
 
-        <h3>Learning Management Systems</h3>
+        <div>
+
+          <h3>
+            Learning Management Systems
+          </h3>
+
+          <p class="tech-description">
+            Course development, organization,
+            instructional delivery, learner
+            support, and course-level management.
+          </p>
+
+        </div>
 
         <div class="tech-tags">
+
           <span class="tech-tag">Canvas</span>
+
           <span class="tech-tag">Blackboard</span>
+
           <span class="tech-tag">Brightspace (D2L)</span>
+
           <span class="tech-tag">Moodle</span>
+
+          <span class="tech-tag">Canvas Course Management</span>
+
+          <span class="tech-tag">LMS Content Integration</span>
+
         </div>
 
       </div>
 
-      <!-- CONTENT DEVELOPMENT -->
+      <!-- ELEARNING AUTHORING -->
 
       <div class="tech-row">
 
-        <h3>Learning &amp; Content Development</h3>
+        <div>
+
+          <h3>
+            eLearning Authoring &amp; Development
+          </h3>
+
+          <p class="tech-description">
+            Development of interactive
+            learning materials, self-paced
+            courses, instructional content,
+            and software training.
+          </p>
+
+        </div>
 
         <div class="tech-tags">
+
           <span class="tech-tag">Articulate 360</span>
-          <span class="tech-tag">Storyline</span>
-          <span class="tech-tag">Rise</span>
-          <span class="tech-tag">Camtasia</span>
-          <span class="tech-tag">Adobe Creative Cloud</span>
-          <span class="tech-tag">Figma</span>
-          <span class="tech-tag">Synthesia</span>
+
+          <span class="tech-tag">Storyline 360</span>
+
+          <span class="tech-tag">Rise 360</span>
+
+          <span class="tech-tag">Adobe Captivate</span>
+
+          <span class="tech-tag">SCORM</span>
+
+          <span class="tech-tag">Interactive eLearning</span>
+
+          <span class="tech-tag">Digital Course Development</span>
+
         </div>
 
       </div>
 
-      <!-- ANALYTICS -->
+      <!-- LEARNING EXPERIENCE DESIGN -->
 
       <div class="tech-row">
 
-        <h3>Analytics &amp; Collaboration</h3>
+        <div>
+
+          <h3>
+            Learning Experience &amp; Interface Design
+          </h3>
+
+          <p class="tech-description">
+            Customized learning environments,
+            organized course interfaces,
+            navigation, visual communication,
+            and learner-centered design.
+          </p>
+
+        </div>
 
         <div class="tech-tags">
-          <span class="tech-tag">Power BI</span>
-          <span class="tech-tag">Salesforce</span>
-          <span class="tech-tag">Microsoft Teams</span>
-          <span class="tech-tag">Zoom</span>
+
+          <span class="tech-tag">Cidi Labs</span>
+
+          <span class="tech-tag">HTML</span>
+
+          <span class="tech-tag">CSS</span>
+
+          <span class="tech-tag">Figma</span>
+
+          <span class="tech-tag">UX/UI Design</span>
+
+          <span class="tech-tag">Canvas Customization</span>
+
+          <span class="tech-tag">Visual Communication</span>
+
         </div>
 
       </div>
+
+      <!-- ADOBE APPLICATIONS -->
+
+      <div class="tech-row">
+
+        <div>
+
+          <h3>
+            Graphic Design &amp; Creative Applications
+          </h3>
+
+          <p class="tech-description">
+            Visual learning resources,
+            promotional materials,
+            digital graphics, interface
+            design, and multimedia content.
+          </p>
+
+        </div>
+
+        <div class="tech-tags">
+
+          <span class="tech-tag">Adobe Creative Cloud</span>
+
+          <span class="tech-tag">Adobe Photoshop</span>
+
+          <span class="tech-tag">Adobe Illustrator</span>
+
+          <span class="tech-tag">Adobe InDesign</span>
+
+          <span class="tech-tag">Adobe Premiere Pro</span>
+
+          <span class="tech-tag">Adobe After Effects</span>
+
+          <span class="tech-tag">Adobe Animate</span>
+
+          <span class="tech-tag">Figma</span>
+
+        </div>
+
+      </div>
+
+      <!-- MULTIMEDIA -->
+
+      <div class="tech-row">
+
+        <div>
+
+          <h3>
+            Multimedia &amp; Video Development
+          </h3>
+
+          <p class="tech-description">
+            Instructional video development,
+            screen recordings, multimedia
+            presentations, and digital
+            learning resources.
+          </p>
+
+        </div>
+
+        <div class="tech-tags">
+
+          <span class="tech-tag">Camtasia</span>
+
+          <span class="tech-tag">Synthesia</span>
+
+          <span class="tech-tag">Screencast-O-Matic</span>
+
+          <span class="tech-tag">Adobe Premiere Pro</span>
+
+          <span class="tech-tag">Adobe After Effects</span>
+
+          <span class="tech-tag">Bongo</span>
+
+        </div>
+
+      </div>
+
+      <!-- DATA ANALYTICS -->
+
+      <div class="tech-row">
+
+        <div>
+
+          <h3>
+            Data Analytics &amp; Performance Reporting
+          </h3>
+
+          <p class="tech-description">
+            Student performance monitoring,
+            retention analysis, trend
+            identification, and reporting
+            to support program decisions.
+          </p>
+
+        </div>
+
+        <div class="tech-tags">
+
+          <span class="tech-tag">Power BI</span>
+
+          <span class="tech-tag">Microsoft Excel</span>
+
+          <span class="tech-tag">Canvas Analytics</span>
+
+          <span class="tech-tag">Data Visualization</span>
+
+          <span class="tech-tag">Learning Analytics</span>
+
+          <span class="tech-tag">Performance Reporting</span>
+
+          <span class="tech-tag">Retention Analysis</span>
+
+        </div>
+
+      </div>
+
+      <!-- PROJECT MANAGEMENT -->
+
+      <div class="tech-row">
+
+        <div>
+
+          <h3>
+            Project Management &amp; Collaboration
+          </h3>
+
+          <p class="tech-description">
+            Project coordination, task tracking,
+            shared documentation, virtual
+            collaboration, and communication
+            across departments.
+          </p>
+
+        </div>
+
+        <div class="tech-tags">
+
+          <span class="tech-tag">Wrike</span>
+
+          <span class="tech-tag">SharePoint</span>
+
+          <span class="tech-tag">Microsoft Teams</span>
+
+          <span class="tech-tag">Zoom</span>
+
+          <span class="tech-tag">Project Coordination</span>
+
+          <span class="tech-tag">Resource Planning</span>
+
+        </div>
+
+      </div>
+
+      <!-- ADMINISTRATIVE SYSTEMS -->
+
+      <div class="tech-row">
+
+        <div>
+
+          <h3>
+            Administrative &amp; Business Systems
+          </h3>
+
+          <p class="tech-description">
+            Experience using business systems
+            in support of administrative
+            responsibilities, management
+            workflows, and program operations.
+          </p>
+
+        </div>
+
+        <div class="tech-tags">
+
+          <span class="tech-tag">Salesforce</span>
+
+          <span class="tech-tag">Workday</span>
+
+          <span class="tech-tag">Manager-Level Workflows</span>
+
+          <span class="tech-tag">Administrative Reporting</span>
+
+          <span class="tech-tag">Business Processes</span>
+
+        </div>
+
+      </div>
+
+      <!-- MICROSOFT APPLICATIONS -->
+
+      <div class="tech-row">
+
+        <div>
+
+          <h3>
+            Productivity &amp; Business Communication
+          </h3>
+
+          <p class="tech-description">
+            Documentation, reporting,
+            presentations, professional
+            communication, and collaborative
+            project work.
+          </p>
+
+        </div>
+
+        <div class="tech-tags">
+
+          <span class="tech-tag">Microsoft 365</span>
+
+          <span class="tech-tag">Microsoft Word</span>
+
+          <span class="tech-tag">Microsoft Excel</span>
+
+          <span class="tech-tag">Microsoft PowerPoint</span>
+
+          <span class="tech-tag">Microsoft Outlook</span>
+
+          <span class="tech-tag">Microsoft Teams</span>
+
+          <span class="tech-tag">SharePoint</span>
+
+        </div>
+
+      </div>
+
+      <!-- WEBSITE DEVELOPMENT -->
+
+      <div class="tech-row">
+
+        <div>
+
+          <h3>
+            Website Development &amp; Digital Platforms
+          </h3>
+
+          <p class="tech-description">
+            Website development,
+            content management,
+            digital communications,
+            online fundraising,
+            and website publishing.
+          </p>
+
+        </div>
+
+        <div class="tech-tags">
+
+          <span class="tech-tag">WordPress</span>
+
+          <span class="tech-tag">Divi</span>
+
+          <span class="tech-tag">WooCommerce</span>
+
+          <span class="tech-tag">HTML</span>
+
+          <span class="tech-tag">CSS</span>
+
+          <span class="tech-tag">GitHub Pages</span>
+
+          <span class="tech-tag">Netlify</span>
+
+          <span class="tech-tag">Website Content Management</span>
+
+        </div>
+
+      </div>
+
+      <!-- ARTIFICIAL INTELLIGENCE -->
+
+      <div class="tech-row">
+
+        <div>
+
+          <h3>
+            Artificial Intelligence &amp; Emerging Technology
+          </h3>
+
+          <p class="tech-description">
+            AI-assisted instructional content,
+            course development guidance,
+            multimedia production,
+            research support,
+            and workflow improvement.
+          </p>
+
+        </div>
+
+        <div class="tech-tags">
+
+          <span class="tech-tag">ChatGPT</span>
+
+          <span class="tech-tag">Claude</span>
+
+          <span class="tech-tag">Adobe AI</span>
+
+          <span class="tech-tag">Synthesia</span>
+
+          <span class="tech-tag">Generative AI</span>
+
+          <span class="tech-tag">AI-Assisted Content Development</span>
+
+          <span class="tech-tag">AI-Assisted Workflow Improvement</span>
+
+        </div>
+
+      </div>
+
+      <!-- QUALITY AND ACCESSIBILITY -->
+
+      <div class="tech-row">
+
+        <div>
+
+          <h3>
+            Learning Standards &amp; Accessibility
+          </h3>
+
+          <p class="tech-description">
+            Practices and standards supporting
+            instructional quality, accessibility,
+            assessment, and online
+            learning delivery.
+          </p>
+
+        </div>
+
+        <div class="tech-tags">
+
+          <span class="tech-tag">Universal Design for Learning</span>
+
+          <span class="tech-tag">ADA Accessibility</span>
+
+          <span class="tech-tag">WCAG 2.1</span>
+
+          <span class="tech-tag">Quality Matters Principles</span>
+
+          <span class="tech-tag">SCORM</span>
+
+          <span class="tech-tag">Regular and Substantive Interaction</span>
+
+          <span class="tech-tag">Curriculum Alignment</span>
+
+          <span class="tech-tag">Program Assessment</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <p class="tech-note">
+      The tools listed reflect professional,
+      instructional, and project-based experience
+      throughout my career. Experience varies
+      by platform and application.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- EDUCATION AND PROFESSIONAL DEVELOPMENT -->
+
+<section class="education-section"
+         id="education">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div>
+
+        <div class="eyebrow">
+          04 / Education &amp; Professional Development
+        </div>
+
+        <h2>
+          The academic foundation
+          behind my experience.
+        </h2>
+
+      </div>
+
+      <p>
+        My educational background combines
+        instructional design, visual communication,
+        and information technology, supporting
+        both my leadership responsibilities
+        and hands-on development work.
+      </p>
+
+    </div>
+
+    <div class="education-grid">
+
+      <article class="education-card">
+
+        <span class="degree-label">
+          Master of Science
+        </span>
+
+        <h3>
+          Instructional Design &amp; Technology
+        </h3>
+
+        <p>
+          Drexel University
+        </p>
+
+      </article>
+
+      <article class="education-card">
+
+        <span class="degree-label">
+          Master of Arts
+        </span>
+
+        <h3>
+          Visual Communication
+        </h3>
+
+        <p>
+          Liberty University
+        </p>
+
+      </article>
+
+      <article class="education-card">
+
+        <span class="degree-label">
+          Bachelor of Science
+        </span>
+
+        <h3>
+          Information Technology
+        </h3>
+
+        <p>
+          Central Pennsylvania College
+        </p>
+
+      </article>
+
+    </div>
+
+    <div class="certification-grid">
+
+      <article class="certification-card">
+
+        <div class="eyebrow">
+          IBM / Professional Development
+        </div>
+
+        <h3>
+          Generative AI Essentials
+        </h3>
+
+        <p>
+          Artificial intelligence and
+          generative AI foundations.
+        </p>
+
+      </article>
+
+      <article class="certification-card">
+
+        <div class="eyebrow">
+          IBM / Professional Development
+        </div>
+
+        <h3>
+          Artificial Intelligence Essentials V2
+        </h3>
+
+        <p>
+          Foundational knowledge of
+          artificial intelligence.
+        </p>
+
+      </article>
 
     </div>
 
@@ -1078,7 +2566,141 @@
 
 </section>
 
-<!-- CONNECTING STRATEGY AND EXECUTION -->
+<!-- COMMUNITY LEADERSHIP -->
+
+<section class="community-section">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div>
+
+        <div class="eyebrow">
+          05 / Leadership Beyond Higher Education
+        </div>
+
+        <h2>
+          Applying my skills
+          in the community.
+        </h2>
+
+      </div>
+
+      <p>
+        My community involvement provides
+        additional opportunities to apply
+        project management, leadership,
+        technology, visual communication,
+        and organizational skills.
+      </p>
+
+    </div>
+
+    <div class="community-grid">
+
+      <!-- BISHOP MCDEVITT GALA -->
+
+      <article class="community-card">
+
+        <div class="eyebrow">
+          Event Leadership &amp; Project Management
+        </div>
+
+        <h3>
+          Bishop McDevitt Gala
+        </h3>
+
+        <p>
+          As Co-Chair, I help lead the planning
+          and coordination of an annual
+          fundraising event attended by
+          approximately 450 guests.
+        </p>
+
+        <p>
+          This experience allows me to apply
+          my leadership and project management
+          skills outside an academic environment.
+        </p>
+
+        <ul>
+
+          <li>Event planning and implementation</li>
+
+          <li>Budget coordination</li>
+
+          <li>Vendor and sponsor relationships</li>
+
+          <li>Volunteer coordination</li>
+
+          <li>Stakeholder communication</li>
+
+          <li>Fundraising and event logistics</li>
+
+        </ul>
+
+      </article>
+
+      <!-- DUCKS UNLIMITED -->
+
+      <article class="community-card">
+
+        <div class="eyebrow">
+          Digital Communications &amp; Technology
+        </div>
+
+        <h3>
+          Lancaster Ducks Unlimited
+        </h3>
+
+        <p>
+          I develop and maintain the chapter
+          website, create promotional materials,
+          and support digital communications
+          and online fundraising initiatives.
+        </p>
+
+        <p>
+          My work combines website development,
+          visual communication, technology,
+          and practical organizational support.
+        </p>
+
+        <ul>
+
+          <li>WordPress website development</li>
+
+          <li>Divi website customization</li>
+
+          <li>WooCommerce setup and management</li>
+
+          <li>Online fundraising resources</li>
+
+          <li>Promotional and marketing materials</li>
+
+          <li>Website maintenance and updates</li>
+
+        </ul>
+
+        <a class="text-link"
+           href="https://lancasterdu.com/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          Visit Chapter Website &rarr;
+
+        </a>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONNECTING LEADERSHIP AND EXPERIENCE -->
 
 <section class="closing-section">
 
@@ -1087,34 +2709,66 @@
     <div>
 
       <div class="eyebrow">
-        Leadership In Practice
+        What I Bring to an Organization
       </div>
 
       <h2>
-        Connecting strategy
-        with meaningful work.
+        Leadership informed
+        by hands-on experience.
       </h2>
 
       <p>
-        My background combines strategic
-        program management, curriculum
-        leadership, team development,
-        and instructional technology
-        to support meaningful
-        organizational outcomes.
+        My career has given me the opportunity
+        to develop programs, create curriculum,
+        lead teams, manage operations,
+        analyze performance, and develop
+        processes to address challenges.
       </p>
 
-      <a class="button" href="portfolio.html">
-        Explore My Work &rarr;
-      </a>
+      <p>
+        I understand the importance of planning
+        and implementation, but I also understand
+        the work that must take place behind
+        the scenes to support successful programs
+        and learning experiences.
+      </p>
+
+      <p>
+        I welcome opportunities to apply
+        this experience in program leadership,
+        learning and development,
+        curriculum development,
+        instructional design,
+        workforce development,
+        and operational improvement.
+      </p>
+
+      <div class="closing-actions">
+
+        <a class="button"
+           href="portfolio.html">
+
+          Explore My Work &rarr;
+
+        </a>
+
+        <a class="text-link"
+           href="contact.html">
+
+          Connect With Me
+
+        </a>
+
+      </div>
 
     </div>
 
     <div class="closing-note">
-      I bring both the leadership
-      perspective and the hands-on
-      experience needed to turn
-      ideas into working programs.
+      I bring the leadership experience
+      to guide an initiative, the analytical
+      skills to understand the challenges,
+      and the technical experience
+      to contribute to its implementation.
     </div>
 
   </div>
@@ -1125,7 +2779,7 @@
 
 <!-- FOOTER -->
 
-<footer id="contact">
+<footer>
 
   <div class="container">
 
@@ -1138,20 +2792,26 @@
         </div>
 
         <h2>
-          Let's connect.
+          Connect with me.
         </h2>
 
         <p>
-          Interested in connecting about
-          program leadership, learning and
-          development, or opportunities
-          to work together?
+          I welcome conversations about
+          program leadership,
+          curriculum development,
+          learning and development,
+          instructional technology,
+          and opportunities to improve
+          organizational and learner experiences.
         </p>
 
       </div>
 
-      <a class="footer-button" href="contact.html">
+      <a class="footer-button"
+         href="contact.html">
+
         Get in Touch &rarr;
+
       </a>
 
     </div>
