@@ -8,9 +8,10 @@
 <title>Designing Change Together | Rosetta Lilly</title>
 
 <meta name="description"
-content="Designing Change Together, a community-based learning initiative led by Rosetta Lilly connecting students and nonprofit organizations through real-world website projects and career preparation.">
+content="A leadership case study featuring Designing Change Together, an initiative developed by Rosetta Lilly connecting curriculum development, nonprofit partnerships, experiential learning, and workforce preparation.">
 
 <style>
+
 :root {
   --green: #243b32;
   --green-light: #365748;
@@ -19,11 +20,16 @@ content="Designing Change Together, a community-based learning initiative led by
   --text: #303530;
   --muted: #626b62;
   --border: #dedbd2;
+  --white: #ffffff;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -33,7 +39,9 @@ body {
   line-height: 1.75;
 }
 
-a { color: inherit; }
+a {
+  color: inherit;
+}
 
 a:focus-visible {
   outline: 3px solid var(--gold);
@@ -66,9 +74,13 @@ h2 {
   letter-spacing: -1px;
 }
 
-h3 { color: var(--green); }
+h3 {
+  color: var(--green);
+}
 
-p { margin-top: 0; }
+p {
+  margin-top: 0;
+}
 
 /* NAVIGATION */
 
@@ -87,8 +99,7 @@ nav {
 
 .logo {
   color: var(--green);
-  font-family: Georgia, serif;
-  font-size: 25px;
+  font: 25px Georgia, serif;
   letter-spacing: -0.7px;
   text-decoration: none;
 }
@@ -102,9 +113,9 @@ nav {
 
 .nav-links a {
   color: var(--green);
-  text-decoration: none;
   font-size: 13px;
   font-weight: 600;
+  text-decoration: none;
 }
 
 .nav-links a:hover,
@@ -127,7 +138,7 @@ nav {
 /* HERO */
 
 .hero {
-  padding: 90px 0 105px;
+  padding: 90px 0 100px;
   overflow: hidden;
 }
 
@@ -140,7 +151,7 @@ nav {
 
 .hero h1 {
   color: var(--green);
-  font-size: clamp(51px, 5.9vw, 82px);
+  font-size: clamp(48px, 5.9vw, 82px);
   letter-spacing: -2px;
   margin: 23px 0 27px;
 }
@@ -151,12 +162,27 @@ nav {
   font-weight: normal;
 }
 
+.project-context {
+  color: #866940;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
 .hero-description {
   color: #535c55;
   font-size: 17px;
   line-height: 1.9;
   max-width: 620px;
-  margin-bottom: 30px;
+  margin-bottom: 24px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  align-items: center;
+  margin-top: 30px;
 }
 
 .hero-button {
@@ -175,6 +201,20 @@ nav {
 
 .hero-button:hover {
   background: var(--green-light);
+}
+
+.text-link {
+  display: inline-block;
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 5px;
+}
+
+.text-link:hover {
+  color: #866940;
 }
 
 /* HERO FEATURE */
@@ -221,6 +261,28 @@ nav {
   line-height: 1.18;
   max-width: 325px;
   color: #f8f6f0;
+  margin: 30px 0;
+}
+
+.feature-metric {
+  position: relative;
+  z-index: 1;
+  border-top: 1px solid rgba(255,255,255,0.25);
+  padding-top: 24px;
+  margin-bottom: 25px;
+}
+
+.feature-metric strong {
+  display: block;
+  font: 55px/1 Georgia, serif;
+  color: #e8d3aa;
+}
+
+.feature-metric span {
+  display: block;
+  color: #dce5de;
+  font-size: 14px;
+  margin-top: 12px;
 }
 
 .feature-footer {
@@ -230,6 +292,27 @@ nav {
   padding-top: 20px;
   color: #d8e2da;
   font-size: 13px;
+}
+
+/* SHARED SECTIONS */
+
+.section-heading {
+  max-width: 820px;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  margin: 18px 0 22px;
+}
+
+.section-heading p {
+  color: #535c55;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.section-action {
+  margin-top: 32px;
 }
 
 /* PROJECT OVERVIEW */
@@ -279,7 +362,7 @@ nav {
 }
 
 .challenge-intro {
-  max-width: 780px;
+  max-width: 820px;
   color: #535c55;
   font-size: 17px;
   line-height: 1.9;
@@ -322,7 +405,7 @@ nav {
 /* LEADERSHIP */
 
 .leadership-section {
-  padding: 100px 0;
+  padding: 95px 0;
 }
 
 .leadership-grid {
@@ -350,7 +433,7 @@ nav {
   display: grid;
   grid-template-columns: 44px 1fr;
   gap: 14px;
-  padding: 18px 0;
+  padding: 22px 0;
   border-bottom: 1px solid var(--border);
 }
 
@@ -360,18 +443,24 @@ nav {
   font-weight: 700;
 }
 
-.responsibility p {
-  margin: 0;
-  font-size: 15px;
-  color: var(--green);
+.responsibility h3 {
+  font-size: 23px;
+  margin-bottom: 9px;
 }
 
-/* PROCESS TIMELINE */
+.responsibility p {
+  margin: 0;
+  font-size: 14px;
+  color: #59635b;
+  line-height: 1.85;
+}
+
+/* STUDENT EXPERIENCE */
 
 .process-section {
   background: var(--green);
   color: white;
-  padding: 100px 0 110px;
+  padding: 95px 0;
 }
 
 .process-section .eyebrow {
@@ -384,7 +473,7 @@ nav {
 }
 
 .process-intro {
-  max-width: 750px;
+  max-width: 800px;
   color: #dce5de;
   font-size: 16px;
   line-height: 1.9;
@@ -393,8 +482,8 @@ nav {
 
 .process-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
 }
 
 .process-step {
@@ -412,7 +501,7 @@ nav {
 
 .process-step h3 {
   color: white;
-  font-size: 23px;
+  font-size: 25px;
   line-height: 1.3;
   margin-bottom: 16px;
 }
@@ -423,10 +512,41 @@ nav {
   line-height: 1.85;
 }
 
+/* CURRICULUM CONNECTION */
+
+.curriculum-section {
+  padding: 95px 0;
+  background: #efede6;
+}
+
+.curriculum-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.curriculum-card {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 30px;
+}
+
+.curriculum-card h3 {
+  font-size: 26px;
+  margin: 18px 0 15px;
+}
+
+.curriculum-card p {
+  font-size: 14px;
+  color: #59635b;
+  line-height: 1.85;
+  margin: 0;
+}
+
 /* COMMUNITY PROJECTS */
 
 .projects-section {
-  padding: 110px 0;
+  padding: 100px 0;
 }
 
 .projects-heading {
@@ -540,6 +660,18 @@ nav {
   margin-bottom: 17px;
 }
 
+.project-body ul {
+  font-size: 14px;
+  line-height: 1.85;
+  color: #59635b;
+  padding-left: 20px;
+  margin: 0 0 20px;
+}
+
+.project-body li {
+  margin-bottom: 8px;
+}
+
 .project-link {
   display: inline-block;
   margin-top: auto;
@@ -565,7 +697,7 @@ nav {
 
 .recognition-section {
   background: #efede6;
-  padding: 100px 0;
+  padding: 95px 0;
 }
 
 .recognition-layout {
@@ -635,7 +767,7 @@ nav {
 /* RESULTS */
 
 .results-section {
-  padding: 105px 0 110px;
+  padding: 95px 0;
 }
 
 .results-section h2 {
@@ -643,7 +775,7 @@ nav {
 }
 
 .results-intro {
-  max-width: 750px;
+  max-width: 800px;
   color: #535c55;
   margin-bottom: 37px;
   font-size: 16px;
@@ -671,7 +803,7 @@ nav {
 
 .result-card h3 {
   font-size: 26px;
-  margin: 30px 0 16px;
+  margin: 25px 0 16px;
 }
 
 .result-card p {
@@ -704,6 +836,85 @@ nav {
   margin: 0;
 }
 
+/* PROFESSIONAL CAPABILITIES */
+
+.capabilities-section {
+  background: #efede6;
+  padding: 85px 0;
+}
+
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.capability-card {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 28px;
+}
+
+.capability-card h3 {
+  font-size: 24px;
+  margin-bottom: 13px;
+}
+
+.capability-card p {
+  color: #59635b;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* RELATED PROJECTS */
+
+.related-section {
+  padding: 85px 0;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.related-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border: 1px solid var(--border);
+  padding: 30px;
+  text-decoration: none;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.related-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(36,59,50,0.1);
+}
+
+.related-card h3 {
+  font-size: 28px;
+  margin: 20px 0 15px;
+}
+
+.related-card p {
+  color: #59635b;
+  font-size: 14px;
+  line-height: 1.85;
+  margin-bottom: 25px;
+}
+
+.related-link {
+  margin-top: auto;
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 700;
+}
+
 .back-link {
   display: inline-block;
   color: var(--green);
@@ -731,7 +942,9 @@ footer {
   padding-bottom: 55px;
 }
 
-footer .eyebrow { color: #d6b984; }
+footer .eyebrow {
+  color: #d6b984;
+}
 
 footer h2 {
   color: white;
@@ -741,7 +954,6 @@ footer h2 {
 
 footer p {
   color: #d8e2da;
-  font-size: 16px;
   max-width: 570px;
 }
 
@@ -752,8 +964,8 @@ footer p {
   padding: 15px 27px;
   border-radius: 3px;
   text-decoration: none;
-  font-weight: 700;
   font-size: 14px;
+  font-weight: 700;
   white-space: nowrap;
 }
 
@@ -777,9 +989,10 @@ footer p {
   text-decoration: none;
 }
 
-/* RESPONSIVE */
+/* TABLET */
 
 @media (max-width: 900px) {
+
   .hero-grid,
   .section-split,
   .leadership-grid,
@@ -788,11 +1001,15 @@ footer p {
   }
 
   .process-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0,1fr));
   }
+
 }
 
+/* MOBILE */
+
 @media (max-width: 700px) {
+
   nav {
     padding: 20px 0;
     min-height: auto;
@@ -815,26 +1032,37 @@ footer p {
     padding: 60px 0 70px;
   }
 
+  .hero h1 {
+    font-size: clamp(44px, 11vw, 60px);
+  }
+
   .hero-grid,
   .section-split,
   .leadership-grid,
   .projects-heading,
-  .recognition-layout {
+  .recognition-layout,
+  .curriculum-grid,
+  .capabilities-grid,
+  .related-grid {
     grid-template-columns: 1fr;
   }
 
   .hero-feature {
     min-height: 300px;
+    padding: 28px;
   }
 
   .overview-section,
   .challenge-section,
   .leadership-section,
   .process-section,
+  .curriculum-section,
   .projects-section,
   .recognition-section,
-  .results-section {
-    padding: 70px 0;
+  .results-section,
+  .capabilities-section,
+  .related-section {
+    padding: 65px 0;
   }
 
   .challenge-grid,
@@ -856,17 +1084,23 @@ footer p {
   footer {
     padding-top: 60px;
   }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+
+  html {
+    scroll-behavior: auto;
+  }
 
   *,
   *::before,
   *::after {
     transition: none !important;
   }
+
 }
+
 </style>
 </head>
 
@@ -875,6 +1109,7 @@ footer p {
 <!-- NAVIGATION -->
 
 <header>
+
   <nav class="container">
 
     <a class="logo" href="index.html">
@@ -882,16 +1117,25 @@ footer p {
     </a>
 
     <div class="nav-links">
+
       <a href="index.html">Home</a>
+
       <a href="about.html">About</a>
-      <a href="portfolio.html"
-         class="active">Portfolio</a>
+
+      <a href="portfolio.html" class="active">
+        Portfolio
+      </a>
+
       <a href="expertise.html">Expertise</a>
-      <a href="contact.html"
-         class="nav-contact">Contact</a>
+
+      <a href="contact.html" class="nav-contact">
+        Contact
+      </a>
+
     </div>
 
   </nav>
+
 </header>
 
 <main>
@@ -899,12 +1143,13 @@ footer p {
 <!-- HERO -->
 
 <section class="hero">
+
   <div class="container hero-grid">
 
     <div>
 
       <div class="eyebrow">
-        Leadership / Experiential Learning
+        Leadership Case Study / Workforce Preparation
       </div>
 
       <h1>
@@ -912,19 +1157,44 @@ footer p {
         <em>Change Together.</em>
       </h1>
 
+      <div class="project-context">
+        Bryan University | Program Director
+      </div>
+
       <p class="hero-description">
-        Connecting students with nonprofit
-        organizations through real-world
-        design projects, professional
-        experiences, and meaningful
+        I developed and led Designing Change
+        Together to give UX/UI Design and
+        Graphic Design students opportunities
+        to work with real nonprofit clients
+        before entering the workforce.
+      </p>
+
+      <p class="hero-description">
+        The initiative connected curriculum,
+        resume preparation, professional
+        interviews, client communication,
+        website development, and portfolio
+        preparation through real-world
         community partnerships.
       </p>
 
-      <a class="hero-button"
-         href="#community-projects">
-        Explore the Projects
-        <span aria-hidden="true">&rarr;</span>
-      </a>
+      <div class="hero-actions">
+
+        <a class="hero-button"
+           href="#community-projects">
+
+          Explore the Projects &rarr;
+
+        </a>
+
+        <a class="text-link"
+           href="#leadership">
+
+          My Leadership Role
+
+        </a>
+
+      </div>
 
     </div>
 
@@ -940,15 +1210,27 @@ footer p {
         Real experience.
       </div>
 
+      <div class="feature-metric">
+
+        <strong>02</strong>
+
+        <span>
+          Completed nonprofit website projects
+        </span>
+
+      </div>
+
       <div class="feature-footer">
-        Program Leadership |
-        Career Readiness |
-        Community Engagement
+        Initiative Development |
+        Curriculum Leadership |
+        Workforce Preparation |
+        Community Partnerships
       </div>
 
     </div>
 
   </div>
+
 </section>
 
 <!-- PROJECT OVERVIEW -->
@@ -964,9 +1246,8 @@ footer p {
       </div>
 
       <h2>
-        Connecting learning
-        with real-world
-        opportunity.
+        Creating opportunities
+        beyond the classroom.
       </h2>
 
     </div>
@@ -974,38 +1255,45 @@ footer p {
     <div class="section-copy">
 
       <p>
-        Designing Change Together was
-        a community-focused initiative
-        I developed and led to connect
-        students with nonprofit organizations
-        through meaningful design projects.
+        As Program Director, I wanted students
+        to graduate with more than academic
+        knowledge and technical design skills.
+        I wanted them to have experience
+        communicating with clients, presenting
+        their ideas, responding to feedback,
+        and completing projects they could
+        discuss with potential employers.
       </p>
 
       <p>
-        Students had the opportunity to work
-        with actual organizations to design
-        and build websites that addressed
-        their needs. These projects allowed
-        students to apply classroom knowledge,
-        collaborate with clients, and create
-        professional portfolio pieces.
+        I developed Designing Change Together
+        to connect students with nonprofit
+        organizations that could benefit from
+        their design and development skills.
       </p>
 
       <p>
-        The experience also included
-        professional preparation. Students
-        submitted resumes and participated
-        in interviews, giving them
-        opportunities to practice skills
-        they would need when entering
-        the design industry.
+        The initiative gave students an
+        opportunity to apply what they had
+        learned throughout their programs
+        while experiencing the professional
+        expectations associated with
+        real client projects.
+      </p>
+
+      <p>
+        Students prepared resumes, participated
+        in interviews, presented website
+        proposals, and had opportunities
+        to develop work for their
+        professional portfolios.
       </p>
 
       <div class="section-note">
-        The goal was to help students
-        build more than technical skills.
-        I wanted them to gain experience
-        they could carry into their careers.
+        I wanted students to have actual
+        professional experiences they could
+        carry with them when entering
+        the workforce.
       </div>
 
     </div>
@@ -1014,30 +1302,28 @@ footer p {
 
 </section>
 
-<!-- CHALLENGE -->
+<!-- THE CHALLENGE -->
 
 <section class="challenge-section">
 
   <div class="container">
 
     <div class="eyebrow">
-      02 / The Challenge
+      02 / Identifying the Opportunity
     </div>
 
     <h2>
-      Moving beyond
-      classroom assignments.
+      Preparing students for more
+      than academic assignments.
     </h2>
 
     <p class="challenge-intro">
-      Students often complete academic
-      assignments without experiencing
-      what it means to work with an
-      actual client. I wanted to
-      create an opportunity that
-      connected technical learning,
-      professional preparation,
-      and community needs.
+      Developing technical skills was an
+      important part of the curriculum,
+      but students also needed opportunities
+      to understand professional expectations
+      and demonstrate their abilities
+      outside hypothetical classroom projects.
     </p>
 
     <div class="challenge-grid">
@@ -1045,15 +1331,18 @@ footer p {
       <article class="challenge-card">
 
         <span class="number">
-          01 / PROFESSIONAL SKILLS
+          01 / PROFESSIONAL PREPARATION
         </span>
 
-        <h3>Career Preparation</h3>
+        <h3>
+          Preparing for Employment
+        </h3>
 
         <p>
-          Students needed opportunities
-          to practice resume preparation,
-          interviewing, and communicating
+          Students needed opportunities to
+          practice resume preparation,
+          interviewing, presenting their
+          qualifications, and communicating
           professionally.
         </p>
 
@@ -1062,17 +1351,20 @@ footer p {
       <article class="challenge-card">
 
         <span class="number">
-          02 / PRACTICAL EXPERIENCE
+          02 / APPLIED LEARNING
         </span>
 
-        <h3>Authentic Projects</h3>
+        <h3>
+          Working With Real Clients
+        </h3>
 
         <p>
           Students needed experience
-          understanding real client
-          expectations and applying
-          design skills beyond
-          hypothetical assignments.
+          understanding client expectations,
+          presenting design proposals,
+          responding to feedback, and
+          applying their technical skills
+          to actual organizational needs.
         </p>
 
       </article>
@@ -1080,17 +1372,19 @@ footer p {
       <article class="challenge-card">
 
         <span class="number">
-          03 / COMMUNITY IMPACT
+          03 / COMMUNITY PARTNERSHIPS
         </span>
 
-        <h3>Nonprofit Support</h3>
+        <h3>
+          Supporting Nonprofit Organizations
+        </h3>
 
         <p>
-          Nonprofit organizations
-          could benefit from student
-          design talent and assistance
-          strengthening their
-          online presence.
+          Nonprofit organizations could
+          benefit from student design
+          talent and assistance developing
+          or improving their websites
+          and online presence.
         </p>
 
       </article>
@@ -1101,37 +1395,48 @@ footer p {
 
 </section>
 
-<!-- LEADERSHIP -->
+<!-- LEADERSHIP ROLE -->
 
-<section class="leadership-section">
+<section class="leadership-section" id="leadership">
 
   <div class="container leadership-grid">
 
     <div>
 
       <div class="eyebrow">
-        03 / My Leadership Role
+        03 / My Leadership Contribution
       </div>
 
       <h2>
-        Building the
-        partnership.
-        Guiding the work.
+        Taking an idea
+        and developing
+        an initiative.
       </h2>
 
       <p>
-        I developed and led Designing
-        Change Together to connect
-        curriculum, community engagement,
-        and career preparation.
+        Designing Change Together was
+        an initiative I developed and led
+        to connect academic learning
+        with professional practice
+        and community needs.
       </p>
 
       <p>
-        My role focused on creating the
-        initiative, connecting students
-        and organizations, and supporting
-        the professional learning
-        experience.
+        My responsibilities involved
+        establishing the purpose of
+        the initiative, developing
+        relationships with nonprofit
+        organizations, connecting students
+        with clients, and supporting
+        the professional learning experience.
+      </p>
+
+      <p>
+        The websites were developed by
+        students. My role was to create
+        and support the initiative that
+        made those professional experiences
+        possible.
       </p>
 
     </div>
@@ -1139,56 +1444,135 @@ footer p {
     <div class="responsibility-list">
 
       <div class="responsibility">
+
         <span>01</span>
-        <p>
-          Established the initiative
-          and its educational purpose.
-        </p>
+
+        <div>
+
+          <h3>
+            Initiative Development
+          </h3>
+
+          <p>
+            Established the initiative and
+            its educational purpose,
+            connecting curriculum development
+            with workforce preparation
+            and community engagement.
+          </p>
+
+        </div>
+
       </div>
 
       <div class="responsibility">
+
         <span>02</span>
-        <p>
-          Connected students with nonprofit
-          organizations through authentic
-          design opportunities.
-        </p>
+
+        <div>
+
+          <h3>
+            Community Partnership Development
+          </h3>
+
+          <p>
+            Connected students with nonprofit
+            organizations that needed website
+            design and development support.
+          </p>
+
+        </div>
+
       </div>
 
       <div class="responsibility">
+
         <span>03</span>
-        <p>
-          Integrated resume preparation
-          and professional interviews
-          into the student experience.
-        </p>
+
+        <div>
+
+          <h3>
+            Career Preparation
+          </h3>
+
+          <p>
+            Incorporated resume preparation
+            and professional interviews
+            into the experience to help
+            students practice skills
+            needed when seeking employment.
+          </p>
+
+        </div>
+
       </div>
 
       <div class="responsibility">
+
         <span>04</span>
-        <p>
-          Aligned client-based projects
-          with curriculum objectives
-          and practical skill development.
-        </p>
+
+        <div>
+
+          <h3>
+            Curriculum Alignment
+          </h3>
+
+          <p>
+            Connected client-based projects
+            with curriculum objectives
+            and opportunities for students
+            to apply the technical skills
+            developed throughout their programs.
+          </p>
+
+        </div>
+
       </div>
 
       <div class="responsibility">
+
         <span>05</span>
-        <p>
-          Supported student collaboration
-          with clients and professional
-          expectations.
-        </p>
+
+        <div>
+
+          <h3>
+            Client &amp; Student Coordination
+          </h3>
+
+          <p>
+            Facilitated communication
+            and meetings between students
+            and nonprofit partners,
+            including opportunities for
+            students to present website
+            proposals.
+          </p>
+
+        </div>
+
       </div>
 
       <div class="responsibility">
+
         <span>06</span>
-        <p>
-          Emphasized completed projects
-          students could showcase
-          in their portfolios.
-        </p>
+
+        <div>
+
+          <h3>
+            Professional Portfolio Development
+          </h3>
+
+          <p>
+            Emphasized the importance
+            of completed client projects
+            that students could use
+            to demonstrate their skills
+            and discuss their experience
+            with potential employers.
+          </p>
+
+        </div>
+
       </div>
 
     </div>
@@ -1204,20 +1588,21 @@ footer p {
   <div class="container">
 
     <div class="eyebrow">
-      04 / The Student Experience
+      04 / The Professional Learning Experience
     </div>
 
     <h2>
-      From the first interview
-      to the finished website.
+      From preparing a resume
+      to completing a client project.
     </h2>
 
     <p class="process-intro">
-      The initiative reflected several
-      stages of professional work,
-      beginning with career preparation
-      and continuing through the
-      completion of real-world projects.
+      The initiative introduced students
+      to several stages of professional
+      design work, combining employment
+      preparation with opportunities to
+      apply their knowledge to real
+      nonprofit website projects.
     </p>
 
     <div class="process-grid">
@@ -1231,11 +1616,10 @@ footer p {
         </h3>
 
         <p>
-          Students prepared and
-          submitted resumes,
-          practicing how to present
-          their qualifications
-          for professional opportunities.
+          Students prepared and submitted
+          resumes, practicing how to
+          communicate their qualifications,
+          technical skills, and experience.
         </p>
 
       </article>
@@ -1249,11 +1633,10 @@ footer p {
         </h3>
 
         <p>
-          Students participated in
-          interviews to practice
-          communicating their strengths,
-          experience, and professional
-          interests.
+          Students participated in interviews
+          and practiced discussing their
+          strengths, experience, and
+          professional interests.
         </p>
 
       </article>
@@ -1263,15 +1646,14 @@ footer p {
         <div class="process-number">03</div>
 
         <h3>
-          Client Website Projects
+          Client Communication
         </h3>
 
         <p>
-          Students applied their
-          design and development
-          skills while working on
-          websites for nonprofit
-          organizations.
+          Students had opportunities to
+          communicate with nonprofit
+          partners and understand the
+          needs of actual organizations.
         </p>
 
       </article>
@@ -1281,18 +1663,186 @@ footer p {
         <div class="process-number">04</div>
 
         <h3>
+          Website Proposals
+        </h3>
+
+        <p>
+          Students had opportunities to
+          present proposed website solutions
+          and communicate how their ideas
+          addressed organizational needs.
+        </p>
+
+      </article>
+
+      <article class="process-step">
+
+        <div class="process-number">05</div>
+
+        <h3>
+          Design &amp; Development
+        </h3>
+
+        <p>
+          Students applied their design
+          and development skills to
+          nonprofit website projects,
+          including responding to
+          client feedback.
+        </p>
+
+      </article>
+
+      <article class="process-step">
+
+        <div class="process-number">06</div>
+
+        <h3>
           Portfolio Development
         </h3>
 
         <p>
-          Completed websites gave
-          students tangible examples
-          of professional work
-          they could share with
-          potential employers.
+          Completed websites provided
+          tangible examples of student
+          work that could be included
+          in professional portfolios
+          and discussed during interviews.
         </p>
 
       </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CURRICULUM CONNECTION -->
+
+<section class="curriculum-section">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div class="eyebrow">
+        05 / Curriculum &amp; Workforce Alignment
+      </div>
+
+      <h2>
+        Connecting what students learn
+        with what employers expect.
+      </h2>
+
+      <p>
+        As part of my curriculum development
+        responsibilities, I focused on
+        opportunities for students to apply
+        their knowledge through practical
+        assignments, project-based learning,
+        and professional portfolio development.
+      </p>
+
+      <p>
+        Designing Change Together extended
+        that approach by introducing
+        real client needs and professional
+        expectations into the learning experience.
+      </p>
+
+    </div>
+
+    <div class="curriculum-grid">
+
+      <article class="curriculum-card">
+
+        <div class="eyebrow">
+          Applied Technical Skills
+        </div>
+
+        <h3>
+          Design &amp; Development
+        </h3>
+
+        <p>
+          Students applied their graphic
+          design, user experience, visual
+          communication, and website
+          development skills to actual
+          nonprofit projects.
+        </p>
+
+      </article>
+
+      <article class="curriculum-card">
+
+        <div class="eyebrow">
+          Professional Skills
+        </div>
+
+        <h3>
+          Communication &amp; Presentation
+        </h3>
+
+        <p>
+          Students practiced communicating
+          their qualifications, presenting
+          design concepts, understanding
+          client needs, and responding
+          to feedback.
+        </p>
+
+      </article>
+
+      <article class="curriculum-card">
+
+        <div class="eyebrow">
+          Experiential Learning
+        </div>
+
+        <h3>
+          Real-World Problem Solving
+        </h3>
+
+        <p>
+          Client-based projects encouraged
+          students to consider organizational
+          needs and apply their knowledge
+          to practical design challenges.
+        </p>
+
+      </article>
+
+      <article class="curriculum-card">
+
+        <div class="eyebrow">
+          Workforce Preparation
+        </div>
+
+        <h3>
+          Demonstrating Professional Skills
+        </h3>
+
+        <p>
+          Completed projects gave students
+          examples of their work that
+          could support portfolio development,
+          employment conversations,
+          and future professional opportunities.
+        </p>
+
+      </article>
+
+    </div>
+
+    <div class="section-action">
+
+      <a class="text-link"
+         href="program-development.html">
+
+        Explore My Curriculum Development Work &rarr;
+
+      </a>
 
     </div>
 
@@ -1312,23 +1862,24 @@ footer p {
       <div>
 
         <div class="eyebrow">
-          05 / Community Partnerships
+          06 / Community Partnerships
         </div>
 
         <h2>
-          The projects
-          behind the initiative.
+          Two nonprofit partners.
+          Two completed websites.
         </h2>
 
       </div>
 
       <p>
-        Students designed and developed
-        websites for these two nonprofit
-        organizations, creating completed
-        projects that connected
-        classroom learning with
-        organizational needs.
+        Through Designing Change Together,
+        students developed websites for
+        two nonprofit organizations.
+        These completed projects demonstrate
+        how the initiative connected
+        academic learning with actual
+        community needs.
       </p>
 
     </div>
@@ -1353,38 +1904,65 @@ footer p {
 
         <div class="project-body">
 
-          <h3>
+          <div class="eyebrow">
+            Student-Developed Website
+          </div>
+
+          <h3 style="margin-top:16px;">
             B.A.R.E. Truth Inc.
           </h3>
 
           <p>
-            Students designed and built
-            a website for B.A.R.E. Truth Inc.,
-            applying web design and
-            development skills to a
-            real nonprofit project.
+            Students designed and developed
+            a website for B.A.R.E. Truth Inc.
+            as part of Designing Change
+            Together.
           </p>
 
           <p>
-            The experience provided
-            students with an opportunity
-            to work on an organizational
-            need and produce work
-            for their portfolios.
+            The project provided an opportunity
+            for students to apply design
+            and development skills to
+            the needs of a real nonprofit
+            organization.
           </p>
+
+          <ul>
+
+            <li>
+              Client-based learning experience
+            </li>
+
+            <li>
+              Application of design and
+              development skills
+            </li>
+
+            <li>
+              Completed website for a
+              nonprofit organization
+            </li>
+
+            <li>
+              Professional portfolio opportunity
+            </li>
+
+          </ul>
 
           <a class="project-link"
              href="https://www.baretruthinc.org/"
              target="_blank"
              rel="noopener noreferrer">
+
             View Organization Website &rarr;
+
           </a>
 
         </div>
 
       </article>
 
-      <!-- DEACON WRABEL -->
+      <!-- DEACON WRABEL FOUNDATION -->
 
       <article class="project-card">
 
@@ -1403,32 +1981,59 @@ footer p {
 
         <div class="project-body">
 
-          <h3>
+          <div class="eyebrow">
+            Student-Developed Website
+          </div>
+
+          <h3 style="margin-top:16px;">
             Deacon Joseph J.
             Wrabel Foundation
           </h3>
 
           <p>
-            Students designed and
-            developed a website
-            for the Deacon Joseph J.
-            Wrabel Foundation as part
-            of Designing Change Together.
+            Through Designing Change Together,
+            I connected the foundation
+            with students and facilitated
+            opportunities for them to
+            present website proposals.
           </p>
 
           <p>
-            The project allowed students
-            to apply their learning,
-            work with a real client,
-            and develop professional
-            portfolio material.
+            The selected student developed
+            the website, incorporated
+            client feedback, and implemented
+            functionality that addressed
+            organizational needs.
           </p>
+
+          <ul>
+
+            <li>
+              Student website proposals
+            </li>
+
+            <li>
+              Client communication and feedback
+            </li>
+
+            <li>
+              Website design and development
+            </li>
+
+            <li>
+              Payment processing and
+              data collection features
+            </li>
+
+          </ul>
 
           <a class="project-link"
              href="https://www.deaconwrabel.org/dw/"
              target="_blank"
              rel="noopener noreferrer">
+
             View Organization Website &rarr;
+
           </a>
 
         </div>
@@ -1438,8 +2043,10 @@ footer p {
     </div>
 
     <p class="projects-note">
-      These links lead to the organizations'
-      websites. Website content and design
+      These websites were developed by students
+      through the initiative I led. The links
+      lead to the current organization websites.
+      Website content, design, and functionality
       may have changed since the original
       student projects were completed.
     </p>
@@ -1457,29 +2064,37 @@ footer p {
     <div>
 
       <div class="eyebrow">
-        06 / Community Partner Recognition
+        07 / Community Partner Recognition
       </div>
 
       <h2>
         Recognition from
-        the people we
-        worked with.
+        the people involved.
       </h2>
 
       <p>
         One of the meaningful outcomes
         of Designing Change Together
-        was receiving positive feedback
-        from a nonprofit partner.
+        was receiving written recognition
+        from the Deacon Joseph J.
+        Wrabel Foundation.
       </p>
 
       <p>
-        The feedback recognized
-        my leadership in connecting
-        students and organizations,
-        facilitating communication,
-        and supporting the proposal
-        process.
+        The letter recognized my role
+        in connecting the organization
+        with students, facilitating
+        communication and meetings,
+        and supporting the website
+        proposal process.
+      </p>
+
+      <p>
+        This feedback provides an
+        outside perspective on the
+        partnership and the professional
+        experience created through
+        the initiative.
       </p>
 
     </div>
@@ -1497,22 +2112,20 @@ footer p {
       </h3>
 
       <p>
-        The foundation provided
-        a written recommendation
-        recognizing my role
-        in connecting the
+        The foundation provided a
+        written recommendation recognizing
+        my role in connecting the
         organization with students,
-        facilitating meetings,
-        and helping students
-        present website proposals.
+        facilitating meetings, and
+        helping students present
+        website proposals.
       </p>
 
       <p>
-        The selected student
-        designed and developed
-        the website, incorporated
-        client feedback, and
-        implemented features
+        The selected student designed
+        and developed the website,
+        incorporated client feedback,
+        and implemented features
         including payment processing
         and data collection.
       </p>
@@ -1548,20 +2161,20 @@ footer p {
   <div class="container">
 
     <div class="eyebrow">
-      07 / Results &amp; Impact
+      08 / Results &amp; Leadership Impact
     </div>
 
     <h2>
-      Learning that
-      goes beyond the course.
+      Creating opportunities
+      with tangible outcomes.
     </h2>
 
     <p class="results-intro">
-      Designing Change Together
-      brought together career
-      preparation, applied learning,
-      and community engagement
-      through one initiative.
+      Designing Change Together resulted
+      in two completed nonprofit websites,
+      professional preparation opportunities
+      for students, and written recognition
+      from a community partner.
     </p>
 
     <div class="results-grid">
@@ -1569,19 +2182,19 @@ footer p {
       <article class="result-card">
 
         <span class="result-number">
-          01 / CAREER READINESS
+          01 / WORKFORCE PREPARATION
         </span>
 
         <h3>
-          Professional Preparation
+          Professional Experience
         </h3>
 
         <p>
-          Students gained experience
-          preparing resumes,
-          participating in interviews,
-          and presenting themselves
-          professionally.
+          Students gained opportunities
+          to prepare resumes, participate
+          in interviews, communicate with
+          clients, and present their
+          design ideas.
         </p>
 
       </article>
@@ -1589,19 +2202,18 @@ footer p {
       <article class="result-card">
 
         <span class="result-number">
-          02 / AUTHENTIC LEARNING
+          02 / COMMUNITY IMPACT
         </span>
 
         <h3>
-          Real-World Experience
+          Two Completed Websites
         </h3>
 
         <p>
           Students developed websites
-          for nonprofit organizations,
-          moving beyond classroom
-          assignments into practical,
-          client-based projects.
+          for B.A.R.E. Truth Inc. and
+          the Deacon Joseph J.
+          Wrabel Foundation.
         </p>
 
       </article>
@@ -1613,15 +2225,74 @@ footer p {
         </span>
 
         <h3>
-          Demonstrable Work
+          Demonstrable Student Work
         </h3>
 
         <p>
-          Completed websites provided
-          students with concrete
-          examples of their skills
-          to showcase to
-          prospective employers.
+          Completed client projects
+          provided tangible examples
+          of student skills that could
+          support professional portfolios
+          and employment conversations.
+        </p>
+
+      </article>
+
+      <article class="result-card">
+
+        <span class="result-number">
+          04 / PARTNER RECOGNITION
+        </span>
+
+        <h3>
+          Written Recommendation
+        </h3>
+
+        <p>
+          Received a reference letter
+          from the Deacon Joseph J.
+          Wrabel Foundation recognizing
+          contributions to the partnership
+          and project experience.
+        </p>
+
+      </article>
+
+      <article class="result-card">
+
+        <span class="result-number">
+          05 / CURRICULUM APPLICATION
+        </span>
+
+        <h3>
+          Experiential Learning
+        </h3>
+
+        <p>
+          Connected curriculum objectives
+          with practical opportunities
+          for students to apply their
+          design and development skills
+          to actual organizational needs.
+        </p>
+
+      </article>
+
+      <article class="result-card">
+
+        <span class="result-number">
+          06 / INITIATIVE DEVELOPMENT
+        </span>
+
+        <h3>
+          From Idea to Implementation
+        </h3>
+
+        <p>
+          Developed and led an initiative
+          that brought together academic
+          programs, students, and nonprofit
+          organizations around shared goals.
         </p>
 
       </article>
@@ -1631,26 +2302,235 @@ footer p {
     <div class="leadership-impact">
 
       <strong>
-        Leadership Impact
+        My Leadership Contribution
       </strong>
 
       <p>
-        Through Designing Change Together,
-        I connected academic learning
-        with professional practice
-        and community partnerships.
-        Students gained opportunities
-        to build career skills and
-        develop portfolio-ready
-        work while supporting the
-        needs of nonprofit organizations.
+        I recognized an opportunity to
+        strengthen student career preparation
+        and developed an initiative that
+        connected academic learning with
+        professional practice. By establishing
+        community partnerships and facilitating
+        student participation, I created
+        opportunities for students to apply
+        their skills, develop professional
+        experience, and contribute to
+        nonprofit organizations.
       </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROFESSIONAL CAPABILITIES -->
+
+<section class="capabilities-section">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div class="eyebrow">
+        09 / Transferable Leadership Experience
+      </div>
+
+      <h2>
+        What this initiative demonstrates.
+      </h2>
+
+      <p>
+        The experience gained through
+        Designing Change Together extends
+        beyond academic program management
+        and applies to workforce development,
+        learning and development, community
+        engagement, and strategic initiatives.
+      </p>
+
+    </div>
+
+    <div class="capabilities-grid">
+
+      <article class="capability-card">
+
+        <h3>
+          Strategic Initiative Development
+        </h3>
+
+        <p>
+          Identified an opportunity to
+          improve career preparation
+          and developed an initiative
+          to address that need.
+        </p>
+
+      </article>
+
+      <article class="capability-card">
+
+        <h3>
+          Partnership Development
+        </h3>
+
+        <p>
+          Established relationships with
+          nonprofit organizations and
+          connected their needs with
+          student learning opportunities.
+        </p>
+
+      </article>
+
+      <article class="capability-card">
+
+        <h3>
+          Workforce Development
+        </h3>
+
+        <p>
+          Incorporated professional
+          preparation, interviews,
+          client communication, and
+          applied projects into the
+          student experience.
+        </p>
+
+      </article>
+
+      <article class="capability-card">
+
+        <h3>
+          Curriculum Development
+        </h3>
+
+        <p>
+          Connected learning objectives
+          and technical skills with
+          real-world application and
+          professional expectations.
+        </p>
+
+      </article>
+
+      <article class="capability-card">
+
+        <h3>
+          Stakeholder Communication
+        </h3>
+
+        <p>
+          Facilitated communication,
+          meetings, and proposal
+          opportunities between students
+          and community partners.
+        </p>
+
+      </article>
+
+      <article class="capability-card">
+
+        <h3>
+          Project Coordination
+        </h3>
+
+        <p>
+          Coordinated the initiative
+          across professional preparation,
+          client engagement, website
+          proposals, and completed
+          student projects.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- RELATED PROJECTS -->
+
+<section class="related-section">
+
+  <div class="container">
+
+    <div class="section-heading">
+
+      <div class="eyebrow">
+        Related Leadership Projects
+      </div>
+
+      <h2>
+        Additional examples of my work.
+      </h2>
+
+    </div>
+
+    <div class="related-grid">
+
+      <a class="related-card"
+         href="program-development.html">
+
+        <div class="eyebrow">
+          Program &amp; Curriculum Leadership
+        </div>
+
+        <h3>
+          Building &amp; Launching
+          Four Online Programs
+        </h3>
+
+        <p>
+          Developing curriculum,
+          building faculty teams,
+          launching academic programs,
+          managing operations, and
+          aligning learning experiences
+          with workforce expectations.
+        </p>
+
+        <span class="related-link">
+          Explore Program Development &rarr;
+        </span>
+
+      </a>
+
+      <a class="related-card"
+         href="inclusive-design.html">
+
+        <div class="eyebrow">
+          Hands-On Learning Development
+        </div>
+
+        <h3>
+          Instructional Design &amp; eLearning
+        </h3>
+
+        <p>
+          Complete online course development,
+          project-based learning, assessments,
+          Canvas LMS, interactive Articulate
+          Rise 360 courses, and instructional
+          multimedia.
+        </p>
+
+        <span class="related-link">
+          Explore Learning Projects &rarr;
+        </span>
+
+      </a>
 
     </div>
 
     <a class="back-link"
        href="portfolio.html">
+
       &larr; Back to Portfolio
+
     </a>
 
   </div>
@@ -1678,18 +2558,21 @@ footer p {
         </h2>
 
         <p>
-          Interested in discussing
-          program leadership,
+          I welcome opportunities to
+          contribute my experience in
+          program leadership, curriculum
+          development, workforce preparation,
           learning and development,
-          or opportunities to
-          work together?
+          and strategic initiatives.
         </p>
 
       </div>
 
       <a class="footer-button"
          href="contact.html">
+
         Get in Touch &rarr;
+
       </a>
 
     </div>
