@@ -8,11 +8,10 @@
 <title>Portfolio | Rosetta Lilly</title>
 
 <meta name="description"
-content="Explore Rosetta Lilly's work in program leadership,
-online program development, strategic initiatives,
-student success, curriculum design, and eLearning.">
+content="Explore Rosetta Lilly's leadership projects in program development, curriculum development, faculty leadership, student retention, learning analytics, operational improvement, and instructional design.">
 
 <style>
+
 :root {
   --green: #243b32;
   --green-light: #365748;
@@ -21,11 +20,16 @@ student success, curriculum design, and eLearning.">
   --text: #303530;
   --muted: #626b62;
   --border: #dedbd2;
+  --white: #ffffff;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -35,7 +39,9 @@ body {
   line-height: 1.7;
 }
 
-a { color: inherit; }
+a {
+  color: inherit;
+}
 
 a:focus-visible {
   outline: 3px solid var(--gold);
@@ -126,7 +132,7 @@ nav {
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   gap: 70px;
-  align-items: end;
+  align-items: center;
 }
 
 .hero h1 {
@@ -143,11 +149,31 @@ nav {
 }
 
 .hero-description {
-  max-width: 430px;
+  max-width: 470px;
   color: #535c55;
   font-size: 17px;
   line-height: 1.9;
-  margin: 0 0 8px;
+  margin: 0 0 18px;
+}
+
+.hero-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 25px;
+  margin-top: 30px;
+}
+
+.hero-navigation a {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 5px;
+}
+
+.hero-navigation a:hover {
+  color: #866940;
 }
 
 /* PORTFOLIO CATEGORY INTRO */
@@ -217,7 +243,19 @@ nav {
   color: #dce5de;
   font-size: 15px;
   line-height: 1.9;
-  margin: 0 0 30px;
+  margin: 0 0 22px;
+}
+
+.featured-content ul {
+  color: #dce5de;
+  font-size: 14px;
+  line-height: 1.8;
+  padding-left: 19px;
+  margin: 0 0 25px;
+}
+
+.featured-content li {
+  margin-bottom: 8px;
 }
 
 .project-link {
@@ -275,7 +313,37 @@ nav {
   color: #e8dfcb;
 }
 
-/* LEADERSHIP SECTION */
+.featured-metrics {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  margin: 35px 0;
+}
+
+.metric {
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,0.25);
+}
+
+.metric strong {
+  display: block;
+  color: #e8d3aa;
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+.metric span {
+  display: block;
+  color: #dce5de;
+  font-size: 12px;
+  margin-top: 9px;
+}
+
+/* LEADERSHIP PROJECTS */
 
 .leadership-section {
   background: #efede6;
@@ -329,7 +397,7 @@ nav {
 .project-art .art-title {
   position: relative;
   z-index: 1;
-  max-width: 340px;
+  max-width: 360px;
   color: var(--green);
   font-family: Georgia, serif;
   font-size: clamp(28px, 3vw, 39px);
@@ -349,6 +417,7 @@ nav {
   height: 210px;
   border: 48px solid rgba(36,59,50,0.1);
   border-radius: 50%;
+  pointer-events: none;
 }
 
 .art-success {
@@ -364,6 +433,7 @@ nav {
   bottom: -50px;
   border: 1px solid #8ea394;
   transform: rotate(45deg);
+  pointer-events: none;
 }
 
 .project-content {
@@ -392,17 +462,98 @@ nav {
   color: #59635b;
   font-size: 15px;
   line-height: 1.85;
-  margin: 0 0 26px;
+  margin: 0 0 20px;
+}
+
+.project-content ul {
+  color: #59635b;
+  font-size: 14px;
+  line-height: 1.8;
+  padding-left: 19px;
+  margin: 0 0 25px;
+}
+
+.project-content li {
+  margin-bottom: 9px;
 }
 
 .project-content .project-link {
   color: var(--green);
 }
 
+.outcome-panel {
+  background: #f3f1ea;
+  padding: 20px;
+  border-left: 3px solid var(--gold);
+  margin: 0 0 18px;
+}
+
+.outcome-panel strong {
+  display: block;
+  color: var(--green);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.outcome-panel p {
+  color: #59635b;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.8;
+}
+
+/* STUDENT SUCCESS INITIATIVES */
+
+.initiatives-section {
+  padding: 90px 0;
+}
+
+.initiative-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.initiative-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.initiative-card h3 {
+  color: var(--green);
+  font-size: 26px;
+  margin: 20px 0 16px;
+}
+
+.initiative-card p {
+  color: #59635b;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0 0 20px;
+}
+
+.initiative-focus {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.section-action {
+  margin-top: 32px;
+}
+
 /* INSTRUCTIONAL DESIGN */
 
 .learning-section {
-  padding: 105px 0 115px;
+  background: #efede6;
+  padding: 100px 0;
 }
 
 .learning-card {
@@ -479,17 +630,180 @@ nav {
   color: #59635b;
   font-size: 15px;
   line-height: 1.85;
-  margin: 0 0 25px;
+  margin: 0 0 20px;
+}
+
+.learning-content ul {
+  color: #59635b;
+  font-size: 14px;
+  line-height: 1.8;
+  padding-left: 20px;
+  margin: 0 0 20px;
+}
+
+.learning-content li {
+  margin-bottom: 8px;
 }
 
 .learning-content .project-link {
   color: var(--green);
 }
 
+/* INTERACTIVE COURSE SAMPLES */
+
+.interactive-section {
+  padding: 90px 0;
+}
+
+.interactive-intro {
+  max-width: 800px;
+  margin-bottom: 35px;
+}
+
+.interactive-intro h2 {
+  color: var(--green);
+  font-size: clamp(35px, 4vw, 52px);
+  margin: 18px 0 20px;
+}
+
+.interactive-intro p {
+  color: #59635b;
+  line-height: 1.85;
+  font-size: 16px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border: 1px solid var(--border);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(36,59,50,0.12);
+}
+
+.course-art {
+  background: var(--green);
+  padding: 28px;
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.course-art span {
+  color: #d6b984;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.course-art h3 {
+  color: white;
+  font-size: 27px;
+  margin: 25px 0 0;
+}
+
+.course-content {
+  padding: 25px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.course-content .eyebrow {
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.course-content p {
+  color: #59635b;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0 0 25px;
+}
+
+.course-button {
+  display: block;
+  background: var(--green);
+  color: white;
+  padding: 13px 15px;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  margin-top: auto;
+}
+
+.course-button:hover {
+  background: var(--green-light);
+}
+
+.course-note {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.interactive-note {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 26px 0 0;
+}
+
+/* COMMUNITY LEADERSHIP */
+
+.community-section {
+  background: #efede6;
+  padding: 90px 0;
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.community-card {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 32px;
+}
+
+.community-card h3 {
+  color: var(--green);
+  font-size: 29px;
+  margin: 20px 0 15px;
+}
+
+.community-card p {
+  color: #59635b;
+  font-size: 15px;
+  line-height: 1.85;
+  margin: 0 0 18px;
+}
+
+.community-card p:last-child {
+  margin-bottom: 0;
+}
+
 /* CLOSING */
 
 .closing-section {
-  background: #efede6;
   padding: 75px 0;
 }
 
@@ -503,13 +817,14 @@ nav {
 .closing-inner h2 {
   color: var(--green);
   font-size: clamp(30px, 3.8vw, 46px);
-  margin: 13px 0;
+  margin: 13px 0 20px;
 }
 
 .closing-inner p {
   font-size: 15px;
   color: #59635b;
-  max-width: 640px;
+  max-width: 700px;
+  line-height: 1.85;
   margin: 0;
 }
 
@@ -522,11 +837,24 @@ nav {
   text-decoration: none;
   font-weight: 700;
   font-size: 14px;
-  white-space: nowrap;
 }
 
 .button:hover {
   background: var(--green-light);
+}
+
+.text-link {
+  display: inline-block;
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 5px;
+}
+
+.text-link:hover {
+  color: #866940;
 }
 
 /* FOOTER */
@@ -592,9 +920,10 @@ footer p {
   text-decoration: none;
 }
 
-/* RESPONSIVE */
+/* TABLET */
 
 @media (max-width: 900px) {
+
   .hero-grid {
     gap: 35px;
   }
@@ -603,9 +932,18 @@ footer p {
   .learning-content {
     padding: 35px;
   }
+
+  .initiative-grid,
+  .course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
 }
 
+/* MOBILE */
+
 @media (max-width: 700px) {
+
   nav {
     min-height: auto;
     padding: 20px 0;
@@ -630,7 +968,11 @@ footer p {
 
   .hero-grid,
   .featured-card,
-  .learning-card {
+  .learning-card,
+  .project-grid,
+  .initiative-grid,
+  .course-grid,
+  .community-grid {
     grid-template-columns: 1fr;
   }
 
@@ -644,16 +986,22 @@ footer p {
 
   .featured-section,
   .leadership-section,
-  .learning-section {
-    padding: 70px 0;
+  .learning-section,
+  .initiatives-section,
+  .interactive-section,
+  .community-section,
+  .closing-section {
+    padding: 65px 0;
   }
 
   .featured-visual {
-    min-height: 260px;
+    min-height: 300px;
+    padding: 28px;
   }
 
-  .project-grid {
-    grid-template-columns: 1fr;
+  .featured-content,
+  .learning-content {
+    padding: 28px;
   }
 
   .learning-visual {
@@ -669,9 +1017,11 @@ footer p {
   footer {
     padding-top: 60px;
   }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   html {
     scroll-behavior: auto;
   }
@@ -681,15 +1031,18 @@ footer p {
   *::after {
     transition: none !important;
   }
+
 }
+
 </style>
 </head>
 
-<body>
+<body id="top">
 
 <!-- NAVIGATION -->
 
 <header>
+
   <nav class="container">
 
     <a class="logo" href="index.html">
@@ -697,17 +1050,27 @@ footer p {
     </a>
 
     <div class="nav-links">
+
       <a href="index.html">Home</a>
+
       <a href="about.html">About</a>
+
       <a href="portfolio.html"
          class="active"
-         aria-current="page">Portfolio</a>
+         aria-current="page">
+        Portfolio
+      </a>
+
       <a href="expertise.html">Expertise</a>
-      <a href="contact.html"
-         class="nav-contact">Contact</a>
+
+      <a href="contact.html" class="nav-contact">
+        Contact
+      </a>
+
     </div>
 
   </nav>
+
 </header>
 
 <main>
@@ -715,30 +1078,63 @@ footer p {
 <!-- INTRODUCTION -->
 
 <section class="hero">
+
   <div class="container hero-grid">
 
     <div>
 
       <div class="eyebrow">
-        Portfolio / Selected Work
+        Portfolio / Leadership &amp; Selected Work
       </div>
 
       <h1>
-        Ideas developed.
-        <em>Programs delivered.</em>
+        Leading initiatives.
+        <em>Creating solutions.</em>
+        Improving experiences.
       </h1>
 
     </div>
 
-    <p class="hero-description">
-      A selection of projects that reflect
-      my experience leading programs,
-      managing teams, developing strategic
-      initiatives, improving operations,
-      and designing learning experiences.
-    </p>
+    <div>
+
+      <p class="hero-description">
+        My work extends across program development,
+        curriculum leadership, faculty development,
+        academic operations, student retention,
+        and instructional design.
+      </p>
+
+      <p class="hero-description">
+        These projects demonstrate how I have
+        identified challenges, developed solutions,
+        led their implementation, and used data
+        and feedback to guide improvements.
+      </p>
+
+      <div class="hero-navigation">
+
+        <a href="#program-development">
+          Program Development
+        </a>
+
+        <a href="#leadership">
+          Leadership Projects
+        </a>
+
+        <a href="#student-initiatives">
+          Student Success
+        </a>
+
+        <a href="#interactive-courses">
+          Interactive Courses
+        </a>
+
+      </div>
+
+    </div>
 
   </div>
+
 </section>
 
 <!-- FEATURED PROGRAM DEVELOPMENT -->
@@ -751,19 +1147,22 @@ footer p {
     <div class="category-intro">
 
       <div>
+
         <div class="eyebrow">
           01 / Featured Leadership Project
         </div>
 
         <h2>
-          Program Development &amp; Launch
+          Program &amp; Curriculum Development
         </h2>
+
       </div>
 
       <p>
-        Leading the development,
-        implementation, and continuous
-        improvement of learning programs.
+        Developing academic programs from the
+        ground up, preparing faculty, establishing
+        curriculum, and managing the operations
+        necessary to support their success.
       </p>
 
     </div>
@@ -774,7 +1173,7 @@ footer p {
       <div class="featured-content">
 
         <div class="eyebrow">
-          Program Strategy | Development | Launch
+          Bryan University / Program Director
         </div>
 
         <h3>
@@ -783,16 +1182,50 @@ footer p {
         </h3>
 
         <p>
-          Directed the development and launch
-          of four online degree and certificate
-          programs in UX/UI Design and Graphic
-          Design, overseeing curriculum planning,
-          faculty coordination, implementation,
-          and ongoing program operations.
+          Developed curriculum and led the launch
+          of four online certificate and associate
+          degree programs in UX/UI Design and
+          Graphic Design within five months.
         </p>
 
+        <p>
+          My responsibilities included both the
+          development of the academic programs
+          and the people, resources, and processes
+          required to implement them.
+        </p>
+
+        <ul>
+
+          <li>
+            Curriculum development, course sequencing,
+            and program learning outcomes.
+          </li>
+
+          <li>
+            Course development and assessment alignment.
+          </li>
+
+          <li>
+            Faculty recruitment, onboarding,
+            training, and supervision.
+          </li>
+
+          <li>
+            Program scheduling, staffing,
+            and resource coordination.
+          </li>
+
+          <li>
+            Student retention, academic performance,
+            and ongoing program improvement.
+          </li>
+
+        </ul>
+
         <span class="project-link">
-          Explore Program Leadership Project &rarr;
+          Explore the Program Development Case Study
+          &rarr;
         </span>
 
       </div>
@@ -800,12 +1233,56 @@ footer p {
       <div class="featured-visual">
 
         <div class="visual-top">
-          From Concept to Implementation
+          Program Development &amp; Implementation
+        </div>
+
+        <div class="featured-metrics">
+
+          <div class="metric">
+
+            <strong>04</strong>
+
+            <span>
+              Academic programs developed and launched
+            </span>
+
+          </div>
+
+          <div class="metric">
+
+            <strong>5 months</strong>
+
+            <span>
+              Program development and launch timeline
+            </span>
+
+          </div>
+
+          <div class="metric">
+
+            <strong>18</strong>
+
+            <span>
+              Faculty members supervised
+            </span>
+
+          </div>
+
+          <div class="metric">
+
+            <strong>~130</strong>
+
+            <span>
+              Students supported through program operations
+            </span>
+
+          </div>
+
         </div>
 
         <div class="visual-bottom">
-          Strategy. Curriculum.
-          People. Execution.
+          From curriculum development
+          to program implementation.
         </div>
 
       </div>
@@ -832,16 +1309,16 @@ footer p {
         </div>
 
         <h2>
-          Program Management &amp; Leadership
+          Initiatives that addressed real needs.
         </h2>
 
       </div>
 
       <p>
-        Connecting people, processes,
-        and organizational goals through
-        collaboration, problem-solving,
-        and continuous improvement.
+        Examples of how I developed new initiatives,
+        worked across departments, established
+        partnerships, and improved processes
+        to support students and faculty.
       </p>
 
     </div>
@@ -860,8 +1337,8 @@ footer p {
           </span>
 
           <div class="art-title">
-            Learning beyond
-            the classroom.
+            Connecting education with
+            real-world experience.
           </div>
 
         </div>
@@ -869,7 +1346,8 @@ footer p {
         <div class="project-content">
 
           <div class="project-category">
-            Strategic Initiatives | Leadership
+            Workforce Preparation |
+            Experiential Learning | Leadership
           </div>
 
           <h3>
@@ -877,16 +1355,60 @@ footer p {
           </h3>
 
           <p>
-            Developed and led an initiative
-            connecting students with nonprofit
-            organizations through real-world
-            projects, aligning learning goals
-            with community needs and
-            professional skill development.
+            Created and led an initiative connecting
+            UX/UI Design and Graphic Design students
+            with nonprofit organizations.
           </p>
 
+          <p>
+            I wanted students to gain experience
+            working with real clients, understand
+            professional expectations, and develop
+            meaningful work for their portfolios
+            while helping organizations in the community.
+          </p>
+
+          <ul>
+
+            <li>
+              Established relationships with
+              nonprofit organizations.
+            </li>
+
+            <li>
+              Connected curriculum and learning
+              objectives with real client needs.
+            </li>
+
+            <li>
+              Created opportunities for students
+              to apply professional design skills.
+            </li>
+
+            <li>
+              Supported project-based learning
+              and career preparation.
+            </li>
+
+          </ul>
+
+          <div class="outcome-panel">
+
+            <strong>
+              From classroom projects to real deliverables
+            </strong>
+
+            <p>
+              Students gained practical experience
+              developing design solutions for nonprofit
+              clients. The initiative included two
+              completed nonprofit websites.
+            </p>
+
+          </div>
+
           <span class="project-link">
-            Explore Leadership Project &rarr;
+            Explore the Leadership Initiative &rarr;
           </span>
 
         </div>
@@ -901,12 +1423,12 @@ footer p {
         <div class="project-art art-success">
 
           <span class="art-label">
-            Program Operations / Performance Analytics
+            Student Retention / Operational Improvement
           </span>
 
           <div class="art-title">
-            Better processes.
-            Better outcomes.
+            Identifying risks.
+            Removing barriers.
           </div>
 
         </div>
@@ -914,7 +1436,8 @@ footer p {
         <div class="project-content">
 
           <div class="project-category">
-            Program Operations | Performance Analytics
+            Student Retention |
+            Learning Analytics | Process Development
           </div>
 
           <h3>
@@ -923,21 +1446,215 @@ footer p {
           </h3>
 
           <p>
-            Led improvements to student
-            support processes by using
-            performance data, coordinating
-            cross-functional teams, and
-            implementing proactive
-            interventions to strengthen
-            program outcomes.
+            As Program Director, I was responsible
+            for student retention, academic performance,
+            and improving the student experience.
           </p>
 
+          <p>
+            I used student data to identify potential
+            withdrawals and developed processes to
+            provide earlier support, address technology
+            barriers, and assist struggling students.
+          </p>
+
+          <ul>
+
+            <li>
+              Analyzed Launch Pad course data
+              to identify potential student drops.
+            </li>
+
+            <li>
+              Developed an early intervention process
+              to assist students at risk of withdrawing.
+            </li>
+
+            <li>
+              Collaborated with Admissions and IT
+              to improve laptop and technology readiness.
+            </li>
+
+            <li>
+              Established collaborative student support
+              processes involving faculty, coaches,
+              and tutors.
+            </li>
+
+          </ul>
+
+          <div class="outcome-panel">
+
+            <strong>
+              Student retention and academic progress
+            </strong>
+
+            <p>
+              Student support strategies contributed
+              to approximately 85% retention and
+              unsatisfactory academic progress
+              rates near 3%.
+            </p>
+
+          </div>
+
           <span class="project-link">
-            Explore Leadership Project &rarr;
+            Explore Student Success Initiatives &rarr;
           </span>
 
         </div>
 
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- STUDENT SUCCESS INITIATIVES -->
+
+<section class="initiatives-section"
+         id="student-initiatives">
+
+  <div class="container">
+
+    <div class="category-intro">
+
+      <div>
+
+        <div class="eyebrow">
+          03 / Analytics &amp; Process Improvement
+        </div>
+
+        <h2>
+          Using data to identify
+          where students needed support.
+        </h2>
+
+      </div>
+
+      <p>
+        Student retention was an ongoing
+        responsibility that required understanding
+        why students struggled, identifying potential
+        risks, and developing processes to address them.
+      </p>
+
+    </div>
+
+    <div class="initiative-grid">
+
+      <!-- LAUNCH PAD ANALYTICS -->
+
+      <article class="initiative-card">
+
+        <div class="eyebrow">
+          01 / Early Intervention
+        </div>
+
+        <h3>
+          Launch Pad Student Analysis
+        </h3>
+
+        <p>
+          I analyzed data from incoming students
+          participating in the Launch Pad course
+          to identify students who might be
+          at risk of dropping.
+        </p>
+
+        <p>
+          Using those findings, I developed a process
+          to assist students earlier, rather than
+          waiting until they encountered additional
+          difficulties in their academic programs.
+        </p>
+
+        <div class="initiative-focus">
+          Leadership focus: Learning analytics,
+          risk identification, process development,
+          and proactive student support.
+        </div>
+
+      </article>
+
+      <!-- LAPTOP PROCESS -->
+
+      <article class="initiative-card">
+
+        <div class="eyebrow">
+          02 / Technology Readiness
+        </div>
+
+        <h3>
+          Improving the Laptop Process
+        </h3>
+
+        <p>
+          Students entering the design programs
+          needed computers capable of supporting
+          the software required for their coursework.
+          Technology issues created barriers for
+          some students entering the program.
+        </p>
+
+        <p>
+          I worked with Admissions and IT to
+          develop a process that addressed equipment
+          readiness and helped students begin
+          their coursework with appropriate technology.
+        </p>
+
+        <div class="initiative-focus">
+          Leadership focus: Cross-functional
+          collaboration, onboarding, process improvement,
+          and reducing technology-related cancellations.
+        </div>
+
+      </article>
+
+      <!-- STUDENT RETENTION -->
+
+      <article class="initiative-card">
+
+        <div class="eyebrow">
+          03 / Retention &amp; Academic Support
+        </div>
+
+        <h3>
+          Supporting Academic Progress
+        </h3>
+
+        <p>
+          I monitored student performance using
+          Canvas Analytics, Power BI, and Excel
+          to identify academic concerns and students
+          who needed additional support.
+        </p>
+
+        <p>
+          I developed a collaborative support
+          process involving faculty, student success
+          coaches, and tutors to assist struggling
+          students and help reduce student drops.
+        </p>
+
+        <div class="initiative-focus">
+          Leadership focus: Performance monitoring,
+          intervention, student retention,
+          and academic improvement.
+        </div>
+
+      </article>
+
+    </div>
+
+    <div class="section-action">
+
+      <a class="button"
+         href="student-success.html">
+        Explore Student Success Case Studies &rarr;
       </a>
 
     </div>
@@ -958,7 +1675,7 @@ footer p {
       <div>
 
         <div class="eyebrow">
-          03 / Hands-On Learning Expertise
+          04 / Hands-On Learning &amp; Development
         </div>
 
         <h2>
@@ -968,11 +1685,11 @@ footer p {
       </div>
 
       <p>
-        Designing and developing online
-        courses, applied learning activities,
-        and digital experiences that
-        connect instructional goals
-        with practical application.
+        My leadership experience is supported
+        by hands-on experience developing curriculum,
+        complete online courses, assessments,
+        interactive learning materials, and
+        digital learning environments.
       </p>
 
     </div>
@@ -983,15 +1700,14 @@ footer p {
       <div class="learning-visual">
 
         <span class="screen-label">
-          Selected Canvas Course Design Sample
+          Selected Canvas Course Development Sample
         </span>
 
         <div class="canvas-frame">
 
           <img
             src="unv101ux-canvas-home.webp"
-            alt="Canvas course homepage for
-                 Student Success and Technology Foundations"
+            alt="Canvas course homepage for Student Success and Technology Foundations"
             loading="lazy">
 
         </div>
@@ -1001,28 +1717,373 @@ footer p {
       <div class="learning-content">
 
         <div class="eyebrow">
-          Course Development | Canvas LMS | eLearning
+          Curriculum | Instructional Design |
+          Learning Technology
         </div>
 
         <h3>
-          Online Course &amp;
-          Learning Experience Development
+          Developing complete learning experiences.
         </h3>
 
         <p>
-          Online course development,
-          Canvas LMS design, interactive
-          eLearning modules, assessment
-          design, and AI-assisted multimedia.
+          In addition to leading programs and
+          managing faculty, I developed curriculum,
+          designed online courses, created assessments,
+          and built digital learning materials.
         </p>
 
+        <p>
+          My instructional design work includes:
+        </p>
+
+        <ul>
+
+          <li>
+            Complete online course development
+            in Canvas.
+          </li>
+
+          <li>
+            Canvas customization using
+            Cidi Labs and HTML.
+          </li>
+
+          <li>
+            Interactive eLearning development
+            using Articulate 360.
+          </li>
+
+          <li>
+            SCORM publishing and LMS integration.
+          </li>
+
+          <li>
+            Learning objectives, authentic assessments,
+            and project-based learning.
+          </li>
+
+          <li>
+            Accessibility, instructional alignment,
+            and course quality improvement.
+          </li>
+
+          <li>
+            Multimedia and AI-assisted
+            instructional video development.
+          </li>
+
+        </ul>
+
         <span class="project-link">
-          Explore Learning Projects &rarr;
+          Explore My Instructional Design Work &rarr;
         </span>
 
       </div>
 
     </a>
+
+  </div>
+
+</section>
+
+<!-- INTERACTIVE COURSE SAMPLES -->
+
+<section class="interactive-section"
+         id="interactive-courses">
+
+  <div class="container">
+
+    <div class="interactive-intro">
+
+      <div class="eyebrow">
+        Live Work Samples / Articulate Rise 360
+      </div>
+
+      <h2>
+        Experience the learning.
+      </h2>
+
+      <p>
+        These interactive course samples demonstrate
+        my hands-on experience developing learning
+        materials across design, accessibility,
+        and technology topics.
+        You can explore each module directly
+        from this portfolio.
+      </p>
+
+    </div>
+
+    <div class="course-grid">
+
+      <!-- INCLUSIVE DESIGN -->
+
+      <article class="course-card">
+
+        <div class="course-art">
+
+          <span>
+            Module 01 / Inclusive Design
+          </span>
+
+          <h3>
+            Understanding Inclusive Design Fundamentals
+          </h3>
+
+        </div>
+
+        <div class="course-content">
+
+          <div class="eyebrow">
+            Rise 360 | Accessibility
+          </div>
+
+          <p>
+            Introduces inclusive design principles
+            and encourages learners to consider
+            how different users experience
+            digital products and services.
+          </p>
+
+          <a class="course-button"
+             href="rise-inclusive-design/index.html"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Launch Understanding Inclusive Design Fundamentals in a new tab">
+
+            Launch Interactive Course &rarr;
+
+          </a>
+
+          <span class="course-note">
+            Opens in a new browser tab.
+          </span>
+
+        </div>
+
+      </article>
+
+      <!-- GRAPHIC DESIGN -->
+
+      <article class="course-card">
+
+        <div class="course-art">
+
+          <span>
+            Module 02 / Graphic Design
+          </span>
+
+          <h3>
+            Understanding Graphic Design Basics
+          </h3>
+
+        </div>
+
+        <div class="course-content">
+
+          <div class="eyebrow">
+            Rise 360 | Visual Learning
+          </div>
+
+          <p>
+            Introduces foundational graphic design
+            concepts including visual hierarchy,
+            balance, contrast, alignment,
+            and typography.
+          </p>
+
+          <a class="course-button"
+             href="rise-graphic-design/index.html"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Launch Understanding Graphic Design Basics in a new tab">
+
+            Launch Interactive Course &rarr;
+
+          </a>
+
+          <span class="course-note">
+            Opens in a new browser tab.
+          </span>
+
+        </div>
+
+      </article>
+
+      <!-- EXCEL -->
+
+      <article class="course-card">
+
+        <div class="course-art">
+
+          <span>
+            Module 03 / Technical Training
+          </span>
+
+          <h3>
+            Getting to Know Excel
+          </h3>
+
+        </div>
+
+        <div class="course-content">
+
+          <div class="eyebrow">
+            Rise 360 | Software Training
+          </div>
+
+          <p>
+            Introduces Microsoft Excel and
+            foundational spreadsheet skills,
+            demonstrating my experience developing
+            self-paced technology training.
+          </p>
+
+          <a class="course-button"
+             href="rise-excel/index.html"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Launch Getting to Know Excel in a new tab">
+
+            Launch Interactive Course &rarr;
+
+          </a>
+
+          <span class="course-note">
+            Opens in a new browser tab.
+          </span>
+
+        </div>
+
+      </article>
+
+    </div>
+
+    <p class="interactive-note">
+      These courses are published as standalone
+      interactive web demonstrations. No LMS login
+      is required. The demonstrations do not report
+      learner results to a learning management system.
+    </p>
+
+    <div class="section-action">
+
+      <a class="text-link"
+         href="inclusive-design.html">
+
+        View Additional Instructional Design Samples
+        &rarr;
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- COMMUNITY LEADERSHIP -->
+
+<section class="community-section"
+         id="community">
+
+  <div class="container">
+
+    <div class="category-intro">
+
+      <div>
+
+        <div class="eyebrow">
+          05 / Leadership Beyond Higher Education
+        </div>
+
+        <h2>
+          Applying my experience
+          in the community.
+        </h2>
+
+      </div>
+
+      <p>
+        My community involvement provides additional
+        opportunities to apply my leadership,
+        project management, technology,
+        and communication skills.
+      </p>
+
+    </div>
+
+    <div class="community-grid">
+
+      <!-- BISHOP MCDEVITT GALA -->
+
+      <article class="community-card">
+
+        <div class="eyebrow">
+          Project Management / Event Leadership
+        </div>
+
+        <h3>
+          Bishop McDevitt Gala
+        </h3>
+
+        <p>
+          As Co-Chair since 2007, I help lead
+          the planning and coordination of an annual
+          fundraising event attended by approximately
+          450 guests.
+        </p>
+
+        <p>
+          My responsibilities include budget
+          coordination, vendor relationships,
+          sponsorships, volunteer coordination,
+          communications, and event logistics.
+        </p>
+
+        <p>
+          This work demonstrates my ability to manage
+          complex projects, coordinate multiple
+          stakeholders, and bring people together
+          to accomplish a shared goal.
+        </p>
+
+      </article>
+
+      <!-- DUCKS UNLIMITED -->
+
+      <article class="community-card">
+
+        <div class="eyebrow">
+          Website Development / Digital Communications
+        </div>
+
+        <h3>
+          Lancaster Ducks Unlimited
+        </h3>
+
+        <p>
+          I develop and maintain the chapter website,
+          create promotional materials, and support
+          online fundraising and event initiatives.
+        </p>
+
+        <p>
+          My work includes using WordPress, Divi,
+          and WooCommerce to support digital
+          communications, online events,
+          and fundraising activities.
+        </p>
+
+        <p>
+          This experience demonstrates how I use
+          technology and visual communication
+          to address practical organizational needs.
+        </p>
+
+      </article>
+
+    </div>
 
   </div>
 
@@ -1037,7 +2098,7 @@ footer p {
     <div>
 
       <div class="eyebrow">
-        Connecting Strategy and Learning
+        What These Projects Demonstrate
       </div>
 
       <h2>
@@ -1046,17 +2107,21 @@ footer p {
       </h2>
 
       <p>
-        My background combines program
-        leadership, curriculum development,
-        team management, and learning
-        technology to support meaningful
-        organizational outcomes.
+        Across these projects, my responsibilities
+        have included developing programs,
+        leading people, managing operations,
+        analyzing performance, and creating
+        processes that address specific needs.
+        My instructional design and technology
+        background allows me to understand
+        both the planning behind an initiative
+        and the work required to implement it.
       </p>
 
     </div>
 
-    <a href="contact.html" class="button">
-      Get in Touch &rarr;
+    <a href="expertise.html" class="button">
+      View My Professional Expertise &rarr;
     </a>
 
   </div>
@@ -1079,20 +2144,26 @@ footer p {
           Get In Touch
         </div>
 
-        <h2>Let's connect.</h2>
+        <h2>
+          Let us connect.
+        </h2>
 
         <p>
-          Interested in connecting about
-          program leadership, learning
-          and development, or opportunities
-          to work together?
+          I welcome opportunities to contribute
+          my experience in program leadership,
+          curriculum development, learning and
+          development, and operational improvement
+          to organizations that value people,
+          education, and continuous improvement.
         </p>
 
       </div>
 
       <a class="footer-button"
          href="contact.html">
+
         Get in Touch &rarr;
+
       </a>
 
     </div>
@@ -1104,7 +2175,7 @@ footer p {
         Professional Portfolio
       </span>
 
-      <a href="#program-development">
+      <a href="#top">
         Back to Top &uarr;
       </a>
 
