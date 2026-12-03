@@ -2,1123 +2,703 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Instructional Design &amp; eLearning | Rosetta Lilly</title>
 
-<meta name="description" content="Rosetta Lilly's experience in curriculum leadership, instructional design, complete online course development, Canvas LMS, Cidi Labs, Articulate 360, SCORM, assessment development, accessibility, and learning technology.">
+<meta name="description"
+content="Curriculum leadership, instructional design, eLearning development, graphic design, UX/UI, Canvas, Articulate Storyline, Rise 360, SCORM, LTI and learning technology.">
 
 <style>
 
 :root {
-  --green: #243b32;
-  --green-light: #365748;
-  --cream: #f8f6f0;
-  --gold: #bc9a66;
-  --text: #303530;
-  --muted: #59635b;
-  --border: #dedbd2;
-  --white: #ffffff;
+  --g:#243b32;
+  --deep:#182e26;
+  --gold:#bc9a66;
+  --cream:#f8f6f0;
+  --muted:#59635b;
+  --line:#d9d6cc;
 }
 
 * {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
+  box-sizing:border-box;
 }
 
 body {
-  margin: 0;
-  background: var(--cream);
-  color: var(--text);
-  font: 16px/1.75 "Segoe UI", Arial, sans-serif;
+  margin:0;
+  background:var(--cream);
+  color:var(--g);
+  font:16px/1.65 'Segoe UI',Arial,sans-serif;
 }
 
 a {
-  color: inherit;
+  color:inherit;
 }
 
 a:focus-visible {
-  outline: 3px solid var(--gold);
-  outline-offset: 4px;
+  outline:3px solid var(--gold);
+  outline-offset:4px;
 }
 
-.container {
-  width: min(1160px, 88%);
-  margin: 0 auto;
+.wrap {
+  width:min(1180px,90%);
+  margin:auto;
 }
 
-.eyebrow {
-  color: #866940;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2.2px;
-  text-transform: uppercase;
-}
-
-h1, h2, h3 {
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: normal;
-  line-height: 1.18;
-  margin-top: 0;
-}
-
-h2 {
-  font-size: clamp(34px, 4vw, 50px);
-  color: var(--green);
-  letter-spacing: -1px;
-  margin: 15px 0 22px;
-}
-
-h3 {
-  color: var(--green);
-  font-size: 25px;
+h1,h2,h3 {
+  font-family:Georgia,serif;
+  font-weight:400;
+  line-height:1.12;
+  margin:0;
 }
 
 p {
-  margin: 0 0 20px;
+  margin:0 0 16px;
 }
 
-ul {
-  padding-left: 22px;
-}
-
-li {
-  margin-bottom: 10px;
+.kicker {
+  font-size:11px;
+  letter-spacing:2.4px;
+  text-transform:uppercase;
+  font-weight:700;
+  color:#83663e;
 }
 
 /* NAVIGATION */
 
-header {
-  background: var(--cream);
-  border-bottom: 1px solid var(--border);
-}
-
 nav {
-  min-height: 88px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:24px;
+  min-height:78px;
 }
 
 .logo {
-  font: 25px Georgia, serif;
-  letter-spacing: -0.7px;
-  color: var(--green);
-  text-decoration: none;
+  font:27px Georgia,serif;
+  text-decoration:none;
 }
 
-.nav-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 30px;
+.logo small {
+  font:11px Arial,sans-serif;
+  letter-spacing:1px;
 }
 
-.nav-links a {
-  color: var(--green);
-  font-size: 13px;
-  font-weight: 600;
-  text-decoration: none;
+.navlinks {
+  display:flex;
+  align-items:center;
+  gap:27px;
+  flex-wrap:wrap;
 }
 
-.nav-links a:hover,
-.nav-links a.active {
-  color: #8f6d39;
+.navlinks a {
+  font-size:13px;
+  text-decoration:none;
+  font-weight:600;
 }
 
-.nav-links .nav-contact {
-  background: var(--green);
-  color: white;
-  padding: 10px 20px;
-  border-radius: 3px;
+.navlinks .active {
+  border-bottom:1px solid var(--gold);
 }
 
-.nav-links .nav-contact:hover {
-  background: var(--green-light);
-  color: white;
+.btn {
+  display:inline-block;
+  padding:12px 20px;
+  background:var(--g);
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:700;
+  border:1px solid var(--g);
+}
+
+.quiet {
+  font-size:13px;
+  text-decoration:none;
+  border-bottom:1px solid var(--gold);
+  padding-bottom:4px;
+  font-weight:600;
+}
+
+.btn:hover {
+  filter:brightness(.92);
+}
+
+.quiet:hover {
+  text-decoration:underline;
 }
 
 /* HERO */
 
+.dark,
 .hero {
-  padding: 90px 0 100px;
+  background:var(--deep);
+  color:var(--cream);
 }
 
-.hero-layout {
-  display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  gap: 65px;
-  align-items: center;
+.dark .kicker,
+.hero .kicker {
+  color:#e0c491;
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:50px;
+  align-items:center;
+  padding:65px 0;
 }
 
 .hero h1 {
-  font-size: clamp(48px, 5.8vw, 77px);
-  letter-spacing: -2px;
-  color: var(--green);
-  margin: 22px 0 28px;
+  font-size:clamp(42px,5.4vw,76px);
+  letter-spacing:-2.5px;
+  margin:20px 0;
 }
 
 .hero h1 em {
-  display: block;
-  color: #897046;
-  font-weight: normal;
+  color:#d8bd8c;
+}
+
+.hero p,
+.dark p {
+  color:#d7dfd8;
 }
 
 .hero p {
-  max-width: 650px;
-  font-size: 17px;
-  line-height: 1.9;
-  color: #535c55;
+  max-width:590px;
 }
 
-.project-context {
-  color: #866940;
-  font-size: 13px;
-  font-weight: 700;
-  margin-bottom: 25px;
+.hero .btn,
+.dark .btn {
+  background:#d8bd8c;
+  color:var(--deep);
+  border-color:#d8bd8c;
 }
 
-.hero-panel {
-  background: var(--green);
-  color: white;
-  padding: 36px;
-  min-height: 380px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+.actions {
+  display:flex;
+  align-items:center;
+  gap:24px;
+  flex-wrap:wrap;
+  margin-top:24px;
 }
 
-.hero-panel .eyebrow {
-  color: #d6b984;
+/* SIGNATURE LEARNING ARTWORK */
+
+.art {
+  position:relative;
+  min-height:340px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
 }
 
-.hero-panel h2 {
-  color: white;
-  font-size: clamp(29px, 3vw, 39px);
-  margin: 22px 0;
+.art svg {
+  display:block;
+  width:100%;
+  max-width:440px;
+  height:auto;
 }
 
-.hero-panel p {
-  color: #d9e3da;
-  font-size: 14px;
+/* SHARED SECTION STYLING */
+
+.section {
+  padding:54px 0;
 }
 
-.hero-panel-bottom {
-  border-top: 1px solid #657b6b;
-  padding-top: 22px;
-  color: #e8dfcb;
-  font-size: 13px;
+.section h2 {
+  font-size:clamp(32px,4vw,50px);
+  letter-spacing:-1px;
+  margin:10px 0 20px;
 }
 
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 20px;
+.section h3 {
+  font-size:25px;
+  margin:10px 0 12px;
 }
 
-/* BUTTONS AND LINKS */
-
-.course-launch {
-  display: inline-block;
-  background: var(--green);
-  color: var(--white);
-  padding: 14px 22px;
-  border-radius: 3px;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  line-height: 1.5;
-  margin-top: 10px;
-  transition: background 0.2s ease;
+.section p {
+  color:var(--muted);
 }
 
-.course-launch:hover {
-  background: var(--green-light);
+.section.dark p {
+  color:#d7dfd8;
 }
 
-.course-launch-note {
-  display: block;
-  margin-top: 9px;
-  font-size: 12px;
-  color: var(--muted);
+.tint {
+  background:#e5e9e0;
 }
 
-.text-link,
-.image-link {
-  display: inline-block;
-  color: var(--green);
-  font-size: 13px;
-  font-weight: 700;
-  text-decoration: none;
-  border-bottom: 1px solid var(--gold);
-  padding-bottom: 4px;
+.split {
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:55px;
+  align-items:start;
 }
 
-.image-link {
-  margin-top: 10px;
+.note {
+  font-size:12px;
+  margin-top:18px;
 }
 
-.text-link:hover,
-.image-link:hover {
-  color: #8f6d39;
+/* INTERACTIVE RISE COURSES */
+
+.courses {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;
+  margin-top:25px;
 }
 
-/* SECTION STRUCTURE */
-
-.content-section {
-  padding: 95px 0;
+.course {
+  display:flex;
+  flex-direction:column;
+  background:white;
+  border:1px solid var(--line);
+  min-width:0;
 }
 
-.section-light {
-  background: var(--cream);
+.course-art {
+  background:var(--g);
+  color:var(--cream);
+  min-height:205px;
+  padding:25px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  position:relative;
+  overflow:hidden;
 }
 
-.section-tint {
-  background: #efede6;
+.course-art::after {
+  content:"";
+  position:absolute;
+  width:160px;
+  height:160px;
+  border:1px solid currentColor;
+  border-radius:50%;
+  right:-70px;
+  bottom:-85px;
+  opacity:.2;
+  pointer-events:none;
 }
 
-.section-heading {
-  max-width: 850px;
-  margin-bottom: 40px;
+.course-art .kicker {
+  color:#e0c491;
 }
 
-.section-heading p {
-  color: var(--muted);
-  line-height: 1.9;
-  font-size: 16px;
+.course:nth-child(2) .course-art {
+  background:#e8dfcd;
+  color:var(--g);
 }
 
-.section-action {
-  margin-top: 30px;
+.course:nth-child(3) .course-art {
+  background:#dce5da;
+  color:var(--g);
 }
 
-/* OVERVIEW */
-
-.overview-grid {
-  display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  gap: 85px;
+.course:nth-child(2) .kicker,
+.course:nth-child(3) .kicker {
+  color:#83663e;
 }
 
-.overview-copy p {
-  color: var(--muted);
-  line-height: 1.95;
+.course-art h3 {
+  font-size:clamp(25px,2.5vw,32px);
+  position:relative;
+  z-index:1;
 }
 
-.overview-quote {
-  padding: 28px 30px;
-  border-left: 3px solid var(--gold);
-  background: #eae6dc;
-  color: var(--green);
-  font-family: Georgia, serif;
-  font-size: 23px;
-  line-height: 1.55;
-  margin-top: 25px;
+.course-body {
+  padding:23px;
+  display:flex;
+  flex:1;
+  flex-direction:column;
 }
 
-/* CURRICULUM AND INSTRUCTIONAL LEADERSHIP */
-
-.leadership-section {
-  background: var(--green);
-  color: white;
-  padding: 90px 0;
+.course-body p {
+  font-size:14px;
 }
 
-.leadership-section .eyebrow {
-  color: #d6b984;
+.course-body .btn {
+  margin-top:auto;
+  text-align:center;
 }
 
-.leadership-section h2 {
-  color: white;
+/* FEATURED CANVAS PROJECT */
+
+.featured {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
 }
 
-.leadership-section .section-heading p {
-  color: #dce5de;
+.screen {
+  margin:0;
+  padding:20px;
+  background:#d0dbd0;
+  min-width:0;
 }
 
-.leadership-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+.screen img {
+  display:block;
+  width:100%;
+  height:auto;
+  background:white;
+  border:6px solid white;
+  box-shadow:0 10px 24px #243b3220;
 }
 
-.leadership-card {
-  background: #344e40;
-  padding: 30px;
-  border-top: 3px solid var(--gold);
+.screen figcaption {
+  font-size:12px;
+  margin-top:12px;
 }
 
-.leadership-card span {
-  color: #d6b984;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+.feature-copy h3 {
+  font-size:32px;
 }
 
-.leadership-card h3 {
-  color: white;
-  font-size: 26px;
-  margin: 20px 0 15px;
+.feature-copy p {
+  font-size:15px;
 }
 
-.leadership-card p {
-  color: #dce5de;
-  font-size: 14px;
-  line-height: 1.85;
-  margin: 0;
-}
-
-/* FEATURED COURSE */
-
-.featured-course {
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  background: white;
-  border: 1px solid var(--border);
-  overflow: hidden;
-}
-
-.featured-copy {
-  padding: 44px;
-}
-
-.featured-copy h3 {
-  font-size: clamp(29px, 3vw, 41px);
-  margin: 18px 0;
-}
-
-.featured-copy p {
-  color: var(--muted);
-  font-size: 15px;
-}
-
-.featured-copy ul {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.featured-image {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  background: #dfe6df;
-  padding: 35px;
-}
-
-.featured-image img {
-  display: block;
-  width: 100%;
-  background: white;
-  padding: 9px;
-  border: 1px solid #c5cdc3;
-  box-shadow: 0 16px 32px #243b3226;
-}
-
-.featured-image span {
-  color: var(--green);
-  font-size: 12px;
-  font-weight: 600;
-  margin-top: 20px;
-}
-
-.course-purpose {
-  background: #f3f1ea;
-  border-left: 3px solid var(--gold);
-  padding: 22px;
-  margin-top: 25px;
-}
-
-.course-purpose strong {
-  display: block;
-  color: var(--green);
-  font-size: 14px;
-  margin-bottom: 10px;
-}
-
-.course-purpose p {
-  margin: 0;
-  font-size: 14px;
-}
-
-/* CANVAS DESIGN FEATURES */
-
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
-}
-
-.feature {
-  border-top: 2px solid var(--gold);
-  padding: 24px 8px 10px 0;
-}
-
-.feature-number {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  color: #866940;
-}
-
-.feature h3 {
-  font-size: 25px;
-  margin: 20px 0 12px;
-}
-
-.feature p {
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.85;
-}
-
-/* ASSIGNMENT EXAMPLES */
-
-.assignment-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-}
-
-.assignment-card {
-  background: white;
-  border: 1px solid var(--border);
-  padding: 35px;
-}
-
-.assignment-card h3 {
-  margin: 18px 0;
-  font-size: 29px;
-}
-
-.assignment-card p,
-.assignment-card li {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.assignment-card ul {
-  margin-bottom: 20px;
-}
-
-.assignment-label {
-  color: #866940;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-}
-
-/* SCREENSHOT GALLERY */
+/* CANVAS GALLERY */
 
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:24px;
+  margin-top:26px;
 }
 
-.gallery-card {
-  background: white;
-  border: 1px solid var(--border);
-  overflow: hidden;
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
+.sample {
+  margin:0;
+  border:1px solid var(--line);
+  background:white;
+  min-width:0;
 }
 
-.gallery-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 32px #243b321c;
+.sample-image {
+  display:block;
+  padding:15px;
+  background:#e5e9e0;
 }
 
-.gallery-image {
-  background: #e5e8e2;
-  padding: 18px;
-  display: block;
+.sample img {
+  display:block;
+  width:100%;
+  height:270px;
+  object-fit:contain;
+  object-position:top center;
+  background:white;
 }
 
-.gallery-image img {
-  display: block;
-  width: 100%;
-  height: 275px;
-  object-fit: contain;
-  object-position: top center;
-  background: white;
+.sample figcaption {
+  padding:23px;
 }
 
-.gallery-content {
-  padding: 27px;
+.sample p {
+  font-size:14px;
+  margin-bottom:12px;
 }
 
-.gallery-content h3 {
-  margin: 12px 0;
-  font-size: 24px;
+.sample h3 {
+  font-size:26px;
 }
 
-.gallery-content p {
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.85;
+/* APPLIED ASSESSMENTS */
+
+.assessments {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:30px;
+  margin-top:25px;
 }
 
-.gallery-note {
-  margin-top: 28px;
-  color: #6b726a;
-  font-size: 13px;
+.assessment {
+  border-top:2px solid var(--gold);
+  padding-top:18px;
 }
 
-/* DESIGN PROCESS */
-
-.process-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+.assessment p {
+  font-size:15px;
 }
 
-.process-step {
-  background: white;
-  border-top: 3px solid var(--gold);
-  padding: 30px 25px;
+.assessment ul {
+  padding-left:20px;
+  font-size:14px;
+  color:var(--muted);
 }
 
-.process-step span {
-  color: #866940;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
+/* LEADERSHIP AND DESIGN PROCESS */
+
+.phases {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:24px;
+  margin-top:26px;
 }
 
-.process-step h3 {
-  margin: 22px 0 12px;
-  font-size: 25px;
+.phase {
+  border-top:1px solid var(--gold);
+  padding-top:17px;
 }
 
-.process-step p {
-  color: var(--muted);
-  font-size: 14px;
-  margin: 0;
+.phase strong {
+  font:36px Georgia,serif;
+  color:#e8d3aa;
 }
 
-/* INTERACTIVE ARTICULATE MODULES */
-
-.module-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+.phase p {
+  font-size:14px;
+  margin:0;
 }
 
-.module-card {
-  display: flex;
-  flex-direction: column;
-  background: white;
-  border: 1px solid var(--border);
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
+/* LEARNING TECHNOLOGY */
+
+.rows {
+  border-top:1px solid var(--line);
 }
 
-.module-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 32px #243b321c;
+.entry {
+  padding:17px 0;
+  border-bottom:1px solid var(--line);
 }
 
-.module-art {
-  background: var(--green);
-  color: white;
-  min-height: 195px;
-  padding: 29px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+.entry p {
+  font-size:14px;
+  margin:0;
 }
 
-.module-art span {
-  color: #d6b984;
-  font-size: 11px;
-  letter-spacing: 1.5px;
-  font-weight: 700;
-}
+/* MULTIMEDIA FEATURE */
 
-.module-art h3 {
-  color: white;
-  font-size: 26px;
-  margin: 25px 0 0;
-}
-
-.module-body {
-  padding: 25px;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-}
-
-.module-body p {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.module-tool {
-  color: #866940;
-  font-size: 12px;
-  font-weight: 700;
-  margin-bottom: 15px;
-}
-
-.module-actions {
-  margin-top: auto;
-  padding-top: 15px;
-}
-
-.module-actions .course-launch {
-  display: block;
-  text-align: center;
-}
-
-.module-actions .course-launch-note {
-  text-align: center;
-}
-
-/* SCORM AND LMS INTEGRATION */
-
-.integration-section {
-  background: #e3e8df;
-  padding: 85px 0;
-}
-
-.integration-grid {
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 70px;
-  align-items: start;
-}
-
-.integration-grid p {
-  color: var(--muted);
-  line-height: 1.9;
-}
-
-.integration-panel {
-  background: white;
-  border: 1px solid #cfd8ce;
-  padding: 32px;
-}
-
-.integration-panel h3 {
-  margin: 15px 0;
-}
-
-.integration-item {
-  border-top: 1px solid var(--border);
-  padding: 20px 0;
-}
-
-.integration-item:last-child {
-  padding-bottom: 0;
-}
-
-.integration-item strong {
-  color: var(--green);
-  display: block;
-  margin-bottom: 8px;
-  font-size: 15px;
-}
-
-.integration-item p {
-  font-size: 14px;
-  margin: 0;
-}
-
-/* VIDEO */
-
-.video-panel {
-  display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  background: var(--green);
-  color: white;
+.video-feature {
+  display:grid;
+  grid-template-columns:.75fr 1.25fr;
+  background:var(--g);
+  color:var(--cream);
+  overflow:hidden;
 }
 
 .video-art {
-  padding: 45px;
-  background: #344e40;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  min-height: 340px;
+  background:#344e40;
+  padding:30px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  min-height:240px;
+  text-align:center;
 }
 
-.video-art .eyebrow {
-  color: #d6b984;
+.video-art svg {
+  width:110px;
+  height:110px;
+  margin-bottom:15px;
 }
 
-.video-art strong {
-  font-family: Georgia, serif;
-  font-size: 64px;
-  font-weight: normal;
-  line-height: 1;
+.video-art .kicker {
+  color:#e0c491;
 }
 
-.video-art p {
-  color: #e8dfcb;
-  margin: 0;
-  font-size: 13px;
+.video-copy {
+  padding:32px;
 }
 
-.video-content {
-  padding: 45px;
+.video-copy .kicker {
+  color:#e0c491;
 }
 
-.video-content h3 {
-  color: white;
-  font-size: 35px;
-  margin: 15px 0 25px;
+.video-copy h3 {
+  font-size:32px;
 }
 
-.video-content p {
-  color: #dce5de;
-  font-size: 15px;
+.video-copy p {
+  color:#d7dfd8;
+  font-size:15px;
 }
 
-.available {
-  display: inline-block;
-  border: 1px solid #bca87e;
-  color: #e8dfcb;
-  padding: 10px 15px;
-  font-size: 13px;
-  margin-top: 10px;
+.video-copy .quiet {
+  color:#e8d3aa;
 }
 
-.permission-note {
-  font-size: 12px !important;
-  color: #bdcfc2 !important;
-  margin-top: 18px;
+/* PROFESSIONAL EXPERTISE */
+
+.skills {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 34px;
+  margin-top:24px;
 }
 
-/* LEARNING TECHNOLOGY AND PROFESSIONAL SKILLS */
-
-.tools-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+.skill {
+  border-top:1px solid var(--line);
+  padding:20px 0;
 }
 
-.tool-card {
-  padding: 30px;
-  background: white;
-  border: 1px solid var(--border);
+.skill h3 {
+  margin:0 0 10px;
 }
 
-.tool-card h3 {
-  font-size: 23px;
-  margin-bottom: 13px;
+.skill p {
+  font-size:14px;
+  margin:0;
 }
 
-.tool-card p {
-  color: var(--muted);
-  font-size: 15px;
-  margin: 0 0 15px;
-}
-
-.tool-card p:last-child {
-  margin-bottom: 0;
-}
-
-.tool-card .tool-purpose {
-  color: #74664f;
-  font-size: 13px;
-  border-top: 1px solid var(--border);
-  padding-top: 15px;
-}
-
-.certification-panel {
-  margin-top: 24px;
-  padding: 30px 32px;
-  background: #e8e2d6;
-  border-left: 3px solid var(--gold);
-}
-
-.certification-panel h3 {
-  font-size: 27px;
-  margin: 15px 0 20px;
-}
-
-.certification-panel p {
-  color: var(--muted);
-  font-size: 15px;
-  margin: 8px 0;
+.certifications {
+  border-top:1px solid var(--line);
+  padding-top:20px;
+  margin-top:10px;
 }
 
 /* RELATED PROJECTS */
 
-.related-section {
-  padding: 85px 0;
+.related {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:24px;
+  margin-bottom:20px;
 }
 
-.related-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
+.related a {
+  border-top:1px solid var(--line);
+  padding:16px 0;
+  text-decoration:none;
+  font:23px Georgia,serif;
 }
 
-.related-card {
-  background: white;
-  border: 1px solid var(--border);
-  padding: 28px;
-  text-decoration: none;
-  display: flex;
-  flex-direction: column;
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
-}
-
-.related-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 30px #243b321c;
-}
-
-.related-card h3 {
-  margin: 20px 0 15px;
-  font-size: 26px;
-}
-
-.related-card p {
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.85;
-}
-
-.related-link {
-  color: var(--green);
-  font-size: 13px;
-  font-weight: 700;
-  margin-top: auto;
-}
-
-/* CLOSING */
-
-.closing-section {
-  background: #efede6;
-  padding: 85px 0;
-}
-
-.closing-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 65px;
-  align-items: start;
-}
-
-.closing-grid p {
-  color: var(--muted);
-  font-size: 16px;
-  line-height: 1.9;
-}
-
-.back-link {
-  display: inline-block;
-  color: var(--green);
-  border-bottom: 1px solid var(--gold);
-  text-decoration: none;
-  padding-bottom: 6px;
-  font-weight: 700;
-  font-size: 14px;
-  margin-top: 15px;
+.related a span {
+  display:block;
+  font:600 13px 'Segoe UI',Arial,sans-serif;
+  margin-top:12px;
 }
 
 /* FOOTER */
 
+.foot {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:24px;
+}
+
+.foot h2 {
+  font-size:38px;
+  margin:9px 0;
+}
+
 footer {
-  background: var(--green);
-  color: white;
-  padding: 75px 0 30px;
+  padding:36px 0 18px;
 }
 
-.footer-main {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: 40px;
-  padding-bottom: 55px;
+.copyright {
+  border-top:1px solid #52675a;
+  padding-top:14px;
+  margin-top:25px;
+  color:#d7dfd8;
+  font-size:11px;
 }
 
-footer .eyebrow {
-  color: #d6b984;
-}
+/* TABLET RESPONSIVE DESIGN */
 
-footer h2 {
-  color: white;
-  font-size: clamp(38px, 5vw, 58px);
-  margin: 18px 0;
-}
+@media(max-width:950px) {
 
-footer p {
-  color: #d8e2da;
-  max-width: 570px;
-}
-
-.footer-button {
-  display: inline-block;
-  background: var(--gold);
-  color: #1b2c24;
-  padding: 15px 27px;
-  font-weight: 700;
-  font-size: 14px;
-  text-decoration: none;
-  white-space: nowrap;
-  border-radius: 3px;
-}
-
-.footer-button:hover {
-  background: #d5b784;
-}
-
-.footer-bottom {
-  border-top: 1px solid #ffffff38;
-  padding-top: 25px;
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-  flex-wrap: wrap;
-  font-size: 12px;
-  color: #c8d3cb;
-}
-
-.footer-bottom a {
-  color: #d6b984;
-  text-decoration: none;
-}
-
-/* TABLET */
-
-@media (max-width: 900px) {
-
-  .hero-layout,
-  .overview-grid,
-  .closing-grid,
-  .integration-grid {
-    gap: 35px;
+  .hero-grid,
+  .split,
+  .featured {
+    gap:30px;
   }
 
-  .feature-grid,
-  .process-grid,
-  .leadership-grid,
-  .module-grid,
-  .related-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .courses {
+    gap:14px;
+  }
+
+  .course-art,
+  .course-body {
+    padding:20px;
   }
 
 }
 
-/* MOBILE */
+/* MOBILE RESPONSIVE DESIGN */
 
-@media (max-width: 700px) {
+@media(max-width:740px) {
 
   nav {
-    padding: 20px 0;
-    min-height: auto;
-    align-items: flex-start;
+    flex-direction:column;
+    align-items:start;
+    padding:18px 0;
   }
 
-  .nav-links {
-    gap: 14px;
+  .navlinks {
+    gap:15px;
   }
 
-  .nav-links a {
-    font-size: 12px;
-  }
-
-  .nav-links .nav-contact {
-    padding: 7px 12px;
-  }
-
-  .hero {
-    padding: 60px 0 70px;
-  }
-
-  .hero-layout,
-  .overview-grid,
-  .featured-course,
-  .assignment-grid,
+  .hero-grid,
+  .split,
+  .featured,
+  .courses,
   .gallery,
-  .video-panel,
-  .tools-grid,
-  .closing-grid,
-  .integration-grid,
-  .leadership-grid,
-  .related-grid {
-    grid-template-columns: 1fr;
+  .assessments,
+  .video-feature,
+  .skills,
+  .related {
+    grid-template-columns:1fr;
+    gap:24px;
+  }
+
+  .hero-grid {
+    padding:42px 0;
   }
 
   .hero h1 {
-    font-size: clamp(43px, 10vw, 60px);
+    letter-spacing:-1.5px;
   }
 
-  .hero-panel {
-    min-height: 260px;
-    padding: 28px;
+  .art {
+    min-height:250px;
   }
 
-  .content-section,
-  .leadership-section,
-  .integration-section,
-  .related-section,
-  .closing-section {
-    padding: 65px 0;
+  .art svg {
+    max-width:340px;
   }
 
-  .featured-copy,
-  .video-content,
-  .video-art,
-  .assignment-card {
-    padding: 28px;
+  .section {
+    padding:38px 0;
   }
 
-  .featured-image {
-    padding: 25px;
+  .course-art {
+    min-height:165px;
   }
 
-  .feature-grid,
-  .process-grid,
-  .module-grid {
-    grid-template-columns: 1fr;
+  .sample img {
+    height:auto;
+    max-height:280px;
   }
 
-  .gallery-image img {
-    height: 260px;
+  .phases {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:20px;
   }
 
-  .footer-main {
-    flex-direction: column;
-    align-items: flex-start;
+  .video-copy {
+    padding:24px;
   }
 
-  footer {
-    padding-top: 60px;
+  .foot {
+    display:block;
   }
 
-}
-
-@media (prefers-reduced-motion: reduce) {
-
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    transition: none !important;
+  .foot .btn {
+    margin-top:12px;
   }
 
 }
 
 </style>
+
 </head>
 
 <body>
@@ -1127,25 +707,25 @@ footer p {
 
 <header>
 
-  <nav class="container">
+  <nav class="wrap" aria-label="Main navigation">
 
     <a class="logo" href="index.html">
-      Rosetta Lilly
+      Rosetta Lilly <small>MS, MA</small>
     </a>
 
-    <div class="nav-links">
+    <div class="navlinks">
 
       <a href="index.html">Home</a>
 
       <a href="about.html">About</a>
 
-      <a href="portfolio.html" class="active">
+      <a class="active" href="portfolio.html">
         Portfolio
       </a>
 
       <a href="expertise.html">Expertise</a>
 
-      <a href="contact.html" class="nav-contact">
+      <a class="btn" href="contact.html">
         Contact
       </a>
 
@@ -1161,472 +741,41 @@ footer p {
 
 <section class="hero">
 
-  <div class="container hero-layout">
+  <div class="wrap hero-grid">
 
     <div>
 
-      <div class="eyebrow">
-        Curriculum Leadership / Instructional Design /
-        Learning Technology
+      <div class="kicker">
+        Instructional design / Learning technology
       </div>
 
       <h1>
-        Leading curriculum.
-        <em>Designing learning.</em>
+        Leading curriculum.<br>
+        <em>Designing learning.</em><br>
         Building experiences.
       </h1>
 
-      <div class="project-context">
-        Curriculum Development | Learning &amp; Development |
-        Instructional Design
-      </div>
-
       <p>
-        My experience combines curriculum leadership
-        with hands-on instructional design.
-        I have developed academic programs,
-        complete online courses, assessments,
-        interactive eLearning modules,
-        and instructional multimedia.
+        My experience combines curriculum
+        leadership with hands-on instructional
+        design, graphic design, UX/UI and
+        educational technology. I develop
+        complete online courses, interactive
+        eLearning, assessments and digital
+        learning environments.
       </p>
 
-      <p>
-        As Program Director, I developed curriculum,
-        supported faculty, reviewed instructional quality,
-        and used student performance data to identify
-        opportunities for improving the learning experience.
-      </p>
+      <div class="actions">
 
-      <div class="hero-actions">
+        <a class="btn" href="#interactive-learning">
 
-        <a class="course-launch"
-           href="#interactive-learning">
-
-          Explore Interactive Courses &rarr;
+          Explore live courses &rarr;
 
         </a>
 
-        <a class="text-link"
-           href="#work-samples">
+        <a class="quiet" href="#work-samples">
 
-          View Canvas Work Samples
-
-        </a>
-
-      </div>
-
-      <span class="course-launch-note">
-        Three interactive Articulate Rise 360 modules.
-        No login required.
-      </span>
-
-    </div>
-
-    <aside class="hero-panel">
-
-      <div class="eyebrow">
-        Curriculum &amp; Learning Development
-      </div>
-
-      <div>
-
-        <h2>
-          Leading the work.
-          Understanding how to build it.
-        </h2>
-
-        <p>
-          From program-level curriculum planning
-          to individual learning activities,
-          assessments, and digital course development.
-        </p>
-
-      </div>
-
-      <div class="hero-panel-bottom">
-        Curriculum Leadership |
-        Canvas LMS |
-        Articulate 360 |
-        Cidi Labs |
-        SCORM |
-        Multimedia
-      </div>
-
-    </aside>
-
-  </div>
-
-</section>
-
-<!-- OVERVIEW -->
-
-<section class="content-section section-tint">
-
-  <div class="container overview-grid">
-
-    <div>
-
-      <div class="eyebrow">
-        My Approach to Learning Development
-      </div>
-
-      <h2>
-        Connecting curriculum,
-        technology, and the
-        learner experience.
-      </h2>
-
-      <div class="overview-quote">
-        Understanding what learners need,
-        developing the appropriate learning experience,
-        and evaluating how well it supports their success.
-      </div>
-
-    </div>
-
-    <div class="overview-copy">
-
-      <p>
-        My background as both an educator
-        and a Program Director has shaped
-        how I approach instructional design
-        and curriculum development.
-      </p>
-
-      <p>
-        At Bryan University, I developed
-        curriculum for four online certificate
-        and associate degree programs in
-        UX/UI Design and Graphic Design.
-        My responsibilities included program
-        learning outcomes, course sequencing,
-        course development, assessment alignment,
-        faculty support, and ongoing
-        curriculum improvement.
-      </p>
-
-      <p>
-        I also developed complete online courses
-        and learning materials using Canvas,
-        Articulate 360, instructional multimedia,
-        and digital design tools.
-        My course development experience includes
-        organizing content, creating assignments,
-        developing assessments and rubrics,
-        and customizing learning environments.
-      </p>
-
-      <p>
-        Because I was responsible for student
-        retention and academic performance,
-        I also considered how course organization,
-        clear instructions, technology readiness,
-        and student support could affect
-        the overall learning experience.
-      </p>
-
-      <p>
-        My leadership experience allows me
-        to understand how individual learning
-        activities fit within a larger curriculum
-        and how faculty, technology, and
-        instructional quality contribute
-        to program delivery.
-      </p>
-
-      <a class="text-link"
-         href="program-development.html">
-
-        Explore My Program &amp; Curriculum Leadership
-        &rarr;
-
-      </a>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- CURRICULUM AND INSTRUCTIONAL LEADERSHIP -->
-
-<section class="leadership-section">
-
-  <div class="container">
-
-    <div class="section-heading">
-
-      <div class="eyebrow">
-        01 / Curriculum &amp; Instructional Leadership
-      </div>
-
-      <h2>
-        Responsibilities that extend
-        beyond course development.
-      </h2>
-
-      <p>
-        My instructional design work was part of
-        a broader responsibility for developing,
-        implementing, and managing academic programs.
-        I worked at both the program level and
-        the individual course level.
-      </p>
-
-    </div>
-
-    <div class="leadership-grid">
-
-      <article class="leadership-card">
-
-        <span>
-          01 / Curriculum Development
-        </span>
-
-        <h3>
-          Program &amp; Course Alignment
-        </h3>
-
-        <p>
-          Developed program curriculum,
-          course sequences, learning outcomes,
-          and assessment alignment across
-          four online academic programs.
-        </p>
-
-      </article>
-
-      <article class="leadership-card">
-
-        <span>
-          02 / Learning Development
-        </span>
-
-        <h3>
-          Complete Course Development
-        </h3>
-
-        <p>
-          Developed online courses,
-          instructional content,
-          learning activities,
-          assignments, assessments,
-          and digital learning resources.
-        </p>
-
-      </article>
-
-      <article class="leadership-card">
-
-        <span>
-          03 / Faculty Leadership
-        </span>
-
-        <h3>
-          Supporting Instructional Delivery
-        </h3>
-
-        <p>
-          Recruited, onboarded, trained,
-          coached, and supervised faculty,
-          providing support related to
-          course delivery and instructional
-          expectations.
-        </p>
-
-      </article>
-
-      <article class="leadership-card">
-
-        <span>
-          04 / Curriculum Improvement
-        </span>
-
-        <h3>
-          Project-Based Learning
-        </h3>
-
-        <p>
-          Led curriculum improvements
-          that emphasized practical
-          assignments, applied learning,
-          professional portfolios,
-          and workforce preparation.
-        </p>
-
-      </article>
-
-      <article class="leadership-card">
-
-        <span>
-          05 / Learning Quality
-        </span>
-
-        <h3>
-          Assessment &amp; Quality Assurance
-        </h3>
-
-        <p>
-          Developed program assessment plans,
-          reviewed curriculum alignment,
-          supported accessibility practices,
-          and evaluated opportunities
-          to improve instructional quality.
-        </p>
-
-      </article>
-
-      <article class="leadership-card">
-
-        <span>
-          06 / Learner Success
-        </span>
-
-        <h3>
-          Using Analytics to Guide Improvement
-        </h3>
-
-        <p>
-          Used student performance data,
-          retention information, and faculty
-          feedback to identify concerns
-          and develop improvements to
-          learning and student support processes.
-        </p>
-
-      </article>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- COMPLETE COURSE DEVELOPMENT -->
-
-<section class="content-section section-light">
-
-  <div class="container">
-
-    <div class="section-heading">
-
-      <div class="eyebrow">
-        02 / Featured Course Development Project
-      </div>
-
-      <h2>
-        Complete Online Course
-        Design &amp; Development
-      </h2>
-
-      <p>
-        Developing an entire online course
-        involves establishing learning objectives,
-        organizing content, creating assessments,
-        designing navigation, and considering
-        the support learners need throughout
-        the course.
-      </p>
-
-    </div>
-
-    <div class="featured-course">
-
-      <div class="featured-copy">
-
-        <div class="eyebrow">
-          Canvas LMS / Student Readiness
-        </div>
-
-        <h3>
-          UNV-101UX: Student Success &amp;
-          Technology Foundations
-        </h3>
-
-        <p>
-          I designed and developed this online
-          course to help incoming students
-          build the academic and technology
-          skills needed to succeed in an
-          online learning environment.
-        </p>
-
-        <p>
-          The course covers study strategies,
-          time management, academic goal setting,
-          communication, and foundational
-          technology skills.
-        </p>
-
-        <p>
-          <strong>My development responsibilities:</strong>
-        </p>
-
-        <ul>
-
-          <li>
-            Designed the complete online
-            course structure and learning experience.
-          </li>
-
-          <li>
-            Developed course content and
-            weekly learning activities.
-          </li>
-
-          <li>
-            Created a consistent Canvas
-            layout and navigation structure.
-          </li>
-
-          <li>
-            Incorporated student orientation,
-            course expectations, and
-            academic support resources.
-          </li>
-
-          <li>
-            Integrated instructional materials
-            supporting academic and technology readiness.
-          </li>
-
-        </ul>
-
-        <div class="course-purpose">
-
-          <strong>
-            The purpose behind the course
-          </strong>
-
-          <p>
-            The course supports students
-            transitioning into online learning
-            by helping them understand
-            academic expectations, develop
-            foundational skills, and prepare
-            for their coursework.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="featured-image">
-
-        <img
-          src="unv101ux-canvas-home.webp"
-          alt="UNV-101UX Student Success and Technology Foundations Canvas homepage">
-
-        <span>
-          Featured Work Sample / UNV-101UX
-        </span>
-
-        <a class="image-link"
-           href="unv101ux-canvas-home.webp"
-           target="_blank"
-           rel="noopener noreferrer">
-
-          View Full Screenshot &rarr;
+          View Canvas samples
 
         </a>
 
@@ -1634,56 +783,170 @@ footer p {
 
     </div>
 
+    <!-- SIGNATURE LEARNING ARTWORK -->
+
+    <div class="art">
+
+      <svg viewBox="0 0 440 380"
+           fill="none"
+           aria-hidden="true">
+
+        <circle cx="220"
+                cy="177"
+                r="166"
+                stroke="#bc9a66"
+                opacity=".4"/>
+
+        <circle cx="220"
+                cy="177"
+                r="145"
+                stroke="#bc9a66"
+                opacity=".2"/>
+
+        <path d="M54 177H386 M220 11V343"
+              stroke="#bc9a66"
+              opacity=".12"/>
+
+        <!-- LAPTOP SCREEN -->
+
+        <rect x="86"
+              y="91"
+              width="268"
+              height="173"
+              rx="5"
+              fill="#243b32"
+              stroke="#d8bd8c"
+              stroke-width="2"/>
+
+        <path d="M86 116H354"
+              stroke="#d8bd8c"/>
+
+        <circle cx="99" cy="104" r="3"
+                fill="#d8bd8c"/>
+
+        <circle cx="110" cy="104" r="3"
+                fill="#d8bd8c"
+                opacity=".6"/>
+
+        <circle cx="121" cy="104" r="3"
+                fill="#d8bd8c"
+                opacity=".35"/>
+
+        <!-- COURSE NAVIGATION -->
+
+        <path d="M150 116V264"
+              stroke="#d8bd8c"
+              opacity=".55"/>
+
+        <g stroke="#d8bd8c"
+           opacity=".55"
+           stroke-width="2">
+
+          <path d="M99 138H136"/>
+          <path d="M99 154H130"/>
+          <path d="M99 170H137"/>
+          <path d="M99 186H125"/>
+          <path d="M99 202H132"/>
+
+        </g>
+
+        <!-- COURSE CONTENT -->
+
+        <rect x="164"
+              y="130"
+              width="176"
+              height="51"
+              fill="#d8bd8c"
+              opacity=".8"/>
+
+        <path d="M179 146H277 M179 156H251"
+              stroke="#243b32"
+              stroke-width="3"/>
+
+        <rect x="164"
+              y="191"
+              width="83"
+              height="57"
+              stroke="#d8bd8c"/>
+
+        <rect x="257"
+              y="191"
+              width="83"
+              height="57"
+              stroke="#d8bd8c"/>
+
+        <path d="M178 207H230 M178 219H218
+                 M271 207H323 M271 219H309"
+              stroke="#d8bd8c"
+              opacity=".65"/>
+
+        <path d="M67 277H373L350 289H90Z"
+              fill="#bc9a66"/>
+
+        <text x="220"
+              y="326"
+              fill="#d8bd8c"
+              font-family="Georgia"
+              font-size="19"
+              text-anchor="middle">
+
+          Learning by design
+
+        </text>
+
+        <text x="220"
+              y="350"
+              fill="#d8bd8c"
+              font-family="Arial"
+              font-size="9"
+              letter-spacing="2"
+              text-anchor="middle">
+
+          CURRICULUM / TECHNOLOGY / EXPERIENCE
+
+        </text>
+
+      </svg>
+
+    </div>
+
   </div>
 
 </section>
 
-<!-- INTERACTIVE ARTICULATE COURSES -->
+<!-- LIVE INTERACTIVE LEARNING SAMPLES -->
 
-<section class="content-section section-tint"
+<section class="section"
          id="interactive-learning">
 
-  <div class="container">
+  <div class="wrap">
 
-    <div class="section-heading">
-
-      <div class="eyebrow">
-        03 / Interactive eLearning Work Samples
-      </div>
-
-      <h2>
-        Experience the learning.
-      </h2>
-
-      <p>
-        These interactive modules demonstrate
-        my hands-on experience using Articulate
-        Rise 360 to develop self-paced learning
-        experiences across design, accessibility,
-        and technical training.
-      </p>
-
-      <p>
-        Each module can be explored directly
-        from this portfolio, allowing you to
-        experience the learning materials
-        rather than simply reviewing screenshots
-        or static documents.
-      </p>
-
+    <div class="kicker">
+      Live work samples / Articulate Rise 360
     </div>
 
-    <div class="module-grid">
+    <h2>
+      Experience the learning.
+    </h2>
 
-      <!-- MODULE 01: INCLUSIVE DESIGN -->
+    <p>
+      Explore three interactive eLearning
+      modules demonstrating self-paced
+      learning development across
+      design, accessibility and technology.
+    </p>
 
-      <article class="module-card">
+    <div class="courses">
 
-        <div class="module-art">
+      <!-- COURSE 01 -->
 
-          <span>
-            MODULE 01 / INCLUSIVE DESIGN
-          </span>
+      <article class="course">
+
+        <div class="course-art">
+
+          <div class="kicker">
+            01 / Inclusive design
+          </div>
 
           <h3>
             Understanding Inclusive Design Fundamentals
@@ -1691,57 +954,37 @@ footer p {
 
         </div>
 
-        <div class="module-body">
-
-          <div class="module-tool">
-            Articulate Rise 360 | Accessibility
-          </div>
+        <div class="course-body">
 
           <p>
-            Introduces inclusive design principles
-            and encourages learners to consider
-            how different users experience
-            digital products and services.
-          </p>
-
-          <p>
-            Includes visual examples,
-            accessibility considerations,
-            learner scenarios,
+            Inclusive design principles,
+            accessibility, learner scenarios
             and practical design decisions.
           </p>
 
-          <div class="module-actions">
+          <a class="btn"
+             href="rise-inclusive-design/index.html"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Launch Understanding Inclusive Design Fundamentals in a new tab">
 
-            <a class="course-launch"
-               href="rise-inclusive-design/index.html"
-               target="_blank"
-               rel="noopener noreferrer"
-               aria-label="Launch Understanding Inclusive Design Fundamentals in a new tab">
+            Launch course &#8599;
 
-              Launch Interactive Course &rarr;
-
-            </a>
-
-            <span class="course-launch-note">
-              Opens in a new browser tab.
-            </span>
-
-          </div>
+          </a>
 
         </div>
 
       </article>
 
-      <!-- MODULE 02: GRAPHIC DESIGN -->
+      <!-- COURSE 02 -->
 
-      <article class="module-card">
+      <article class="course">
 
-        <div class="module-art">
+        <div class="course-art">
 
-          <span>
-            MODULE 02 / GRAPHIC DESIGN
-          </span>
+          <div class="kicker">
+            02 / Graphic design
+          </div>
 
           <h3>
             Understanding Graphic Design Basics
@@ -1749,57 +992,38 @@ footer p {
 
         </div>
 
-        <div class="module-body">
-
-          <div class="module-tool">
-            Articulate Rise 360 | Visual Learning
-          </div>
+        <div class="course-body">
 
           <p>
-            Introduces foundational graphic
-            design concepts including
-            visual hierarchy, balance,
-            contrast, alignment, and typography.
+            Visual hierarchy, balance,
+            contrast, alignment and
+            typography through visual
+            explanations and examples.
           </p>
 
-          <p>
-            Uses visual explanations
-            and examples to help learners
-            recognize and understand
-            fundamental design principles.
-          </p>
+          <a class="btn"
+             href="rise-graphic-design/content/index.html"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Launch Understanding Graphic Design Basics in a new tab">
 
-          <div class="module-actions">
+            Launch course &#8599;
 
-            <a class="course-launch"
-               href="rise-graphic-design/index.html"
-               target="_blank"
-               rel="noopener noreferrer"
-               aria-label="Launch Understanding Graphic Design Basics in a new tab">
-
-              Launch Interactive Course &rarr;
-
-            </a>
-
-            <span class="course-launch-note">
-              Opens in a new browser tab.
-            </span>
-
-          </div>
+          </a>
 
         </div>
 
       </article>
 
-      <!-- MODULE 03: EXCEL -->
+      <!-- COURSE 03 -->
 
-      <article class="module-card">
+      <article class="course">
 
-        <div class="module-art">
+        <div class="course-art">
 
-          <span>
-            MODULE 03 / TECHNICAL TRAINING
-          </span>
+          <div class="kicker">
+            03 / Technical training
+          </div>
 
           <h3>
             Getting to Know Excel
@@ -1807,44 +1031,24 @@ footer p {
 
         </div>
 
-        <div class="module-body">
-
-          <div class="module-tool">
-            Articulate Rise 360 | Software Training
-          </div>
+        <div class="course-body">
 
           <p>
-            Introduces learners to Microsoft
-            Excel and foundational spreadsheet
-            skills through a self-paced
-            online learning experience.
+            Foundational Microsoft Excel
+            skills and self-paced software
+            training designed to support
+            digital literacy.
           </p>
 
-          <p>
-            Demonstrates my experience
-            developing software training
-            and digital literacy resources
-            for learners building practical
-            technology skills.
-          </p>
+          <a class="btn"
+             href="rise-excel/content/index.html"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Launch Getting to Know Excel in a new tab">
 
-          <div class="module-actions">
+            Launch course &#8599;
 
-            <a class="course-launch"
-               href="rise-excel/index.html"
-               target="_blank"
-               rel="noopener noreferrer"
-               aria-label="Launch Getting to Know Excel in a new tab">
-
-              Launch Interactive Course &rarr;
-
-            </a>
-
-            <span class="course-launch-note">
-              Opens in a new browser tab.
-            </span>
-
-          </div>
+          </a>
 
         </div>
 
@@ -1852,375 +1056,102 @@ footer p {
 
     </div>
 
-    <p class="gallery-note">
-      These modules are published as standalone
-      interactive web demonstrations.
+    <p class="note">
+
+      Courses open in a new browser tab.
       No LMS login is required.
-      Each module opens in a separate browser tab.
-      These public demonstrations do not report
-      learner results to a learning management system.
+      These public Rise 360 web demonstrations
+      do not report learner results to an LMS.
+
     </p>
 
   </div>
 
 </section>
 
-<!-- CANVAS LEARNING EXPERIENCE -->
+<!-- FEATURED COMPLETE COURSE DEVELOPMENT -->
 
-<section class="content-section section-light">
+<section class="section tint">
 
-  <div class="container">
+  <div class="wrap featured">
 
-    <div class="section-heading">
+    <figure class="screen">
 
-      <div class="eyebrow">
-        04 / Canvas LMS &amp; Learning Experience Design
-      </div>
+      <a href="unv101ux-canvas-home.webp"
+         target="_blank"
+         rel="noopener noreferrer">
 
-      <h2>
-        Designing learning environments
-        that support students.
-      </h2>
+        <img
+          src="unv101ux-canvas-home.webp"
+          alt="UNV-101UX Student Success and Technology Foundations Canvas homepage"
+          loading="lazy">
 
-      <p>
-        My work in Canvas includes complete
-        course development, customized
-        course homepages, organized weekly
-        modules, instructional materials,
-        assessments, and student support resources.
-      </p>
+      </a>
 
-      <p>
-        I have used Cidi Labs and HTML
-        to customize course layouts,
-        improve visual organization,
-        and create consistent learning
-        experiences within Canvas.
-      </p>
+      <figcaption>
 
-    </div>
+        Featured Canvas work sample / UNV-101UX
 
-    <div class="feature-grid">
+        <br>
 
-      <div class="feature">
-
-        <span class="feature-number">
-          01 / COURSE STRUCTURE
-        </span>
-
-        <h3>
-          Consistent Navigation
-        </h3>
-
-        <p>
-          Organized course homepages,
-          weekly modules, assignments,
-          and resources so students
-          could locate the information
-          needed for their coursework.
-        </p>
-
-      </div>
-
-      <div class="feature">
-
-        <span class="feature-number">
-          02 / CUSTOMIZATION
-        </span>
-
-        <h3>
-          Cidi Labs &amp; HTML
-        </h3>
-
-        <p>
-          Used Cidi Labs and HTML
-          to customize Canvas course layouts,
-          organize instructional content,
-          and support consistent
-          visual communication.
-        </p>
-
-      </div>
-
-      <div class="feature">
-
-        <span class="feature-number">
-          03 / STUDENT READINESS
-        </span>
-
-        <h3>
-          Orientation &amp; Support
-        </h3>
-
-        <p>
-          Incorporated course orientation,
-          instructions, technology information,
-          academic expectations,
-          and student support resources.
-        </p>
-
-      </div>
-
-      <div class="feature">
-
-        <span class="feature-number">
-          04 / CONTENT DEVELOPMENT
-        </span>
-
-        <h3>
-          Weekly Learning Experiences
-        </h3>
-
-        <p>
-          Organized instructional resources,
-          discussions, knowledge checks,
-          practical exercises, and assignments
-          into manageable learning modules.
-        </p>
-
-      </div>
-
-      <div class="feature">
-
-        <span class="feature-number">
-          05 / INTERACTIVE LEARNING
-        </span>
-
-        <h3>
-          eLearning &amp; Multimedia
-        </h3>
-
-        <p>
-          Incorporated interactive learning
-          materials, instructional videos,
-          visual explanations, and digital
-          resources into online courses.
-        </p>
-
-      </div>
-
-      <div class="feature">
-
-        <span class="feature-number">
-          06 / LEARNER EXPERIENCE
-        </span>
-
-        <h3>
-          Clear Expectations
-        </h3>
-
-        <p>
-          Developed structured learning
-          pathways with instructions,
-          assignment requirements,
-          and assessment expectations
-          to support independent learning.
-        </p>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- APPLIED ASSESSMENTS -->
-
-<section class="content-section section-tint">
-
-  <div class="container">
-
-    <div class="section-heading">
-
-      <div class="eyebrow">
-        05 / Curriculum &amp; Assessment Development
-      </div>
-
-      <h2>
-        Moving beyond theory
-        into practical application.
-      </h2>
-
-      <p>
-        As part of my curriculum development
-        responsibilities, I emphasized
-        project-based learning, practical
-        assignments, authentic assessments,
-        and opportunities for students
-        to develop professional portfolio pieces.
-      </p>
-
-      <p>
-        The following examples show how
-        course content and learning objectives
-        connect with practical activities
-        and applied assessments.
-      </p>
-
-    </div>
-
-    <div class="assignment-grid">
-
-      <!-- GWD-130 -->
-
-      <article class="assignment-card">
-
-        <div class="assignment-label">
-          GWD-130 / UX/UI Design Foundations
-        </div>
-
-        <h3>
-          Weekly Learning &amp;
-          Journey Map Assignment
-        </h3>
-
-        <p>
-          Week 2 focuses on understanding
-          users and the competitive landscape
-          through course resources,
-          instructional content, discussion,
-          knowledge checks, and
-          applied assignments.
-        </p>
-
-        <p>
-          In the Journey Map assignment,
-          students examine a charity website
-          from the perspective of its users,
-          identifying:
-        </p>
-
-        <ul>
-
-          <li>
-            User personas and motivations
-          </li>
-
-          <li>
-            Goals and touchpoints
-          </li>
-
-          <li>
-            Emotions and pain points
-          </li>
-
-          <li>
-            Opportunities for improvement
-          </li>
-
-          <li>
-            Practical design recommendations
-          </li>
-
-        </ul>
-
-        <div class="course-purpose">
-
-          <strong>
-            Learning application
-          </strong>
-
-          <p>
-            Students apply user experience
-            concepts and communicate
-            their research findings
-            through a visual design deliverable.
-          </p>
-
-        </div>
-
-        <a class="image-link"
-           href="gwd130-journey-map-assignment.webp"
+        <a class="quiet"
+           href="unv101ux-canvas-home.webp"
            target="_blank"
            rel="noopener noreferrer">
 
-          View Assignment Sample &rarr;
+          View full screenshot &#8599;
 
         </a>
 
-      </article>
+      </figcaption>
 
-      <!-- UXI-205 -->
+    </figure>
 
-      <article class="assignment-card">
+    <div class="feature-copy">
 
-        <div class="assignment-label">
-          UXI-205 / UX Process &amp; Theories
-        </div>
+      <div class="kicker">
+        Complete online course development
+      </div>
 
-        <h3>
-          Project-Based Learning &amp;
-          User Research
-        </h3>
+      <h2>
+        Designing for student readiness.
+      </h2>
 
-        <p>
-          The course assignments support
-          research, problem-solving,
-          practical application,
-          feedback, and revision.
-        </p>
+      <h3>
+        UNV-101UX: Student Success &amp;
+        Technology Foundations
+      </h3>
 
-        <p>
-          Learning activities include:
-        </p>
+      <p>
+        I designed and developed this
+        complete online course to prepare
+        incoming students for the academic
+        and technology expectations of
+        online learning.
+      </p>
 
-        <ul>
+      <p>
+        The course covers study strategies,
+        time management, academic goal
+        setting, communication and
+        foundational technology skills.
+      </p>
 
-          <li>
-            Observing user experiences
-            in everyday life.
-          </li>
+      <p>
+        My responsibilities included course
+        structure, content development,
+        weekly learning activities,
+        customized Canvas navigation,
+        student orientation and support
+        resources.
+      </p>
 
-          <li>
-            Conducting user-centered
-            design analysis.
-          </li>
-
-          <li>
-            Developing user personas.
-          </li>
-
-          <li>
-            Conducting usability tests
-            and analyzing feedback.
-          </li>
-
-          <li>
-            Revising work based on
-            findings and recommendations.
-          </li>
-
-        </ul>
-
-        <div class="course-purpose">
-
-          <strong>
-            Learning application
-          </strong>
-
-          <p>
-            Students connect user experience
-            research methods with practical
-            design decisions, using findings
-            and feedback to improve their work.
-          </p>
-
-        </div>
-
-      </article>
-
-    </div>
-
-    <div class="section-action">
-
-      <a class="text-link"
-         href="designing-change.html">
-
-        Explore My Real-World Learning Initiative
-        &rarr;
-
-      </a>
+      <p>
+        <strong>Development focus:</strong>
+        Curriculum alignment, learning
+        experience design, student readiness
+        and independent learning.
+      </p>
 
     </div>
 
@@ -2230,43 +1161,35 @@ footer p {
 
 <!-- REAL CANVAS SCREENSHOTS -->
 
-<section class="content-section section-light"
-         id="work-samples">
+<section class="section" id="work-samples">
 
-  <div class="container">
+  <div class="wrap">
 
-    <div class="section-heading">
-
-      <div class="eyebrow">
-        06 / Selected Canvas Work Samples
-      </div>
-
-      <h2>
-        A closer look at the work.
-      </h2>
-
-      <p>
-        These examples show actual Canvas
-        course interfaces, weekly learning
-        modules, and applied assessments
-        developed as part of my instructional
-        design and curriculum development work.
-      </p>
-
-      <p>
-        Select any screenshot to view
-        the work at full size.
-      </p>
-
+    <div class="kicker">
+      Canvas LMS / Selected work samples
     </div>
+
+    <h2>
+      A closer look at the work.
+    </h2>
+
+    <p>
+      My Canvas development experience
+      includes customized course homepages,
+      weekly learning modules, instructional
+      materials, assignments and assessments.
+      I use Cidi Labs and HTML to create
+      organized, consistent and visually
+      engaging learning environments.
+    </p>
 
     <div class="gallery">
 
-      <!-- SAMPLE 1 -->
+      <!-- SAMPLE 01 -->
 
-      <article class="gallery-card">
+      <figure class="sample">
 
-        <a class="gallery-image"
+        <a class="sample-image"
            href="unv101ux-canvas-home.webp"
            target="_blank"
            rel="noopener noreferrer">
@@ -2278,10 +1201,10 @@ footer p {
 
         </a>
 
-        <div class="gallery-content">
+        <figcaption>
 
-          <div class="eyebrow">
-            01 / Complete Course Development
+          <div class="kicker">
+            01 / Complete course development
           </div>
 
           <h3>
@@ -2289,30 +1212,30 @@ footer p {
           </h3>
 
           <p>
-            A course designed from beginning
-            to end, including the Canvas layout,
-            orientation, onboarding steps,
-            learning content, and weekly navigation.
+            Customized course layout,
+            orientation, onboarding,
+            course expectations and
+            weekly navigation.
           </p>
 
-          <a class="image-link"
+          <a class="quiet"
              href="unv101ux-canvas-home.webp"
              target="_blank"
              rel="noopener noreferrer">
 
-            View Full Screenshot &rarr;
+            View full screenshot &#8599;
 
           </a>
 
-        </div>
+        </figcaption>
 
-      </article>
+      </figure>
 
-      <!-- SAMPLE 2 -->
+      <!-- SAMPLE 02 -->
 
-      <article class="gallery-card">
+      <figure class="sample">
 
-        <a class="gallery-image"
+        <a class="sample-image"
            href="uxi230-canvas-home.webp"
            target="_blank"
            rel="noopener noreferrer">
@@ -2324,10 +1247,10 @@ footer p {
 
         </a>
 
-        <div class="gallery-content">
+        <figcaption>
 
-          <div class="eyebrow">
-            02 / Canvas Course Architecture
+          <div class="kicker">
+            02 / Course architecture
           </div>
 
           <h3>
@@ -2335,31 +1258,30 @@ footer p {
           </h3>
 
           <p>
-            A customized Canvas course shell
-            with organized navigation,
+            Customized Canvas navigation,
             course information,
-            weekly modules, and
+            instructional modules and
             student support resources.
           </p>
 
-          <a class="image-link"
+          <a class="quiet"
              href="uxi230-canvas-home.webp"
              target="_blank"
              rel="noopener noreferrer">
 
-            View Full Screenshot &rarr;
+            View full screenshot &#8599;
 
           </a>
 
-        </div>
+        </figcaption>
 
-      </article>
+      </figure>
 
-      <!-- SAMPLE 3 -->
+      <!-- SAMPLE 03 -->
 
-      <article class="gallery-card">
+      <figure class="sample">
 
-        <a class="gallery-image"
+        <a class="sample-image"
            href="gwd130-week2-module.webp"
            target="_blank"
            rel="noopener noreferrer">
@@ -2371,10 +1293,10 @@ footer p {
 
         </a>
 
-        <div class="gallery-content">
+        <figcaption>
 
-          <div class="eyebrow">
-            03 / Weekly Learning Development
+          <div class="kicker">
+            03 / Weekly learning development
           </div>
 
           <h3>
@@ -2382,31 +1304,30 @@ footer p {
           </h3>
 
           <p>
-            A structured learning week
-            combining readings, videos,
-            discussions, practice,
-            knowledge checks, and
-            applied assignments.
+            Structured weekly instruction
+            incorporating learning resources,
+            videos, discussions, knowledge
+            checks and applied assignments.
           </p>
 
-          <a class="image-link"
+          <a class="quiet"
              href="gwd130-week2-module.webp"
              target="_blank"
              rel="noopener noreferrer">
 
-            View Full Screenshot &rarr;
+            View full screenshot &#8599;
 
           </a>
 
-        </div>
+        </figcaption>
 
-      </article>
+      </figure>
 
-      <!-- SAMPLE 4 -->
+      <!-- SAMPLE 04 -->
 
-      <article class="gallery-card">
+      <figure class="sample">
 
-        <a class="gallery-image"
+        <a class="sample-image"
            href="gwd130-journey-map-assignment.webp"
            target="_blank"
            rel="noopener noreferrer">
@@ -2418,10 +1339,10 @@ footer p {
 
         </a>
 
-        <div class="gallery-content">
+        <figcaption>
 
-          <div class="eyebrow">
-            04 / Authentic Assessment
+          <div class="kicker">
+            04 / Authentic assessment
           </div>
 
           <h3>
@@ -2429,199 +1350,146 @@ footer p {
           </h3>
 
           <p>
-            An applied assessment focused
-            on understanding user goals,
-            motivations, touchpoints,
-            emotions, and opportunities
-            to improve a website experience.
+            Applied UX research and
+            design assessment focused
+            on user goals, motivations,
+            touchpoints, emotions and
+            opportunities for improvement.
           </p>
 
-          <a class="image-link"
+          <a class="quiet"
              href="gwd130-journey-map-assignment.webp"
              target="_blank"
              rel="noopener noreferrer">
 
-            View Full Screenshot &rarr;
+            View full screenshot &#8599;
 
           </a>
 
-        </div>
+        </figcaption>
 
-      </article>
+      </figure>
 
     </div>
 
-    <p class="gallery-note">
-      Selected examples of online course interfaces
-      and instructional materials.
-      Live Canvas courses are not publicly accessible.
+    <p class="note">
+
+      Selected examples of online course
+      interfaces and instructional materials.
+      Live Canvas courses are not publicly
+      accessible.
+
     </p>
 
   </div>
 
 </section>
 
-<!-- DESIGN PROCESS -->
+<!-- CURRICULUM AND ASSESSMENT DEVELOPMENT -->
 
-<section class="content-section section-tint">
+<section class="section tint">
 
-  <div class="container">
+  <div class="wrap">
 
-    <div class="section-heading">
-
-      <div class="eyebrow">
-        07 / My Learning Development Process
-      </div>
-
-      <h2>
-        From identifying learning needs
-        to evaluating the experience.
-      </h2>
-
-      <p>
-        My approach to instructional design
-        considers the needs of learners,
-        curriculum objectives,
-        instructional content,
-        practical application,
-        assessment, and ongoing improvement.
-      </p>
-
+    <div class="kicker">
+      Curriculum &amp; assessment development
     </div>
 
-    <div class="process-grid">
+    <h2>
+      Moving beyond theory into application.
+    </h2>
 
-      <div class="process-step">
+    <p>
+      I develop authentic assessments
+      and project-based learning experiences
+      that connect learning objectives
+      with practical skills and professional
+      portfolio development.
+    </p>
 
-        <span>
-          01 / ANALYZE
-        </span>
+    <div class="assessments">
+
+      <article class="assessment">
+
+        <div class="kicker">
+          GWD-130 / UX/UI Design Foundations
+        </div>
 
         <h3>
-          Understand the Need
+          User research &amp; journey mapping
         </h3>
 
         <p>
-          Identify learner needs,
-          program requirements,
-          learning goals,
-          and the knowledge or skills
-          learners are expected to develop.
+          Students examine a charity website
+          from the perspective of its users
+          and communicate their findings
+          through a visual journey map.
         </p>
 
-      </div>
+        <ul>
 
-      <div class="process-step">
+          <li>User personas and motivations</li>
 
-        <span>
-          02 / DESIGN
-        </span>
+          <li>Goals and touchpoints</li>
+
+          <li>Emotions and pain points</li>
+
+          <li>Opportunities for improvement</li>
+
+          <li>Practical design recommendations</li>
+
+        </ul>
+
+        <a class="quiet"
+           href="gwd130-journey-map-assignment.webp"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          View assessment sample &#8599;
+
+        </a>
+
+      </article>
+
+      <article class="assessment">
+
+        <div class="kicker">
+          UXI-205 / UX Process &amp; Theories
+        </div>
 
         <h3>
-          Plan the Experience
+          Project-based UX research
         </h3>
 
         <p>
-          Develop learning objectives,
-          organize content,
-          select instructional approaches,
-          and align learning activities
-          with assessment methods.
+          Learning activities connect
+          user experience research
+          with practical design decisions,
+          feedback and revision.
         </p>
 
-      </div>
+        <ul>
 
-      <div class="process-step">
+          <li>Observing everyday user experiences</li>
 
-        <span>
-          03 / DEVELOP
-        </span>
+          <li>User-centered design analysis</li>
 
-        <h3>
-          Build the Learning
-        </h3>
+          <li>Persona development</li>
 
-        <p>
-          Develop course materials,
-          Canvas layouts,
-          interactive eLearning,
-          instructional multimedia,
-          assignments, and assessments.
-        </p>
+          <li>Usability testing and feedback</li>
 
-      </div>
+          <li>Research-informed design revisions</li>
 
-      <div class="process-step">
+        </ul>
 
-        <span>
-          04 / IMPLEMENT
-        </span>
+        <a class="quiet"
+           href="designing-change.html">
 
-        <h3>
-          Prepare for Delivery
-        </h3>
+          Explore real-world learning &rarr;
 
-        <p>
-          Prepare learning materials
-          within the LMS, organize
-          the course experience,
-          and support faculty with
-          instructional delivery expectations.
-        </p>
+        </a>
 
-      </div>
-
-      <div class="process-step">
-
-        <span>
-          05 / EVALUATE
-        </span>
-
-        <h3>
-          Review Learning Performance
-        </h3>
-
-        <p>
-          Review student performance,
-          assessment results,
-          course engagement,
-          faculty feedback,
-          and learner support needs.
-        </p>
-
-      </div>
-
-      <div class="process-step">
-
-        <span>
-          06 / IMPROVE
-        </span>
-
-        <h3>
-          Refine the Experience
-        </h3>
-
-        <p>
-          Use findings to improve
-          course content, assessments,
-          instructional alignment,
-          and the processes supporting
-          learners and faculty.
-        </p>
-
-      </div>
-
-    </div>
-
-    <div class="section-action">
-
-      <a class="text-link"
-         href="student-success.html">
-
-        Explore How I Used Analytics to Support
-        Student Success &rarr;
-
-      </a>
+      </article>
 
     </div>
 
@@ -2629,118 +1497,109 @@ footer p {
 
 </section>
 
-<!-- SCORM AND LMS INTEGRATION -->
+<!-- SCORM, LTI AND LEARNING MANAGEMENT SYSTEMS -->
 
-<section class="integration-section">
+<section class="section">
 
-  <div class="container integration-grid">
+  <div class="wrap split">
 
     <div>
 
-      <div class="eyebrow">
-        08 / eLearning Standards &amp; Integration
+      <div class="kicker">
+        Learning technology &amp; integration
       </div>
 
       <h2>
-        Connecting interactive
-        content with the LMS.
+        Connecting content, applications
+        and learning platforms.
       </h2>
 
       <p>
-        My eLearning development experience
-        includes SCORM publishing and
-        learning management system integration.
+        My technical experience extends
+        beyond developing instructional
+        content. I understand how learning
+        materials and external applications
+        integrate with the learning
+        management systems used to
+        deliver instruction.
       </p>
 
       <p>
-        Using authoring tools such as
-        Articulate 360, interactive
-        learning content can be packaged
-        for delivery through compatible
-        learning management systems.
-      </p>
-
-      <p>
-        My background in both instructional
-        design and learning technology
-        allows me to understand the content
-        development process and the
-        learning environment in which
-        the content is delivered.
+        This combination of instructional
+        design and technology experience
+        supports course development,
+        implementation and ongoing
+        learning operations.
       </p>
 
     </div>
 
-    <div class="integration-panel">
+    <div class="rows">
 
-      <div class="eyebrow">
-        Learning Technology Experience
-      </div>
+      <article class="entry">
 
-      <h3>
-        SCORM &amp; Interactive Learning
-      </h3>
-
-      <div class="integration-item">
-
-        <strong>
-          Interactive Content Development
-        </strong>
+        <h3>
+          Articulate Storyline 360 &amp; Rise 360
+        </h3>
 
         <p>
-          Developing digital learning materials
-          and interactive experiences
-          using Articulate authoring tools.
+          Interactive eLearning development,
+          self-paced learning experiences
+          and digital instructional content.
+          My authoring experience also includes
+          Adobe Captivate.
         </p>
 
-      </div>
+      </article>
 
-      <div class="integration-item">
+      <article class="entry">
 
-        <strong>
-          SCORM Publishing
-        </strong>
-
-        <p>
-          Publishing eLearning content
-          using the Sharable Content Object
-          Reference Model (SCORM) standard
-          for compatible learning platforms.
-        </p>
-
-      </div>
-
-      <div class="integration-item">
-
-        <strong>
-          LMS Integration
-        </strong>
+        <h3>
+          SCORM publishing &amp; integration
+        </h3>
 
         <p>
-          Incorporating eLearning content
-          into online courses and
-          learning management systems
-          as part of a structured
-          instructional experience.
-        </p>
-
-      </div>
-
-      <div class="integration-item">
-
-        <strong>
-          Understanding Learner Tracking
-        </strong>
-
-        <p>
-          SCORM supports communication
-          between learning content and
-          a compatible LMS, including
-          completion status and assessment
+          Experience publishing eLearning
+          content using SCORM and integrating
+          it into compatible learning management
+          systems. SCORM supports tracking
+          completion, progress and assessment
           results when appropriately configured.
         </p>
 
-      </div>
+      </article>
+
+      <article class="entry">
+
+        <h3>
+          LTI application integration
+        </h3>
+
+        <p>
+          Experience using Learning Tools
+          Interoperability (LTI) to connect
+          external learning applications
+          with LMS environments and incorporate
+          third-party tools into course delivery.
+        </p>
+
+      </article>
+
+      <article class="entry">
+
+        <h3>
+          Multiple learning management systems
+        </h3>
+
+        <p>
+          Canvas, Blackboard, Brightspace (D2L)
+          and Moodle. Experience developing
+          and organizing learning environments,
+          instructional content and course
+          delivery across LMS platforms.
+        </p>
+
+      </article>
 
     </div>
 
@@ -2748,56 +1607,59 @@ footer p {
 
 </section>
 
-<!-- SYNTHESIA VIDEO -->
+<!-- CREATIVE AND MULTIMEDIA DEVELOPMENT -->
 
-<section class="content-section section-light">
+<section class="section tint">
 
-  <div class="container">
+  <div class="wrap">
 
-    <div class="section-heading">
-
-      <div class="eyebrow">
-        09 / AI-Assisted Multimedia Development
-      </div>
-
-      <h2>
-        Using multimedia to support learning.
-      </h2>
-
-      <p>
-        My instructional development experience
-        includes video, visual communication,
-        digital learning resources, and
-        AI-assisted content development.
-      </p>
-
+    <div class="kicker">
+      Multimedia / Artificial intelligence
     </div>
 
-    <div class="video-panel">
+    <h2>
+      Bringing learning content to life.
+    </h2>
+
+    <div class="video-feature">
 
       <div class="video-art">
 
-        <div class="eyebrow">
-          Synthesia / Self-Paced Learning
+        <svg viewBox="0 0 120 120"
+             fill="none"
+             aria-hidden="true">
+
+          <circle cx="60"
+                  cy="60"
+                  r="54"
+                  stroke="#bc9a66"
+                  opacity=".4"/>
+
+          <rect x="23"
+                y="36"
+                width="74"
+                height="48"
+                rx="3"
+                stroke="#d8bd8c"
+                stroke-width="2"/>
+
+          <path d="M51 47L74 60L51 73Z"
+                fill="#d8bd8c"/>
+
+        </svg>
+
+        <div class="kicker">
+
+          Synthesia / Multimedia learning
+
         </div>
-
-        <strong aria-hidden="true">
-          &#9654;
-        </strong>
-
-        <p>
-          AI-Assisted Instructional Video
-        </p>
 
       </div>
 
-      <div class="video-content">
+      <div class="video-copy">
 
-        <div class="eyebrow"
-             style="color:#d6b984;">
-
-          Multimedia Learning Sample
-
+        <div class="kicker">
+          Featured instructional video
         </div>
 
         <h3>
@@ -2812,26 +1674,24 @@ footer p {
         </p>
 
         <p>
-          The video introduced learners
-          to the course and provided
-          a multimedia resource supporting
-          independent study.
+          My multimedia experience also
+          includes ElevenLabs for AI-assisted
+          voice narration, Camtasia,
+          Adobe Creative Cloud and
+          digital instructional resources.
         </p>
 
-        <p>
-          This project demonstrates how
-          I use AI-assisted video tools
-          as part of instructional
-          content development.
-        </p>
+        <a class="quiet" href="contact.html">
 
-        <span class="available">
-          Video Sample Available Upon Request
-        </span>
+          Request video sample &rarr;
 
-        <p class="permission-note">
-          Sharing is subject to applicable
-          content permissions.
+        </a>
+
+        <p class="note" style="margin-bottom:0;">
+
+          Video sample sharing is subject
+          to applicable content permissions.
+
         </p>
 
       </div>
@@ -2842,341 +1702,335 @@ footer p {
 
 </section>
 
-<!-- PROFESSIONAL SKILLS AND TECHNOLOGY -->
+<!-- CURRICULUM LEADERSHIP AND DEVELOPMENT PROCESS -->
 
-<section class="content-section section-tint"
-         id="professional-skills">
+<section class="section dark">
 
-  <div class="container">
+  <div class="wrap">
 
-    <div class="section-heading">
+    <div class="kicker">
+      Curriculum leadership / My design approach
+    </div>
 
-      <div class="eyebrow">
-        10 / Learning Development Skills &amp; Technology
-      </div>
+    <h2>
+      Leading the work.
+      Understanding how to build it.
+    </h2>
 
-      <h2>
-        The tools and experience
-        behind my work.
-      </h2>
+    <p>
+      As Program Director, I developed
+      curriculum for four online programs,
+      supervised faculty, established
+      learning outcomes and assessment
+      plans, reviewed instructional quality
+      and used student performance data
+      to guide improvements.
+    </p>
 
-      <p>
-        My technical background supports
-        curriculum development,
-        instructional design,
-        learning technology,
-        multimedia development,
-        accessibility, and
-        student performance analysis.
-      </p>
+    <div class="phases">
 
-      <p>
-        The following reflects tools and
-        practices I have experience using
-        throughout my professional career.
-      </p>
+      <article class="phase">
+
+        <strong>01</strong>
+
+        <h3>Analyze</h3>
+
+        <p>
+          Identify learner needs,
+          program requirements,
+          learning goals and skill gaps.
+        </p>
+
+      </article>
+
+      <article class="phase">
+
+        <strong>02</strong>
+
+        <h3>Design</h3>
+
+        <p>
+          Establish learning objectives,
+          instructional approaches,
+          content structure and
+          assessment strategies.
+        </p>
+
+      </article>
+
+      <article class="phase">
+
+        <strong>03</strong>
+
+        <h3>Develop</h3>
+
+        <p>
+          Create online courses,
+          interactive learning materials,
+          multimedia, assignments
+          and assessments.
+        </p>
+
+      </article>
+
+      <article class="phase">
+
+        <strong>04</strong>
+
+        <h3>Implement</h3>
+
+        <p>
+          Prepare LMS delivery,
+          integrate learning tools
+          and support faculty readiness.
+        </p>
+
+      </article>
+
+      <article class="phase">
+
+        <strong>05</strong>
+
+        <h3>Evaluate</h3>
+
+        <p>
+          Review learner performance,
+          engagement, assessment results
+          and faculty feedback.
+        </p>
+
+      </article>
+
+      <article class="phase">
+
+        <strong>06</strong>
+
+        <h3>Improve</h3>
+
+        <p>
+          Refine instructional content,
+          curriculum alignment,
+          accessibility and student
+          support processes.
+        </p>
+
+      </article>
 
     </div>
 
-    <div class="tools-grid">
+    <a class="btn"
+       href="program-development.html"
+       style="margin-top:28px;">
 
-      <div class="tool-card">
+      Explore curriculum leadership &rarr;
+
+    </a>
+
+  </div>
+
+</section>
+
+<!-- CREATIVE AND TECHNICAL EXPERTISE -->
+
+<section class="section">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Creative &amp; technical expertise
+    </div>
+
+    <h2>
+      Where learning, design and technology intersect.
+    </h2>
+
+    <div class="skills">
+
+      <article class="skill">
 
         <h3>
-          Learning Management Systems
+          Graphic Design &amp; Visual Communication
         </h3>
 
         <p>
-          Canvas, Blackboard,
-          Brightspace (D2L), and Moodle.
+          Adobe Creative Cloud, Photoshop,
+          Illustrator and InDesign.
+          Visual hierarchy, typography,
+          branding, digital illustration
+          and instructional graphics.
         </p>
 
-        <p class="tool-purpose">
-          Online course development,
-          learning environments,
-          course organization,
-          and instructional delivery.
-        </p>
+      </article>
 
-      </div>
-
-      <div class="tool-card">
+      <article class="skill">
 
         <h3>
-          eLearning Authoring Tools
+          UX/UI &amp; Learning Experience Design
         </h3>
 
         <p>
-          Articulate 360,
-          Storyline 360,
-          Rise 360,
-          and Adobe Captivate.
+          Figma, user research, personas,
+          journey mapping, wireframing,
+          prototyping, usability testing,
+          Cidi Labs, HTML and CSS.
         </p>
 
-        <p class="tool-purpose">
-          Interactive learning materials,
-          self-paced instruction,
-          and digital course development.
-        </p>
+      </article>
 
-      </div>
-
-      <div class="tool-card">
+      <article class="skill">
 
         <h3>
-          Learning Experience &amp; Interface Design
+          eLearning Authoring
         </h3>
 
         <p>
-          Cidi Labs, HTML,
-          Figma, UX/UI design,
-          Canvas customization,
-          and visual communication.
+          Articulate Storyline 360,
+          Rise 360 and Adobe Captivate.
+          Interactive content, self-paced
+          instruction and assessment development.
         </p>
 
-        <p class="tool-purpose">
-          Course interfaces,
-          navigation,
-          visual hierarchy,
-          content organization,
-          and learner experience.
-        </p>
+      </article>
 
-      </div>
-
-      <div class="tool-card">
+      <article class="skill">
 
         <h3>
-          eLearning Standards &amp; LMS Integration
+          LMS &amp; Learning Integration
         </h3>
 
         <p>
-          SCORM publishing,
-          interactive content integration,
-          and learning platform delivery.
+          Canvas, Blackboard, Brightspace,
+          Moodle, SCORM and LTI.
+          Course development, content
+          integration and learning delivery.
         </p>
 
-        <p class="tool-purpose">
-          Connecting developed learning
-          materials with compatible
-          learning management systems.
-        </p>
+      </article>
 
-      </div>
-
-      <div class="tool-card">
+      <article class="skill">
 
         <h3>
-          Multimedia &amp; Video Development
+          Video, Animation &amp; Multimedia
         </h3>
 
         <p>
-          Adobe Creative Cloud,
-          Camtasia, Synthesia,
-          and Screencast-O-Matic.
+          Adobe Premiere Pro, After Effects,
+          Adobe Animate, Camtasia,
+          Screencast-O-Matic, Synthesia
+          and ElevenLabs.
         </p>
 
-        <p class="tool-purpose">
-          Instructional videos,
-          screen recordings,
-          visual learning materials,
-          and multimedia resources.
-        </p>
+      </article>
 
-      </div>
-
-      <div class="tool-card">
-
-        <h3>
-          Visual Design &amp; Communication
-        </h3>
-
-        <p>
-          Adobe Photoshop,
-          Illustrator, InDesign,
-          Premiere Pro, After Effects,
-          Adobe Animate, and Figma.
-        </p>
-
-        <p class="tool-purpose">
-          Graphic design,
-          digital illustration,
-          instructional graphics,
-          video editing,
-          animation, and interface design.
-        </p>
-
-      </div>
-
-      <div class="tool-card">
-
-        <h3>
-          Curriculum Development
-        </h3>
-
-        <p>
-          Curriculum mapping,
-          program learning outcomes,
-          course sequencing,
-          instructional alignment,
-          and course development.
-        </p>
-
-        <p class="tool-purpose">
-          Developing curriculum structures
-          that support learning progression
-          and program objectives.
-        </p>
-
-      </div>
-
-      <div class="tool-card">
-
-        <h3>
-          Instructional Design &amp; Assessment
-        </h3>
-
-        <p>
-          Learning objectives,
-          adult learning principles,
-          project-based learning,
-          authentic assessments,
-          rubrics, and formative
-          and summative assessment.
-        </p>
-
-        <p class="tool-purpose">
-          Connecting instructional content
-          with opportunities to practice,
-          apply knowledge, and
-          demonstrate learning.
-        </p>
-
-      </div>
-
-      <div class="tool-card">
-
-        <h3>
-          Learning Quality &amp; Accessibility
-        </h3>
-
-        <p>
-          Universal Design for Learning,
-          ADA accessibility practices,
-          Quality Matters principles,
-          instructional alignment,
-          and course quality review.
-        </p>
-
-        <p class="tool-purpose">
-          Supporting accessible,
-          organized, and consistent
-          online learning experiences.
-        </p>
-
-      </div>
-
-      <div class="tool-card">
-
-        <h3>
-          Learning Analytics &amp; Evaluation
-        </h3>
-
-        <p>
-          Canvas Analytics,
-          Power BI, Microsoft Excel,
-          academic reporting,
-          student performance analysis,
-          and retention monitoring.
-        </p>
-
-        <p class="tool-purpose">
-          Identifying learner support needs,
-          reviewing performance,
-          and guiding curriculum
-          and process improvements.
-        </p>
-
-      </div>
-
-      <div class="tool-card">
+      <article class="skill">
 
         <h3>
           Artificial Intelligence
         </h3>
 
         <p>
-          ChatGPT, Adobe AI,
-          Synthesia,
-          and AI-assisted
-          instructional content development.
+          ChatGPT, Claude, Adobe AI,
+          Synthesia and ElevenLabs.
+          AI-assisted learning development,
+          multimedia, course development
+          guidance and workflow improvement.
         </p>
 
-        <p class="tool-purpose">
-          Supporting content development,
-          instructional multimedia,
-          course development guidance,
-          and workflow improvement.
+      </article>
+
+      <article class="skill">
+
+        <h3>
+          Curriculum &amp; Learning Development
+        </h3>
+
+        <p>
+          Curriculum mapping, learning
+          outcomes, adult learning principles,
+          course sequencing, project-based
+          learning, authentic assessments,
+          rubrics and formative and
+          summative assessments.
         </p>
 
-      </div>
+      </article>
 
-      <div class="tool-card">
+      <article class="skill">
+
+        <h3>
+          Accessibility &amp; Quality Assurance
+        </h3>
+
+        <p>
+          Universal Design for Learning,
+          ADA accessibility practices,
+          WCAG guidelines, Quality Matters
+          principles, instructional alignment
+          and course quality review.
+        </p>
+
+      </article>
+
+      <article class="skill">
+
+        <h3>
+          Learning Analytics &amp; Evaluation
+        </h3>
+
+        <p>
+          Canvas Analytics, Power BI,
+          Microsoft Excel, academic
+          reporting, performance analysis
+          and retention monitoring.
+        </p>
+
+      </article>
+
+      <article class="skill">
 
         <h3>
           Faculty Training &amp; Development
         </h3>
 
         <p>
-          Faculty onboarding,
+          Faculty recruitment, onboarding,
           instructional coaching,
           professional development,
-          course delivery support,
+          course delivery support
           and performance feedback.
         </p>
 
-        <p class="tool-purpose">
-          Preparing and supporting
-          faculty responsible for
-          delivering online curriculum
-          and learning experiences.
-        </p>
-
-      </div>
+      </article>
 
     </div>
 
-    <div class="certification-panel">
+    <div class="certifications">
 
-      <div class="eyebrow">
-        Professional Certifications
+      <div class="kicker">
+        Professional certifications
       </div>
 
       <h3>
-        Artificial Intelligence
+        Artificial intelligence
       </h3>
 
       <p>
+
         IBM Generative AI Essentials
-      </p>
 
-      <p>
+        <br>
+
         IBM Artificial Intelligence Essentials V2
+
       </p>
 
     </div>
 
-    <div class="section-action">
+    <a class="quiet" href="expertise.html">
 
-      <a class="text-link"
-         href="expertise.html">
+      View my complete professional expertise &rarr;
 
-        View My Complete Professional Expertise
-        &rarr;
-
-      </a>
-
-    </div>
+    </a>
 
   </div>
 
@@ -3184,162 +2038,57 @@ footer p {
 
 <!-- RELATED LEADERSHIP PROJECTS -->
 
-<section class="related-section">
+<section class="section tint">
 
-  <div class="container">
+  <div class="wrap">
 
-    <div class="section-heading">
-
-      <div class="eyebrow">
-        Related Leadership &amp; Curriculum Projects
-      </div>
-
-      <h2>
-        How this work connects
-        with my leadership experience.
-      </h2>
-
+    <div class="kicker">
+      Related leadership projects
     </div>
 
-    <div class="related-grid">
+    <h2>
+      Explore more of my work.
+    </h2>
 
-      <a class="related-card"
-         href="program-development.html">
+    <div class="related">
 
-        <div class="eyebrow">
-          Program &amp; Curriculum Leadership
-        </div>
+      <a href="program-development.html">
 
-        <h3>
-          Building &amp; Launching
-          Four Online Programs
-        </h3>
+        Program &amp; Curriculum Development
 
-        <p>
-          Developing curriculum,
-          mapping learning outcomes,
-          preparing faculty,
-          launching academic programs,
-          and managing ongoing operations.
-        </p>
-
-        <span class="related-link">
-          Explore Program Development &rarr;
+        <span>
+          Read case study &rarr;
         </span>
 
       </a>
 
-      <a class="related-card"
-         href="student-success.html">
+      <a href="student-success.html">
 
-        <div class="eyebrow">
-          Learning Analytics &amp; Operations
-        </div>
+        Student Success &amp; Process Improvement
 
-        <h3>
-          Student Success &amp;
-          Process Improvement
-        </h3>
-
-        <p>
-          Launch Pad analytics,
-          early intervention,
-          laptop readiness,
-          student retention,
-          and academic support processes.
-        </p>
-
-        <span class="related-link">
-          Explore Student Success &rarr;
+        <span>
+          Explore initiatives &rarr;
         </span>
 
       </a>
 
-      <a class="related-card"
-         href="designing-change.html">
+      <a href="designing-change.html">
 
-        <div class="eyebrow">
-          Experiential Learning
-        </div>
+        Designing Change Together
 
-        <h3>
-          Designing Change Together
-        </h3>
-
-        <p>
-          Connecting curriculum
-          with nonprofit partnerships,
-          real client projects,
-          professional preparation,
-          and career portfolio development.
-        </p>
-
-        <span class="related-link">
-          Explore the Initiative &rarr;
+        <span>
+          Explore community partnerships &rarr;
         </span>
 
       </a>
 
     </div>
 
-  </div>
+    <a class="quiet" href="portfolio.html">
 
-</section>
+      &larr; Back to portfolio
 
-<!-- CONNECTING LEADERSHIP AND DESIGN -->
-
-<section class="closing-section">
-
-  <div class="container closing-grid">
-
-    <div>
-
-      <div class="eyebrow">
-        Leadership &amp; Learning Development
-      </div>
-
-      <h2>
-        Understanding the strategy.
-        Understanding the work.
-      </h2>
-
-    </div>
-
-    <div>
-
-      <p>
-        My experience combines academic
-        program leadership, curriculum
-        development, instructional design,
-        faculty development, learning technology,
-        and student performance analysis.
-      </p>
-
-      <p>
-        I have been responsible for developing
-        curriculum at the program level
-        while also creating individual courses,
-        assessments, interactive eLearning,
-        and instructional multimedia.
-      </p>
-
-      <p>
-        This combination allows me to understand
-        the practical work involved in
-        learning development while also
-        considering the people, processes,
-        quality standards, and organizational
-        goals required for successful implementation.
-      </p>
-
-      <a class="back-link"
-         href="portfolio.html">
-
-        &larr; Back to Portfolio
-
-      </a>
-
-    </div>
+    </a>
 
   </div>
 
@@ -3347,56 +2096,38 @@ footer p {
 
 </main>
 
-<!-- FOOTER -->
+<!-- CONTACT FOOTER -->
 
-<footer>
+<footer class="dark">
 
-  <div class="container">
+  <div class="wrap">
 
-    <div class="footer-main">
+    <div class="foot">
 
       <div>
 
-        <div class="eyebrow">
-          Get In Touch
+        <div class="kicker">
+          Get in touch
         </div>
 
         <h2>
-          Connect with me.
+          Let us connect.
         </h2>
-
-        <p>
-          I welcome opportunities to apply
-          my experience in curriculum leadership,
-          learning and development,
-          instructional design,
-          learning technology,
-          and program implementation.
-        </p>
 
       </div>
 
-      <a class="footer-button"
-         href="contact.html">
+      <a class="btn" href="contact.html">
 
-        Get in Touch &rarr;
+        Contact me &rarr;
 
       </a>
 
     </div>
 
-    <div class="footer-bottom">
+    <div class="copyright">
 
-      <span>
-        &copy; 2026 Rosetta Lilly |
-        Professional Portfolio
-      </span>
-
-      <a href="portfolio.html">
-
-        Explore My Work &rarr;
-
-      </a>
+      &copy; 2026 Rosetta Lilly |
+      Professional Portfolio
 
     </div>
 
