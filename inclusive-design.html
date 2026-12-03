@@ -7,7 +7,7 @@
 
 <title>Instructional Design &amp; eLearning | Rosetta Lilly</title>
 
-<meta name="description" content="Explore Rosetta Lilly's work in online course development, Canvas LMS design, authentic assessments, Articulate eLearning, SCORM, LMS integration, and AI-assisted video.">
+<meta name="description" content="Explore Rosetta Lilly's work in online course development, Canvas LMS design, authentic assessments, interactive Articulate Rise 360 courses, SCORM, LMS integration, and AI-assisted video.">
 
 <style>
 :root {
@@ -209,6 +209,7 @@ nav {
   text-decoration: none;
   line-height: 1.5;
   margin-top: 10px;
+  transition: background 0.2s ease;
 }
 
 .course-launch:hover {
@@ -501,7 +502,7 @@ nav {
 .module-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  gap: 24px;
 }
 
 .module-card {
@@ -509,6 +510,13 @@ nav {
   flex-direction: column;
   background: white;
   border: 1px solid var(--border);
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.module-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px #243b321c;
 }
 
 .module-art {
@@ -536,6 +544,9 @@ nav {
 
 .module-body {
   padding: 25px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .module-body p {
@@ -548,6 +559,20 @@ nav {
   font-size: 12px;
   font-weight: 700;
   margin-bottom: 15px;
+}
+
+.module-actions {
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+.module-actions .course-launch {
+  display: block;
+  text-align: center;
+}
+
+.module-actions .course-launch-note {
+  text-align: center;
 }
 
 /* VIDEO */
@@ -892,16 +917,14 @@ footer p {
       </p>
 
       <a class="course-launch"
-         href="rise-inclusive-design/index.html"
-         target="_blank"
-         rel="noopener noreferrer">
-        Launch Interactive Course &rarr;
+         href="#interactive-learning">
+        Explore Interactive Courses &rarr;
       </a>
 
       <span class="course-launch-note">
-        Experience my Inclusive Design Fundamentals
-        module developed in Articulate Rise 360.
-        Opens in a new tab.
+        Experience three interactive learning modules
+        developed in Articulate Rise 360.
+        No login required.
       </span>
 
     </div>
@@ -1585,7 +1608,7 @@ footer p {
   </div>
 </section>
 
-<!-- ARTICULATE -->
+<!-- INTERACTIVE ARTICULATE COURSES -->
 
 <section class="content-section section-tint"
          id="interactive-learning">
@@ -1595,26 +1618,34 @@ footer p {
     <div class="section-heading">
 
       <div class="eyebrow">
-        06 / Interactive Learning
+        06 / Interactive Learning Experiences
       </div>
 
       <h2>
-        Articulate eLearning development.
+        Experience the learning.
       </h2>
 
       <p>
-        Interactive learning materials embedded in
-        larger Canvas courses to support understanding,
-        engagement, and practical application.
-        My eLearning experience also includes SCORM
-        and LMS integration.
+        Explore interactive eLearning modules I developed
+        using Articulate Rise 360. These examples showcase
+        my approach to instructional design, content
+        development, visual communication, accessibility,
+        and technical training.
+      </p>
+
+      <p>
+        Each module is available as a live interactive
+        demonstration, allowing you to experience the
+        learning materials from the learner's perspective.
+        My development experience also includes SCORM
+        publishing and LMS integration.
       </p>
 
     </div>
 
     <div class="module-grid">
 
-      <!-- INCLUSIVE DESIGN -->
+      <!-- MODULE 01: INCLUSIVE DESIGN -->
 
       <article class="module-card">
 
@@ -1631,7 +1662,7 @@ footer p {
         <div class="module-body">
 
           <div class="module-tool">
-            Articulate Rise 360 | Canvas LMS | SCORM
+            Articulate Rise 360 | Accessibility
           </div>
 
           <p>
@@ -1646,22 +1677,27 @@ footer p {
             and practical decisions.
           </p>
 
-          <a class="course-launch"
-             href="rise-inclusive-design/index.html"
-             target="_blank"
-             rel="noopener noreferrer">
-            Launch Interactive Course &rarr;
-          </a>
+          <div class="module-actions">
 
-          <span class="course-launch-note">
-            Try the learning activities in a new tab.
-          </span>
+            <a class="course-launch"
+               href="rise-inclusive-design/index.html"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Launch Understanding Inclusive Design Fundamentals in a new tab">
+              Launch Interactive Course &rarr;
+            </a>
+
+            <span class="course-launch-note">
+              Opens in a new browser tab.
+            </span>
+
+          </div>
 
         </div>
 
       </article>
 
-      <!-- GRAPHIC DESIGN -->
+      <!-- MODULE 02: GRAPHIC DESIGN -->
 
       <article class="module-card">
 
@@ -1678,7 +1714,7 @@ footer p {
         <div class="module-body">
 
           <div class="module-tool">
-            Articulate 360 | Canvas
+            Articulate Rise 360 | Visual Learning
           </div>
 
           <p>
@@ -1689,23 +1725,40 @@ footer p {
 
           <p>
             Uses visual explanations and examples
-            to help learners recognize design principles.
+            to help learners recognize and understand
+            fundamental design principles.
           </p>
+
+          <div class="module-actions">
+
+            <a class="course-launch"
+               href="rise-graphic-design/index.html"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Launch Understanding Graphic Design Basics in a new tab">
+              Launch Interactive Course &rarr;
+            </a>
+
+            <span class="course-launch-note">
+              Opens in a new browser tab.
+            </span>
+
+          </div>
 
         </div>
 
       </article>
 
-      <!-- SCIENCE OF LEARNING -->
+      <!-- MODULE 03: EXCEL -->
 
       <article class="module-card">
 
         <div class="module-art">
 
-          <span>MODULE 03 / STUDENT SUCCESS</span>
+          <span>MODULE 03 / TECHNICAL TRAINING</span>
 
           <h3>
-            The Science of Successful Learning
+            Getting to Know Excel
           </h3>
 
         </div>
@@ -1713,18 +1766,37 @@ footer p {
         <div class="module-body">
 
           <div class="module-tool">
-            Articulate 360 | Canvas
+            Articulate Rise 360 | Software Training
           </div>
 
           <p>
-            Explores strategies that help students
-            improve their study habits and academic success.
+            Introduces learners to Microsoft Excel
+            and foundational spreadsheet skills
+            through an online learning experience.
           </p>
 
           <p>
-            Covers learning myths, effective study
-            methods, spaced practice, and retrieval practice.
+            This module demonstrates my approach
+            to developing accessible, self-paced
+            technical training and practical
+            digital literacy resources.
           </p>
+
+          <div class="module-actions">
+
+            <a class="course-launch"
+               href="rise-excel/index.html"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Launch Getting to Know Excel in a new tab">
+              Launch Interactive Course &rarr;
+            </a>
+
+            <span class="course-launch-note">
+              Opens in a new browser tab.
+            </span>
+
+          </div>
 
         </div>
 
@@ -1733,11 +1805,10 @@ footer p {
     </div>
 
     <p class="gallery-note">
-      These learning modules were used within online
-      coursework. The Inclusive Design Fundamentals
-      module is available as an interactive web
-      demonstration. The other modules are shown
-      as portfolio examples.
+      These examples are published as standalone
+      interactive web demonstrations. No LMS login
+      is required. Each module opens in a separate
+      browser tab.
     </p>
 
   </div>
@@ -1866,7 +1937,18 @@ footer p {
 
       </div>
 
-      <div class="tool-card tool-card-wide">
+      <div class="tool-card">
+
+        <h3>Learning Experience &amp; Interface Design</h3>
+
+        <p>
+          Cidi Labs, HTML, Canvas customization,
+          user experience design, and course navigation.
+        </p>
+
+      </div>
+
+      <div class="tool-card">
 
         <h3>eLearning Standards &amp; LMS Integration</h3>
 
@@ -1883,8 +1965,7 @@ footer p {
         <h3>Multimedia &amp; Design</h3>
 
         <p>
-          Synthesia, Camtasia,
-          Adobe Creative Cloud, and Figma.
+          Synthesia, Adobe Creative Cloud, and Figma.
         </p>
 
       </div>
