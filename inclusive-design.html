@@ -196,6 +196,32 @@ nav {
   font-size: 13px;
 }
 
+/* INTERACTIVE COURSE BUTTON */
+
+.course-launch {
+  display: inline-block;
+  background: var(--green);
+  color: var(--white);
+  padding: 14px 22px;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  line-height: 1.5;
+  margin-top: 10px;
+}
+
+.course-launch:hover {
+  background: var(--green-light);
+}
+
+.course-launch-note {
+  display: block;
+  margin-top: 9px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
 /* SECTION STRUCTURE */
 
 .content-section {
@@ -309,7 +335,9 @@ nav {
   padding-bottom: 4px;
 }
 
-.image-link:hover { color: #8f6d39; }
+.image-link:hover {
+  color: #8f6d39;
+}
 
 /* CANVAS DESIGN FEATURES */
 
@@ -391,9 +419,8 @@ nav {
   background: white;
   border: 1px solid var(--border);
   overflow: hidden;
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
 }
 
 .gallery-card:hover {
@@ -664,7 +691,9 @@ footer {
   padding-bottom: 55px;
 }
 
-footer .eyebrow { color: #d6b984; }
+footer .eyebrow {
+  color: #d6b984;
+}
 
 footer h2 {
   color: white;
@@ -689,7 +718,9 @@ footer p {
   border-radius: 3px;
 }
 
-.footer-button:hover { background: #d5b784; }
+.footer-button:hover {
+  background: #d5b784;
+}
 
 .footer-bottom {
   border-top: 1px solid #ffffff38;
@@ -737,7 +768,9 @@ footer p {
     gap: 14px;
   }
 
-  .nav-links a { font-size: 12px; }
+  .nav-links a {
+    font-size: 12px;
+  }
 
   .nav-links .nav-contact {
     padding: 7px 12px;
@@ -762,9 +795,13 @@ footer p {
     font-size: clamp(43px, 10vw, 60px);
   }
 
-  .hero-panel { min-height: 260px; }
+  .hero-panel {
+    min-height: 260px;
+  }
 
-  .content-section { padding: 70px 0; }
+  .content-section {
+    padding: 70px 0;
+  }
 
   .featured-copy,
   .video-content,
@@ -772,7 +809,9 @@ footer p {
     padding: 28px;
   }
 
-  .featured-image { padding: 25px; }
+  .featured-image {
+    padding: 25px;
+  }
 
   .feature-grid,
   .process-grid,
@@ -780,7 +819,9 @@ footer p {
     grid-template-columns: 1fr;
   }
 
-  .gallery-image img { height: 300px; }
+  .gallery-image img {
+    height: 300px;
+  }
 
   .footer-main {
     flex-direction: column;
@@ -789,7 +830,9 @@ footer p {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html {
+    scroll-behavior: auto;
+  }
 
   *,
   *::before,
@@ -797,6 +840,7 @@ footer p {
     transition: none !important;
   }
 }
+
 </style>
 </head>
 
@@ -830,6 +874,7 @@ footer p {
   <div class="container hero-layout">
 
     <div>
+
       <div class="eyebrow">
         Instructional Design / Learning Technology
       </div>
@@ -840,15 +885,29 @@ footer p {
       </h1>
 
       <p>
-        From complete online courses to
-        interactive modules and applied
-        assessments, my work connects
-        instructional goals with practical
+        From complete online courses to interactive
+        modules and applied assessments, my work
+        connects instructional goals with practical
         learning experiences.
       </p>
+
+      <a class="course-launch"
+         href="rise-inclusive-design/index.html"
+         target="_blank"
+         rel="noopener noreferrer">
+        Launch Interactive Course &rarr;
+      </a>
+
+      <span class="course-launch-note">
+        Experience my Inclusive Design Fundamentals
+        module developed in Articulate Rise 360.
+        Opens in a new tab.
+      </span>
+
     </div>
 
     <aside class="hero-panel">
+
       <div class="eyebrow">
         Learning Design Portfolio
       </div>
@@ -862,6 +921,7 @@ footer p {
         Course Development | Canvas LMS |
         Articulate 360 | SCORM | Multimedia
       </div>
+
     </aside>
 
   </div>
@@ -873,51 +933,48 @@ footer p {
   <div class="container overview-grid">
 
     <div>
+
       <div class="eyebrow">
         My Approach
       </div>
 
       <h2>
-        Learning designed
-        with purpose.
+        Learning designed with purpose.
       </h2>
 
       <div class="overview-quote">
-        Connecting what learners need
-        to know with how they will
-        apply it.
+        Connecting what learners need to know
+        with how they will apply it.
       </div>
+
     </div>
 
     <div class="overview-copy">
+
       <p>
-        My instructional design experience
-        includes developing complete online
-        courses, building learning experiences
-        in Canvas, creating assignments
-        and assessments, and incorporating
-        interactive eLearning and
-        multimedia resources.
+        My instructional design experience includes
+        developing complete online courses, building
+        learning experiences in Canvas, creating
+        assignments and assessments, and incorporating
+        interactive eLearning and multimedia resources.
       </p>
 
       <p>
-        I approach course development by
-        considering what learners need to
-        know, how they will engage with
-        the material, and how they will
-        apply what they have learned.
+        I approach course development by considering
+        what learners need to know, how they will engage
+        with the material, and how they will apply what
+        they have learned.
       </p>
 
       <p>
-        My background in program leadership
-        gives me a broader perspective
-        on curriculum development. I understand
-        how individual courses fit within
-        a larger program and how consistent
-        design, clear expectations, and
-        appropriate support contribute
-        to the learner experience.
+        My background in program leadership gives me a
+        broader perspective on curriculum development.
+        I understand how individual courses fit within
+        a larger program and how consistent design,
+        clear expectations, and appropriate support
+        contribute to the learner experience.
       </p>
+
     </div>
 
   </div>
@@ -929,6 +986,7 @@ footer p {
   <div class="container">
 
     <div class="section-heading">
+
       <div class="eyebrow">
         01 / Featured Course Development Project
       </div>
@@ -939,18 +997,19 @@ footer p {
       </h2>
 
       <p>
-        Designing an entire online course
-        requires more than developing
-        individual lessons. It involves
-        building a clear learning structure,
-        meaningful activities, assessments,
-        and appropriate learner support.
+        Designing an entire online course requires
+        more than developing individual lessons.
+        It involves building a clear learning structure,
+        meaningful activities, assessments, and
+        appropriate learner support.
       </p>
+
     </div>
 
     <div class="featured-course">
 
       <div class="featured-copy">
+
         <div class="eyebrow">
           Canvas LMS / Complete Course Development
         </div>
@@ -961,48 +1020,47 @@ footer p {
         </h3>
 
         <p>
-          I designed and developed this
-          online course to help students
-          build the academic and technology
-          skills needed to succeed in
+          I designed and developed this online course
+          to help students build the academic and
+          technology skills needed to succeed in
           an online learning environment.
         </p>
 
         <p>
           The course covers study strategies,
-          time management, academic goal
-          setting, communication, and
-          foundational technology skills.
+          time management, academic goal setting,
+          communication, and foundational technology skills.
         </p>
 
-        <p>
-          My contributions included:
-        </p>
+        <p>My contributions included:</p>
 
         <ul>
           <li>
-            Designing the complete online
-            course structure and experience.
+            Designing the complete online course
+            structure and experience.
           </li>
+
           <li>
-            Developing course content and
-            weekly learning activities.
+            Developing course content and weekly
+            learning activities.
           </li>
+
           <li>
-            Creating a consistent Canvas
-            layout and navigation structure.
+            Creating a consistent Canvas layout
+            and navigation structure.
           </li>
+
           <li>
-            Incorporating orientation,
-            expectations, and student
-            support resources.
+            Incorporating orientation, expectations,
+            and student support resources.
           </li>
+
           <li>
-            Integrating instructional
-            materials for academic and
-            technology readiness.
+            Integrating instructional materials
+            for academic and technology readiness.
           </li>
         </ul>
+
       </div>
 
       <div class="featured-image">
@@ -1035,92 +1093,84 @@ footer p {
   <div class="container">
 
     <div class="section-heading">
+
       <div class="eyebrow">
         02 / Learning Experience Design
       </div>
 
       <h2>
-        Canvas Course Design
-        &amp; Learner Experience
+        Canvas Course Design &amp; Learner Experience
       </h2>
 
       <p>
-        I developed and customized Canvas
-        environments with organized
-        navigation, weekly modules,
-        course information, and
-        learner support resources.
+        I developed and customized Canvas environments
+        with organized navigation, weekly modules,
+        course information, and learner support resources.
       </p>
+
     </div>
 
     <div class="feature-grid">
 
       <div class="feature">
+
         <span class="feature-number">
           01 / STRUCTURE
         </span>
 
-        <h3>
-          Consistent Navigation
-        </h3>
+        <h3>Consistent Navigation</h3>
 
         <p>
-          Helping students locate
-          course content, assignments,
-          and resources with less
-          confusion.
+          Helping students locate course content,
+          assignments, and resources with less confusion.
         </p>
+
       </div>
 
       <div class="feature">
+
         <span class="feature-number">
           02 / SUPPORT
         </span>
 
-        <h3>
-          Student Readiness
-        </h3>
+        <h3>Student Readiness</h3>
 
         <p>
-          Incorporating orientation,
-          course instructions,
-          technology information,
-          and academic support.
+          Incorporating orientation, course instructions,
+          technology information, and academic support.
         </p>
+
       </div>
 
       <div class="feature">
+
         <span class="feature-number">
           03 / ORGANIZATION
         </span>
 
-        <h3>
-          Weekly Learning
-        </h3>
+        <h3>Weekly Learning</h3>
 
         <p>
-          Connecting instructional
-          resources, discussions,
-          practice, and assignments
+          Connecting instructional resources,
+          discussions, practice, and assignments
           into manageable modules.
         </p>
+
       </div>
 
       <div class="feature">
+
         <span class="feature-number">
           04 / EXPERIENCE
         </span>
 
-        <h3>
-          Clear Expectations
-        </h3>
+        <h3>Clear Expectations</h3>
 
         <p>
-          Creating a structured
-          learning pathway so
-          students know what
-          to complete each week.
+          Creating a structured learning pathway
+          so students know what to complete each week.
         </p>
+
       </div>
 
     </div>
@@ -1134,23 +1184,22 @@ footer p {
   <div class="container">
 
     <div class="section-heading">
+
       <div class="eyebrow">
         03 / Curriculum &amp; Assessment
       </div>
 
       <h2>
-        Moving beyond theory
-        into application.
+        Moving beyond theory into application.
       </h2>
 
       <p>
-        My course development work includes
-        assignments that encourage learners
-        to research, analyze, apply
-        knowledge, and communicate
-        their findings through
-        practical deliverables.
+        My course development work includes assignments
+        that encourage learners to research, analyze,
+        apply knowledge, and communicate their findings
+        through practical deliverables.
       </p>
+
     </div>
 
     <div class="assignment-grid">
@@ -1164,24 +1213,19 @@ footer p {
         </div>
 
         <h3>
-          Weekly Learning &amp;
-          Journey Map Assignment
+          Weekly Learning &amp; Journey Map Assignment
         </h3>
 
         <p>
-          Week 2 focuses on understanding
-          users and the competitive
-          landscape through course
-          resources, instructional
-          content, discussion,
-          knowledge checks, and
-          applied assignments.
+          Week 2 focuses on understanding users and
+          the competitive landscape through course
+          resources, instructional content, discussion,
+          knowledge checks, and applied assignments.
         </p>
 
         <p>
-          In the Journey Map assignment,
-          students examine a charity
-          website from the user's
+          In the Journey Map assignment, students
+          examine a charity website from the user's
           perspective, identifying:
         </p>
 
@@ -1194,9 +1238,8 @@ footer p {
         </ul>
 
         <p>
-          Students connect research
-          and user needs with a
-          visual design deliverable.
+          Students connect research and user needs
+          with a visual design deliverable.
         </p>
 
       </article>
@@ -1210,46 +1253,42 @@ footer p {
         </div>
 
         <h3>
-          Project-Based Learning
-          &amp; User Research
+          Project-Based Learning &amp; User Research
         </h3>
 
         <p>
-          The course assignments support
-          research, problem-solving,
-          practice, feedback, and revision.
+          The course assignments support research,
+          problem-solving, practice, feedback,
+          and revision.
         </p>
 
-        <p>
-          Learning activities include:
-        </p>
+        <p>Learning activities include:</p>
 
         <ul>
           <li>
-            Observing user experiences
-            in everyday life.
+            Observing user experiences in everyday life.
           </li>
+
           <li>
-            Conducting user-centered
-            design analysis.
+            Conducting user-centered design analysis.
           </li>
+
           <li>
             Developing user personas.
           </li>
+
           <li>
-            Conducting usability tests
-            and analyzing feedback.
+            Conducting usability tests and analyzing feedback.
           </li>
+
           <li>
-            Revising work based on
-            findings and recommendations.
+            Revising work based on findings and recommendations.
           </li>
         </ul>
 
         <p>
-          These activities help students
-          connect UX methods with
-          practical design decisions.
+          These activities help students connect
+          UX methods with practical design decisions.
         </p>
 
       </article>
@@ -1273,18 +1312,14 @@ footer p {
       </div>
 
       <h2>
-        A closer look at
-        the work.
+        A closer look at the work.
       </h2>
 
       <p>
-        These examples show course
-        layouts, weekly learning
-        organization, and applied
-        assessments developed as
-        part of my instructional
-        design and curriculum work.
-        Select any screenshot
+        These examples show course layouts, weekly
+        learning organization, and applied assessments
+        developed as part of my instructional design
+        and curriculum work. Select any screenshot
         to view it at full size.
       </p>
 
@@ -1309,20 +1344,17 @@ footer p {
         </a>
 
         <div class="gallery-content">
+
           <div class="eyebrow">
             01 / Complete Course Design
           </div>
 
-          <h3>
-            UNV-101UX Course Homepage
-          </h3>
+          <h3>UNV-101UX Course Homepage</h3>
 
           <p>
-            A course designed from
-            beginning to end, including
-            the Canvas layout, orientation,
-            onboarding steps, and
-            weekly navigation.
+            A course designed from beginning to end,
+            including the Canvas layout, orientation,
+            onboarding steps, and weekly navigation.
           </p>
 
           <a class="image-link"
@@ -1331,6 +1363,7 @@ footer p {
              rel="noopener noreferrer">
             View Full Screenshot &rarr;
           </a>
+
         </div>
 
       </article>
@@ -1352,20 +1385,17 @@ footer p {
         </a>
 
         <div class="gallery-content">
+
           <div class="eyebrow">
             02 / Canvas Course Architecture
           </div>
 
-          <h3>
-            UXI-230 Course Shell
-          </h3>
+          <h3>UXI-230 Course Shell</h3>
 
           <p>
-            A customized Canvas course
-            shell with organized
-            navigation, course information,
-            weekly modules, and
-            student support resources.
+            A customized Canvas course shell with
+            organized navigation, course information,
+            weekly modules, and student support resources.
           </p>
 
           <a class="image-link"
@@ -1374,6 +1404,7 @@ footer p {
              rel="noopener noreferrer">
             View Full Screenshot &rarr;
           </a>
+
         </div>
 
       </article>
@@ -1395,18 +1426,16 @@ footer p {
         </a>
 
         <div class="gallery-content">
+
           <div class="eyebrow">
             03 / Weekly Learning Design
           </div>
 
-          <h3>
-            GWD-130 Week 2 Module
-          </h3>
+          <h3>GWD-130 Week 2 Module</h3>
 
           <p>
-            A structured learning week
-            combining readings, videos,
-            discussions, practice,
+            A structured learning week combining
+            readings, videos, discussions, practice,
             and applied assignments.
           </p>
 
@@ -1416,6 +1445,7 @@ footer p {
              rel="noopener noreferrer">
             View Full Screenshot &rarr;
           </a>
+
         </div>
 
       </article>
@@ -1437,20 +1467,18 @@ footer p {
         </a>
 
         <div class="gallery-content">
+
           <div class="eyebrow">
             04 / Authentic Assessment
           </div>
 
-          <h3>
-            Journey Map Assignment
-          </h3>
+          <h3>Journey Map Assignment</h3>
 
           <p>
-            An applied activity focused
-            on understanding user goals,
-            motivations, touchpoints,
-            emotions, and opportunities
-            to improve a website experience.
+            An applied activity focused on understanding
+            user goals, motivations, touchpoints,
+            emotions, and opportunities to improve
+            a website experience.
           </p>
 
           <a class="image-link"
@@ -1459,6 +1487,7 @@ footer p {
              rel="noopener noreferrer">
             View Full Screenshot &rarr;
           </a>
+
         </div>
 
       </article>
@@ -1466,10 +1495,9 @@ footer p {
     </div>
 
     <p class="gallery-note">
-      Selected examples of online course
-      interfaces and instructional materials.
-      Live Canvas courses are not
-      publicly accessible.
+      Selected examples of online course interfaces
+      and instructional materials. Live Canvas courses
+      are not publicly accessible.
     </p>
 
   </div>
@@ -1481,75 +1509,75 @@ footer p {
   <div class="container">
 
     <div class="section-heading">
+
       <div class="eyebrow">
         05 / Design Methodology
       </div>
 
       <h2>
-        My instructional
-        design approach.
+        My instructional design approach.
       </h2>
 
       <p>
-        Across course development
-        projects, I focus on aligning
-        learning goals, content,
-        practice, and assessment.
+        Across course development projects, I focus
+        on aligning learning goals, content, practice,
+        and assessment.
       </p>
+
     </div>
 
     <div class="process-grid">
 
       <div class="process-step">
+
         <span>01 / ANALYZE</span>
 
         <h3>Understand the Need</h3>
 
         <p>
-          Identify learner needs,
-          learning goals, and
-          the skills students
-          are expected to develop.
+          Identify learner needs, learning goals,
+          and the skills students are expected to develop.
         </p>
+
       </div>
 
       <div class="process-step">
+
         <span>02 / DESIGN</span>
 
         <h3>Plan the Experience</h3>
 
         <p>
-          Organize objectives,
-          content, learning
-          activities, and
-          assessment methods.
+          Organize objectives, content,
+          learning activities, and assessment methods.
         </p>
+
       </div>
 
       <div class="process-step">
+
         <span>03 / DEVELOP</span>
 
         <h3>Build the Learning</h3>
 
         <p>
-          Develop course materials,
-          interactive content,
-          assignments, and
-          digital experiences.
+          Develop course materials, interactive content,
+          assignments, and digital experiences.
         </p>
+
       </div>
 
       <div class="process-step">
+
         <span>04 / EVALUATE</span>
 
         <h3>Review and Improve</h3>
 
         <p>
-          Review learning experiences,
-          gather feedback, and
-          improve content and
-          course design.
+          Review learning experiences, gather feedback,
+          and improve content and course design.
         </p>
+
       </div>
 
     </div>
@@ -1559,27 +1587,29 @@ footer p {
 
 <!-- ARTICULATE -->
 
-<section class="content-section section-tint">
+<section class="content-section section-tint"
+         id="interactive-learning">
+
   <div class="container">
 
     <div class="section-heading">
+
       <div class="eyebrow">
         06 / Interactive Learning
       </div>
 
       <h2>
-        Articulate eLearning
-        development.
+        Articulate eLearning development.
       </h2>
 
       <p>
-        Interactive learning materials
-        embedded in larger Canvas
-        courses to support understanding,
-        engagement, and practical
-        application. My eLearning experience
-        also includes SCORM and LMS integration.
+        Interactive learning materials embedded in
+        larger Canvas courses to support understanding,
+        engagement, and practical application.
+        My eLearning experience also includes SCORM
+        and LMS integration.
       </p>
+
     </div>
 
     <div class="module-grid">
@@ -1589,33 +1619,44 @@ footer p {
       <article class="module-card">
 
         <div class="module-art">
+
           <span>MODULE 01 / INCLUSIVE DESIGN</span>
 
           <h3>
-            Understanding Inclusive
-            Design Fundamentals
+            Understanding Inclusive Design Fundamentals
           </h3>
+
         </div>
 
         <div class="module-body">
+
           <div class="module-tool">
-            Articulate 360 | Canvas
+            Articulate Rise 360 | Canvas LMS | SCORM
           </div>
 
           <p>
-            Introduces inclusive design
-            principles and encourages
-            learners to consider how
-            different users experience
-            digital products and services.
+            Introduces inclusive design principles and
+            encourages learners to consider how different
+            users experience digital products and services.
           </p>
 
           <p>
-            Includes visual examples,
-            accessibility considerations,
-            learner scenarios, and
-            practical decisions.
+            Includes visual examples, accessibility
+            considerations, learner scenarios,
+            and practical decisions.
           </p>
+
+          <a class="course-launch"
+             href="rise-inclusive-design/index.html"
+             target="_blank"
+             rel="noopener noreferrer">
+            Launch Interactive Course &rarr;
+          </a>
+
+          <span class="course-launch-note">
+            Try the learning activities in a new tab.
+          </span>
+
         </div>
 
       </article>
@@ -1625,33 +1666,32 @@ footer p {
       <article class="module-card">
 
         <div class="module-art">
+
           <span>MODULE 02 / GRAPHIC DESIGN</span>
 
           <h3>
-            Understanding Graphic
-            Design Basics
+            Understanding Graphic Design Basics
           </h3>
+
         </div>
 
         <div class="module-body">
+
           <div class="module-tool">
             Articulate 360 | Canvas
           </div>
 
           <p>
-            Introduces foundational
-            concepts including visual
-            hierarchy, balance,
-            contrast, alignment,
-            and typography.
+            Introduces foundational concepts including
+            visual hierarchy, balance, contrast,
+            alignment, and typography.
           </p>
 
           <p>
-            Uses visual explanations
-            and examples to help
-            learners recognize
-            design principles.
+            Uses visual explanations and examples
+            to help learners recognize design principles.
           </p>
+
         </div>
 
       </article>
@@ -1661,32 +1701,31 @@ footer p {
       <article class="module-card">
 
         <div class="module-art">
+
           <span>MODULE 03 / STUDENT SUCCESS</span>
 
           <h3>
-            The Science of
-            Successful Learning
+            The Science of Successful Learning
           </h3>
+
         </div>
 
         <div class="module-body">
+
           <div class="module-tool">
             Articulate 360 | Canvas
           </div>
 
           <p>
-            Explores strategies
-            that help students improve
-            their study habits
-            and academic success.
+            Explores strategies that help students
+            improve their study habits and academic success.
           </p>
 
           <p>
-            Covers learning myths,
-            effective study methods,
-            spaced practice,
-            and retrieval practice.
+            Covers learning myths, effective study
+            methods, spaced practice, and retrieval practice.
           </p>
+
         </div>
 
       </article>
@@ -1694,10 +1733,11 @@ footer p {
     </div>
 
     <p class="gallery-note">
-      These learning modules were used
-      within online coursework.
-      Interactive demonstrations
-      are not publicly linked.
+      These learning modules were used within online
+      coursework. The Inclusive Design Fundamentals
+      module is available as an interactive web
+      demonstration. The other modules are shown
+      as portfolio examples.
     </p>
 
   </div>
@@ -1709,14 +1749,15 @@ footer p {
   <div class="container">
 
     <div class="section-heading">
+
       <div class="eyebrow">
         07 / AI-Assisted Multimedia
       </div>
 
       <h2>
-        Instructional
-        video development.
+        Instructional video development.
       </h2>
+
     </div>
 
     <div class="video-panel">
@@ -1742,31 +1783,25 @@ footer p {
         </div>
 
         <h3>
-          Creating Professional
-          Marketing Materials
+          Creating Professional Marketing Materials
         </h3>
 
         <p>
-          I developed an instructional
-          introduction video using
-          Synthesia for a self-paced
-          course on creating
-          professional marketing materials.
+          I developed an instructional introduction
+          video using Synthesia for a self-paced course
+          on creating professional marketing materials.
         </p>
 
         <p>
-          The video introduced learners
-          to the course and provided
-          a consistent multimedia
+          The video introduced learners to the course
+          and provided a consistent multimedia
           experience for independent study.
         </p>
 
         <p>
-          This project demonstrates
-          my experience using
-          AI-assisted video development
-          tools to create
-          digital learning resources.
+          This project demonstrates my experience
+          using AI-assisted video development tools
+          to create digital learning resources.
         </p>
 
         <span class="available">
@@ -1774,8 +1809,7 @@ footer p {
         </span>
 
         <p class="permission-note">
-          Sharing is subject to
-          applicable content permissions.
+          Sharing is subject to applicable content permissions.
         </p>
 
       </div>
@@ -1791,46 +1825,49 @@ footer p {
   <div class="container">
 
     <div class="section-heading">
+
       <div class="eyebrow">
         08 / Tools &amp; Technology
       </div>
 
       <h2>
-        Tools that support
-        the learning experience.
+        Tools that support the learning experience.
       </h2>
 
       <p>
-        My work spans learning
-        platforms, instructional
-        content development,
-        eLearning standards,
-        multimedia, and
-        accessibility practices.
+        My work spans learning platforms,
+        instructional content development,
+        eLearning standards, multimedia,
+        and accessibility practices.
       </p>
+
     </div>
 
     <div class="tools-grid">
 
       <div class="tool-card">
+
         <h3>Learning Management Systems</h3>
 
         <p>
           Canvas, Blackboard,
           Brightspace (D2L), and Moodle.
         </p>
+
       </div>
 
       <div class="tool-card">
+
         <h3>eLearning Development</h3>
 
         <p>
-          Articulate 360,
-          Storyline, and Rise.
+          Articulate 360, Storyline 360, and Rise 360.
         </p>
+
       </div>
 
       <div class="tool-card tool-card-wide">
+
         <h3>eLearning Standards &amp; LMS Integration</h3>
 
         <p>
@@ -1838,19 +1875,22 @@ footer p {
           eLearning content publishing,
           and learning management system integration.
         </p>
+
       </div>
 
       <div class="tool-card">
+
         <h3>Multimedia &amp; Design</h3>
 
         <p>
           Synthesia, Camtasia,
-          Adobe Creative Cloud,
-          and Figma.
+          Adobe Creative Cloud, and Figma.
         </p>
+
       </div>
 
       <div class="tool-card">
+
         <h3>Learning Quality &amp; Accessibility</h3>
 
         <p>
@@ -1859,6 +1899,7 @@ footer p {
           instructional alignment,
           and course quality review.
         </p>
+
       </div>
 
     </div>
@@ -1872,6 +1913,7 @@ footer p {
   <div class="container closing-grid">
 
     <div>
+
       <div class="eyebrow">
         Leadership &amp; Learning Design
       </div>
@@ -1880,29 +1922,29 @@ footer p {
         Seeing the big picture.
         Understanding the details.
       </h2>
+
     </div>
 
     <div>
+
       <p>
-        My experience combines hands-on
-        instructional design with
-        leadership across curriculum
+        My experience combines hands-on instructional
+        design with leadership across curriculum
         development, academic programs,
         and learning technology.
       </p>
 
       <p>
-        I understand both the details
-        of creating individual learning
-        experiences and the larger
-        planning, quality, and
-        implementation needs of
-        an entire program.
+        I understand both the details of creating
+        individual learning experiences and the larger
+        planning, quality, and implementation needs
+        of an entire program.
       </p>
 
       <a class="back-link" href="portfolio.html">
         &larr; Back to Portfolio
       </a>
+
     </div>
 
   </div>
@@ -1916,26 +1958,30 @@ footer p {
   <div class="container">
 
     <div class="footer-main">
+
       <div>
+
         <div class="eyebrow">Get In Touch</div>
 
         <h2>Let us connect.</h2>
 
         <p>
-          Interested in connecting about
-          program leadership, learning
-          and development, or opportunities
-          to work together?
+          Interested in connecting about program
+          leadership, learning and development,
+          or opportunities to work together?
         </p>
+
       </div>
 
       <a class="footer-button"
          href="contact.html">
         Get in Touch &rarr;
       </a>
+
     </div>
 
     <div class="footer-bottom">
+
       <span>
         &copy; 2026 Rosetta Lilly |
         Professional Portfolio
@@ -1944,6 +1990,7 @@ footer p {
       <a href="portfolio.html">
         Explore My Work &rarr;
       </a>
+
     </div>
 
   </div>
