@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +8,7 @@
 <title>Portfolio | Rosetta Lilly</title>
 
 <meta name="description"
-content="Selected projects in program leadership, curriculum development, student success, instructional design and digital technology.">
+content="Selected projects in program leadership, strategic planning, institutional growth, workforce development, curriculum development, student success, instructional design and digital technology.">
 
 <style>
 
@@ -271,13 +270,89 @@ h3 {
   color: #d7dfd8;
 }
 
+/* STRATEGIC GROWTH FEATURE */
+
+.strategy-feature {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  margin-top: 24px;
+  background: #e5e9e0;
+  text-decoration: none;
+  overflow: hidden;
+}
+
+.strategy-copy {
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.strategy-copy h3 {
+  font-size: clamp(30px, 3.6vw, 44px);
+  max-width: 500px;
+  margin: 14px 0;
+}
+
+.strategy-copy p {
+  color: var(--muted);
+}
+
+.strategy-copy .quiet {
+  margin-top: auto;
+}
+
+.strategy-art {
+  background: #d4ddd1;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.strategy-art h3 {
+  font-size: 29px;
+  margin: 12px 0 20px;
+}
+
+.strategy-list {
+  display: grid;
+  gap: 12px;
+}
+
+.strategy-item {
+  border-top: 1px solid #aebcac;
+  padding: 12px 0 0;
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.strategy-item span {
+  font-size: 12px;
+  color: #83663e;
+  font-weight: 700;
+}
+
+.strategy-item strong {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.status-note {
+  font-size: 12px;
+  margin-top: 18px;
+  color: var(--muted);
+}
+
 /* ADDITIONAL CASE STUDIES */
 
 .cases {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px;
-  margin-top: 24px;
+  margin-top: 30px;
 }
 
 .case {
@@ -421,6 +496,7 @@ footer {
 }
 
 .feature:hover,
+.strategy-feature:hover,
 .case:hover,
 .course a:hover {
   filter: brightness(.96);
@@ -442,6 +518,7 @@ footer {
 
   .hero-grid,
   .feature,
+  .strategy-feature,
   .cases,
   .learning-grid,
   .community {
@@ -462,8 +539,14 @@ footer {
   }
 
   .feature-copy,
-  .feature-art {
+  .feature-art,
+  .strategy-copy,
+  .strategy-art {
     padding: 25px;
+  }
+
+  .big {
+    font-size: 60px;
   }
 
   .heading,
@@ -551,11 +634,17 @@ footer {
 
       <p>
         Explore the programs I developed,
+        the growth opportunities I identified,
         the processes I improved and the
         learning experiences I created.
-        Each project connects leadership
-        with hands-on work and practical
-        outcomes.
+      </p>
+
+      <p>
+        My work connects strategic planning,
+        program development, faculty leadership,
+        workforce needs and hands-on learning
+        design with practical solutions for
+        organizations and the people they serve.
       </p>
 
       <div class="hero-links">
@@ -563,6 +652,11 @@ footer {
         <a class="quiet"
            href="#program-development">
           Leadership projects
+        </a>
+
+        <a class="quiet"
+           href="#strategic-growth">
+          Strategic growth
         </a>
 
         <a class="quiet"
@@ -591,11 +685,11 @@ footer {
   <div class="wrap">
 
     <div class="kicker">
-      Featured case study
+      Featured leadership case studies
     </div>
 
     <h2>
-      From curriculum to implementation.
+      From strategy to implementation.
     </h2>
 
     <a class="feature"
@@ -604,7 +698,7 @@ footer {
       <div class="feature-copy">
 
         <div class="kicker">
-          Bryan University / Program Director
+          01 / Bryan University / Program Director
         </div>
 
         <h3>
@@ -616,10 +710,14 @@ footer {
           Developed curriculum and launched
           certificate and associate degree
           programs in UX/UI Design and
-          Graphic Design. Led course sequencing,
-          assessment alignment, faculty
-          recruitment, staffing and ongoing
-          academic operations.
+          Graphic Design within five months.
+        </p>
+
+        <p>
+          Led course sequencing, assessment
+          alignment, faculty recruitment,
+          resource planning, program evaluation
+          and ongoing academic operations.
         </p>
 
         <span class="quiet">
@@ -656,14 +754,122 @@ footer {
 
           <div>
 
-            <strong>~130</strong>
+            <strong>150</strong>
 
             <span>
-              Students supported
+              Students supported at peak enrollment
             </span>
 
           </div>
 
+        </div>
+
+      </div>
+
+    </a>
+
+    <!-- STRATEGIC GROWTH AND EDUCATIONAL INNOVATION -->
+
+    <a class="strategy-feature"
+       id="strategic-growth"
+       href="strategic-growth.html">
+
+      <div class="strategy-copy">
+
+        <div class="kicker">
+          02 / Strategic planning / Institutional growth
+        </div>
+
+        <h3>
+          Strategic Growth &amp;
+          Educational Innovation
+        </h3>
+
+        <p>
+          Developed proposals to help Bryan University
+          expand its educational offerings,
+          reach new student populations and explore
+          alternative revenue opportunities.
+        </p>
+
+        <p>
+          Researched market demand, evaluated
+          competing educational offerings and
+          developed proposed learning pathways
+          aligned with changing workforce needs.
+        </p>
+
+        <p>
+          Considered curriculum structure,
+          target audiences, resource requirements,
+          flexible delivery models and potential
+          implementation strategies.
+        </p>
+
+        <span class="quiet">
+          Explore strategic growth initiatives &rarr;
+        </span>
+
+      </div>
+
+      <div class="strategy-art">
+
+        <div class="kicker">
+          Proposed educational initiatives
+        </div>
+
+        <h3>
+          Exploring new opportunities.
+        </h3>
+
+        <div class="strategy-list">
+
+          <div class="strategy-item">
+
+            <span>01</span>
+
+            <strong>
+              High School Dual Enrollment
+            </strong>
+
+          </div>
+
+          <div class="strategy-item">
+
+            <span>02</span>
+
+            <strong>
+              PACE Web Builder Bootcamp
+            </strong>
+
+          </div>
+
+          <div class="strategy-item">
+
+            <span>03</span>
+
+            <strong>
+              Self-Paced Entrepreneurship Program
+            </strong>
+
+          </div>
+
+          <div class="strategy-item">
+
+            <span>04</span>
+
+            <strong>
+              Social Media &amp; AI Content Creation
+            </strong>
+
+          </div>
+
+        </div>
+
+        <div class="status-note">
+          Strategic proposals developed for institutional
+          consideration. These initiatives were not
+          implemented.
         </div>
 
       </div>
@@ -681,7 +887,7 @@ footer {
          href="student-success.html">
 
         <div class="kicker">
-          Analytics / Retention / Operations
+          03 / Analytics / Retention / Operations
         </div>
 
         <h3>
@@ -706,9 +912,9 @@ footer {
         <p>
           Support initiatives contributed
           to approximately 85% retention
-          and fewer than 3% of students below
-          Satisfactory Academic Progress
-          (SAP) standards.
+          and maintained the percentage of students
+          below Satisfactory Academic Progress
+          (SAP) standards near 3%.
         </p>
 
         <span class="quiet">
@@ -723,7 +929,7 @@ footer {
          href="designing-change.html">
 
         <div class="kicker">
-          Partnerships / Workforce preparation
+          04 / Partnerships / Workforce preparation
         </div>
 
         <h3>
@@ -741,6 +947,13 @@ footer {
           Students applied their design skills,
           practiced professional communication
           and developed portfolio-ready work.
+        </p>
+
+        <p>
+          The initiative connected curriculum
+          with workforce preparation while
+          providing meaningful design services
+          to nonprofit organizations.
         </p>
 
         <span class="quiet">
@@ -778,7 +991,7 @@ footer {
     <div>
 
       <div class="kicker">
-        Hands-on learning &amp; design
+        05 / Hands-on learning &amp; design
       </div>
 
       <h2>
@@ -794,9 +1007,17 @@ footer {
       </p>
 
       <p>
-        My experience includes SCORM publishing,
-        LTI integration of external learning
-        applications, multiple LMS platforms,
+        My approach connects curriculum
+        development, learning objectives,
+        authentic assessments, accessibility
+        and practical application to create
+        meaningful learning experiences.
+      </p>
+
+      <p>
+        My technical experience includes
+        SCORM 1.2 and SCORM 2004 publishing,
+        LTI integrations, multiple LMS platforms,
         Adobe Creative Cloud, Figma,
         graphic design, UX/UI, Synthesia
         and ElevenLabs.
