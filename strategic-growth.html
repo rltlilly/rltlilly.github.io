@@ -1,1 +1,2289 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Strategic Growth &amp; Educational Innovation | Rosetta Lilly</title>
+
+<meta name="description"
+content="Strategic planning, institutional growth, market research, workforce development, continuing education and educational innovation proposals developed by Rosetta Lilly.">
+
+<style>
+
+:root {
+  --g: #243b32;
+  --deep: #182e26;
+  --gold: #bc9a66;
+  --cream: #f8f6f0;
+  --muted: #59635b;
+  --line: #d9d6cc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--g);
+  font: 16px/1.65 "Segoe UI", Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.wrap {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+h1, h2, h3, h4 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 0;
+}
+
+p {
+  margin: 0 0 16px;
+}
+
+.kicker {
+  font-size: 11px;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #83663e;
+}
+
+/* NAVIGATION */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  min-height: 78px;
+}
+
+.logo {
+  font: 27px Georgia, serif;
+  text-decoration: none;
+}
+
+.logo small {
+  font: 11px Arial, sans-serif;
+  letter-spacing: 1px;
+}
+
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  flex-wrap: wrap;
+}
+
+.navlinks a {
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navlinks a[aria-current] {
+  border-bottom: 1px solid var(--gold);
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: var(--g);
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid var(--g);
+}
+
+.quiet {
+  font-size: 13px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 4px;
+  font-weight: 600;
+}
+
+/* HERO */
+
+.hero,
+.dark {
+  background: var(--deep);
+  color: var(--cream);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 60px;
+  align-items: center;
+  padding: 65px 0;
+}
+
+.hero .kicker,
+.dark .kicker {
+  color: #e0c491;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 5.3vw, 76px);
+  letter-spacing: -2.5px;
+  margin: 20px 0 24px;
+}
+
+.hero h1 em {
+  color: #d8bd8c;
+  font-weight: 400;
+}
+
+.hero p {
+  color: #d7dfd8;
+  max-width: 620px;
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  margin-top: 25px;
+}
+
+.hero .btn,
+.dark .btn {
+  background: #d8bd8c;
+  color: var(--deep);
+  border-color: #d8bd8c;
+}
+
+/* STRATEGIC ARTWORK */
+
+.hero-art {
+  position: relative;
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  isolation: isolate;
+  text-align: center;
+}
+
+.hero-art svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.hero-art .number {
+  font: 145px/.9 Georgia, serif;
+  color: #f6efe1;
+  letter-spacing: -8px;
+}
+
+.hero-art h2 {
+  font-size: 29px;
+  margin: 20px 0 12px;
+  max-width: 280px;
+}
+
+.hero-art .small {
+  color: #d8bd8c;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* PROJECT SNAPSHOT */
+
+.snapshot {
+  border-bottom: 1px solid var(--line);
+  padding: 30px 0;
+}
+
+.snapshot-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.snapshot-item {
+  border-left: 1px solid var(--line);
+  padding: 0 22px;
+}
+
+.snapshot-item:first-child {
+  border: 0;
+  padding-left: 0;
+}
+
+.snapshot-item strong {
+  font: 27px Georgia, serif;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.snapshot-item span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* SHARED SECTION STYLING */
+
+.section {
+  padding: 60px 0;
+}
+
+.section h2 {
+  font-size: clamp(32px, 4vw, 50px);
+  letter-spacing: -1px;
+  margin: 12px 0 22px;
+}
+
+.section h3 {
+  font-size: 28px;
+  margin: 12px 0;
+}
+
+.section p {
+  color: var(--muted);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 65px;
+  align-items: start;
+}
+
+.tint {
+  background: #e5e9e0;
+}
+
+.intro {
+  max-width: 800px;
+}
+
+/* STRATEGIC OBJECTIVES */
+
+.objectives {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+  margin-top: 30px;
+}
+
+.objective {
+  border-top: 1px solid var(--gold);
+  padding-top: 20px;
+}
+
+.objective .num {
+  font: 38px Georgia, serif;
+  color: #83663e;
+}
+
+.objective h3 {
+  font-size: 25px;
+}
+
+.objective p {
+  font-size: 14px;
+}
+
+/* RESEARCH AND PLANNING PROCESS */
+
+.process {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.step {
+  border-top: 1px solid var(--gold);
+  padding-top: 20px;
+}
+
+.step h3 {
+  font-size: 25px;
+}
+
+.dark .step p {
+  color: #d7dfd8;
+  font-size: 14px;
+}
+
+/* PROPOSED INITIATIVES */
+
+.initiatives {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  margin-top: 32px;
+}
+
+.initiative {
+  border: 1px solid var(--line);
+  background: #ffffff65;
+  display: flex;
+  flex-direction: column;
+}
+
+.initiative-header {
+  background: #e8dfcd;
+  padding: 26px;
+}
+
+.initiative:nth-child(even) .initiative-header {
+  background: #d4ddd1;
+}
+
+.initiative-header .num {
+  font: 44px Georgia, serif;
+  color: #83663e;
+}
+
+.initiative-header h3 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.initiative-header p {
+  font-size: 13px;
+  margin-bottom: 0;
+}
+
+.initiative-body {
+  padding: 26px;
+  flex: 1;
+}
+
+.initiative-body h4 {
+  font-size: 20px;
+  margin: 18px 0 10px;
+}
+
+.initiative-body h4:first-child {
+  margin-top: 0;
+}
+
+.initiative-body p,
+.initiative-body li {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.initiative-body ul {
+  padding-left: 19px;
+  margin: 0 0 18px;
+}
+
+.initiative-body li {
+  margin-bottom: 7px;
+}
+
+.initiative-footer {
+  border-top: 1px solid var(--line);
+  padding: 18px 26px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #83663e;
+}
+
+/* STACKABLE CREDENTIAL MODEL */
+
+.pathway {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin: 32px 0 24px;
+}
+
+.badge-card {
+  background: var(--cream);
+  border-top: 3px solid var(--gold);
+  padding: 23px;
+}
+
+.badge-card .hours {
+  font: 35px Georgia, serif;
+  color: var(--g);
+  display: block;
+  margin: 12px 0;
+}
+
+.badge-card h3 {
+  font-size: 23px;
+  min-height: 56px;
+}
+
+.badge-card p {
+  font-size: 13px;
+}
+
+.badge-label {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  margin-top: 16px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #83663e;
+}
+
+.pathway-arrow {
+  text-align: center;
+  font-size: 36px;
+  color: #83663e;
+  margin: 15px 0;
+}
+
+.certificate {
+  background: var(--g);
+  color: var(--cream);
+  padding: 32px;
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+}
+
+.certificate .kicker {
+  color: #e0c491;
+}
+
+.certificate h3 {
+  font-size: 33px;
+}
+
+.certificate p {
+  color: #d7dfd8;
+  margin-bottom: 0;
+}
+
+.pathway-note {
+  font-size: 13px;
+  text-align: center;
+  margin-top: 18px;
+}
+
+/* STRATEGIC CONSIDERATIONS */
+
+.considerations {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 30px;
+}
+
+.consideration {
+  border-top: 1px solid var(--gold);
+  padding-top: 18px;
+}
+
+.consideration h3 {
+  font-size: 25px;
+}
+
+.consideration p {
+  font-size: 14px;
+}
+
+/* PROJECT DELIVERABLES */
+
+.deliverables {
+  border-top: 1px solid var(--line);
+}
+
+.deliverable {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.deliverable .num {
+  font: 25px Georgia, serif;
+  color: #83663e;
+}
+
+.deliverable h3 {
+  font-size: 24px;
+  margin: 0 0 8px;
+}
+
+.deliverable p {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+/* PROJECT STATUS */
+
+.status {
+  background: #e8dfcd;
+  border-left: 4px solid var(--gold);
+  padding: 28px;
+  margin-top: 32px;
+}
+
+.status h3 {
+  font-size: 25px;
+  margin: 8px 0 12px;
+}
+
+.status p {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+/* PROFESSIONAL COMPETENCIES */
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.skill {
+  border: 1px solid #b9c5b8;
+  padding: 9px 15px;
+  font-size: 13px;
+  background: #ffffff40;
+}
+
+/* RELATED PROJECTS */
+
+.related {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 26px;
+}
+
+.related a {
+  border-top: 1px solid var(--gold);
+  padding: 22px 0;
+  text-decoration: none;
+}
+
+.related h3 {
+  font-size: 28px;
+}
+
+.related p {
+  font-size: 14px;
+}
+
+.related a:hover {
+  background: #e5e9e0;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 36px 0 18px;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.foot h2 {
+  font-size: 38px;
+  margin-top: 9px;
+}
+
+.copyright {
+  font-size: 11px;
+  color: #d7dfd8;
+  border-top: 1px solid #52675a;
+  padding-top: 14px;
+  margin-top: 25px;
+}
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media (min-width: 741px) and (max-width: 1000px) {
+
+  .objectives,
+  .process,
+  .pathway {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .considerations {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 740px) {
+
+  nav {
+    flex-direction: column;
+    align-items: start;
+    padding: 18px 0;
+  }
+
+  .navlinks {
+    gap: 15px;
+  }
+
+  .hero-grid,
+  .split,
+  .objectives,
+  .process,
+  .initiatives,
+  .pathway,
+  .considerations,
+  .related {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .hero-grid {
+    padding: 42px 0;
+  }
+
+  .hero h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .hero-art {
+    min-height: 290px;
+  }
+
+  .hero-art .number {
+    font-size: 110px;
+  }
+
+  .snapshot-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .snapshot-item {
+    padding-left: 12px;
+  }
+
+  .snapshot-item:nth-child(odd) {
+    border: 0;
+    padding-left: 0;
+  }
+
+  .snapshot-item strong {
+    font-size: 23px;
+  }
+
+  .section {
+    padding: 40px 0;
+  }
+
+  .initiative-header,
+  .initiative-body {
+    padding: 22px;
+  }
+
+  .badge-card h3 {
+    min-height: auto;
+  }
+
+  .certificate {
+    padding: 24px;
+  }
+
+  .foot {
+    display: block;
+  }
+
+  .foot .btn {
+    margin-top: 16px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  * {
+    scroll-behavior: auto !important;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+
+  <nav class="wrap" aria-label="Main navigation">
+
+    <a class="logo" href="index.html">
+      Rosetta Lilly <small>MS, MA</small>
+    </a>
+
+    <div class="navlinks">
+
+      <a href="index.html">Home</a>
+
+      <a href="about.html">About</a>
+
+      <a href="portfolio.html" aria-current="true">
+        Portfolio
+      </a>
+
+      <a href="expertise.html">Expertise</a>
+
+      <a class="btn" href="contact.html">
+        Contact
+      </a>
+
+    </div>
+
+  </nav>
+
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <div class="wrap hero-grid">
+
+    <div>
+
+      <div class="kicker">
+        Case study 02 / Strategic leadership
+      </div>
+
+      <h1>
+        Strategic Growth &amp;<br>
+        <em>Educational Innovation.</em>
+      </h1>
+
+      <p>
+        Identifying opportunities to expand educational
+        offerings, reach new student populations and
+        develop learning pathways aligned with changing
+        workforce needs.
+      </p>
+
+      <p>
+        This case study highlights the research,
+        strategic planning and program proposals
+        I developed for institutional consideration
+        at Bryan University.
+      </p>
+
+      <div class="hero-links">
+
+        <a class="btn" href="#initiatives">
+          Explore the initiatives &rarr;
+        </a>
+
+        <a class="quiet" href="portfolio.html">
+          &larr; Back to portfolio
+        </a>
+
+      </div>
+
+    </div>
+
+    <aside class="hero-art">
+
+      <svg viewBox="0 0 460 365"
+           fill="none"
+           aria-hidden="true">
+
+        <circle cx="230"
+                cy="181"
+                r="174"
+                stroke="#bc9a66"
+                opacity=".45"/>
+
+        <circle cx="230"
+                cy="181"
+                r="145"
+                stroke="#bc9a66"
+                opacity=".2"/>
+
+        <path
+          d="M56 181H404
+             M230 7V355
+             M107 58L353 304
+             M107 304L353 58"
+          stroke="#bc9a66"
+          opacity=".15"/>
+
+        <circle cx="230"
+                cy="7"
+                r="4"
+                fill="#d8bd8c"/>
+
+        <circle cx="404"
+                cy="181"
+                r="4"
+                fill="#d8bd8c"/>
+
+        <circle cx="56"
+                cy="181"
+                r="4"
+                fill="#d8bd8c"/>
+
+        <circle cx="230"
+                cy="355"
+                r="4"
+                fill="#d8bd8c"/>
+
+      </svg>
+
+      <div class="number">04</div>
+
+      <h2>
+        Proposed educational initiatives
+      </h2>
+
+      <div class="small">
+        Research / Strategy / Innovation
+      </div>
+
+    </aside>
+
+  </div>
+
+</section>
+
+<!-- PROJECT SNAPSHOT -->
+
+<section class="snapshot"
+         aria-label="Project overview">
+
+  <div class="wrap snapshot-grid">
+
+    <div class="snapshot-item">
+
+      <strong>My Role</strong>
+
+      <span>
+        Program Director
+      </span>
+
+    </div>
+
+    <div class="snapshot-item">
+
+      <strong>Organization</strong>
+
+      <span>
+        Bryan University
+      </span>
+
+    </div>
+
+    <div class="snapshot-item">
+
+      <strong>Project Focus</strong>
+
+      <span>
+        Institutional growth and workforce development
+      </span>
+
+    </div>
+
+    <div class="snapshot-item">
+
+      <strong>Project Status</strong>
+
+      <span>
+        Strategic proposals developed
+      </span>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROJECT OVERVIEW -->
+
+<section class="section">
+
+  <div class="wrap split">
+
+    <div>
+
+      <div class="kicker">
+        Project overview
+      </div>
+
+      <h2>
+        Looking beyond existing programs.
+      </h2>
+
+      <p>
+        Leadership involves understanding current
+        operations while also identifying what
+        an organization could become.
+      </p>
+
+    </div>
+
+    <div>
+
+      <p>
+        As Program Director at Bryan University,
+        my responsibilities included developing
+        and managing online academic programs,
+        supervising faculty and supporting
+        student success.
+      </p>
+
+      <p>
+        Beyond my day-to-day responsibilities,
+        I explored opportunities for the university
+        to expand its educational reach, develop
+        new programs and respond to changing
+        student and workforce needs.
+      </p>
+
+      <p>
+        I developed strategic proposals that
+        considered new student markets, flexible
+        learning formats, continuing education,
+        professional credentials and potential
+        sources of revenue.
+      </p>
+
+      <p>
+        Each proposal examined the purpose of
+        the initiative, its target audience,
+        educational value, curriculum structure,
+        resource considerations and potential
+        implementation requirements.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- STRATEGIC OBJECTIVES -->
+
+<section class="section tint">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Strategic objectives
+    </div>
+
+    <h2>
+      Four areas of opportunity.
+    </h2>
+
+    <div class="objectives">
+
+      <article class="objective">
+
+        <div class="num">01</div>
+
+        <h3>
+          Expand access.
+        </h3>
+
+        <p>
+          Explore educational pathways for high
+          school students, working adults,
+          entrepreneurs and other nontraditional
+          learners.
+        </p>
+
+      </article>
+
+      <article class="objective">
+
+        <div class="num">02</div>
+
+        <h3>
+          Diversify offerings.
+        </h3>
+
+        <p>
+          Develop alternatives to traditional
+          degree programs through continuing
+          education, short courses and
+          professional credentials.
+        </p>
+
+      </article>
+
+      <article class="objective">
+
+        <div class="num">03</div>
+
+        <h3>
+          Support workforce needs.
+        </h3>
+
+        <p>
+          Identify practical skills that
+          learners could apply to employment,
+          career advancement, freelance work
+          and entrepreneurship.
+        </p>
+
+      </article>
+
+      <article class="objective">
+
+        <div class="num">04</div>
+
+        <h3>
+          Explore sustainable growth.
+        </h3>
+
+        <p>
+          Consider new student markets,
+          alternative revenue opportunities
+          and the use of existing educational
+          resources.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- MY APPROACH -->
+
+<section class="section dark">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      My approach
+    </div>
+
+    <h2>
+      From opportunity to strategic proposal.
+    </h2>
+
+    <div class="process">
+
+      <article class="step">
+
+        <div class="kicker">
+          Step 01 / Identify
+        </div>
+
+        <h3>
+          Understand the opportunity.
+        </h3>
+
+        <p>
+          Identify gaps in existing offerings,
+          changing workforce needs and
+          opportunities to reach new
+          student populations.
+        </p>
+
+      </article>
+
+      <article class="step">
+
+        <div class="kicker">
+          Step 02 / Research
+        </div>
+
+        <h3>
+          Evaluate the market.
+        </h3>
+
+        <p>
+          Research comparable programs,
+          competing educational providers,
+          target audiences and potential
+          career pathways.
+        </p>
+
+      </article>
+
+      <article class="step">
+
+        <div class="kicker">
+          Step 03 / Develop
+        </div>
+
+        <h3>
+          Design the proposed solution.
+        </h3>
+
+        <p>
+          Establish program objectives,
+          curriculum structure, delivery
+          formats, credential options and
+          resource requirements.
+        </p>
+
+      </article>
+
+      <article class="step">
+
+        <div class="kicker">
+          Step 04 / Recommend
+        </div>
+
+        <h3>
+          Prepare for consideration.
+        </h3>
+
+        <p>
+          Develop written proposals and
+          presentation materials that
+          communicate the opportunity,
+          anticipated benefits and
+          implementation considerations.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOUR PROPOSED INITIATIVES -->
+
+<section class="section" id="initiatives">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Proposed educational initiatives
+    </div>
+
+    <h2>
+      Exploring new possibilities.
+    </h2>
+
+    <p class="intro">
+      These four initiatives represent different
+      opportunities for institutional growth,
+      educational access, professional
+      advancement and workforce preparation.
+    </p>
+
+    <div class="initiatives">
+
+      <!-- INITIATIVE 01 -->
+
+      <article class="initiative">
+
+        <div class="initiative-header">
+
+          <div class="num">01</div>
+
+          <div class="kicker">
+            Enrollment growth / Academic partnerships
+          </div>
+
+          <h3>
+            High School Dual Enrollment
+          </h3>
+
+          <p>
+            Creating earlier pathways into higher education.
+          </p>
+
+        </div>
+
+        <div class="initiative-body">
+
+          <h4>
+            The opportunity
+          </h4>
+
+          <p>
+            Explore a dual enrollment model that
+            would allow eligible high school
+            students to complete college-level
+            coursework before graduation.
+          </p>
+
+          <h4>
+            Proposal development
+          </h4>
+
+          <ul>
+
+            <li>
+              Researched dual enrollment participation
+              and educational trends.
+            </li>
+
+            <li>
+              Identified opportunities for partnerships
+              with high schools.
+            </li>
+
+            <li>
+              Examined admissions policy and
+              accreditation considerations.
+            </li>
+
+            <li>
+              Considered student eligibility,
+              parental consent and course selection.
+            </li>
+
+            <li>
+              Outlined potential implementation steps.
+            </li>
+
+          </ul>
+
+          <h4>
+            Intended benefits
+          </h4>
+
+          <p>
+            Increase educational access, help
+            students begin college earlier and
+            establish potential pathways into
+            future university enrollment.
+          </p>
+
+        </div>
+
+        <div class="initiative-footer">
+          Institutional growth / Enrollment strategy /
+          Partnership development
+        </div>
+
+      </article>
+
+      <!-- INITIATIVE 02 -->
+
+      <article class="initiative">
+
+        <div class="initiative-header">
+
+          <div class="num">02</div>
+
+          <div class="kicker">
+            Continuing education / Technical skills
+          </div>
+
+          <h3>
+            PACE Web Builder Bootcamp
+          </h3>
+
+          <p>
+            Connecting creative design with technical development.
+          </p>
+
+        </div>
+
+        <div class="initiative-body">
+
+          <h4>
+            The opportunity
+          </h4>
+
+          <p>
+            Develop a self-paced learning pathway
+            that helps design students and other
+            learners gain practical website
+            development skills.
+          </p>
+
+          <h4>
+            Proposed curriculum
+          </h4>
+
+          <ul>
+
+            <li>
+              Introduction to web development
+              with HTML and CSS.
+            </li>
+
+            <li>
+              JavaScript essentials and
+              interactive websites.
+            </li>
+
+            <li>
+              Wix website development and
+              template customization.
+            </li>
+
+            <li>
+              WordPress development and
+              theme customization.
+            </li>
+
+            <li>
+              Website optimization and launch.
+            </li>
+
+          </ul>
+
+          <h4>
+            Strategic considerations
+          </h4>
+
+          <p>
+            Evaluated competing educational
+            providers, technology requirements,
+            faculty mentorship, certification
+            options and career opportunities.
+          </p>
+
+        </div>
+
+        <div class="initiative-footer">
+          Competitive analysis / Curriculum planning /
+          Workforce development
+        </div>
+
+      </article>
+
+      <!-- INITIATIVE 03 -->
+
+      <article class="initiative">
+
+        <div class="initiative-header">
+
+          <div class="num">03</div>
+
+          <div class="kicker">
+            Entrepreneurship / Professional advancement
+          </div>
+
+          <h3>
+            Self-Paced Entrepreneurship Program
+          </h3>
+
+          <p>
+            Helping learners turn business ideas into practical plans.
+          </p>
+
+        </div>
+
+        <div class="initiative-body">
+
+          <h4>
+            The opportunity
+          </h4>
+
+          <p>
+            Create a flexible learning experience
+            for entrepreneurs, freelancers,
+            small business owners and students
+            interested in developing their own
+            business.
+          </p>
+
+          <h4>
+            Proposed learning modules
+          </h4>
+
+          <ul>
+
+            <li>
+              Developing a business idea
+              and initial business plan.
+            </li>
+
+            <li>
+              Branding and visual identity.
+            </li>
+
+            <li>
+              Building a professional website.
+            </li>
+
+            <li>
+              Digital marketing, social media
+              and promotional materials.
+            </li>
+
+            <li>
+              Budgeting and introductory
+              business management considerations.
+            </li>
+
+          </ul>
+
+          <h4>
+            Intended benefits
+          </h4>
+
+          <p>
+            Provide practical business skills
+            through a flexible format that
+            connects design, technology,
+            marketing and entrepreneurship.
+          </p>
+
+        </div>
+
+        <div class="initiative-footer">
+          New student markets / Flexible learning /
+          Entrepreneurship education
+        </div>
+
+      </article>
+
+      <!-- INITIATIVE 04 -->
+
+      <article class="initiative">
+
+        <div class="initiative-header">
+
+          <div class="num">04</div>
+
+          <div class="kicker">
+            Microcredentials / Artificial intelligence
+          </div>
+
+          <h3>
+            Social Media &amp; AI Content Creation
+          </h3>
+
+          <p>
+            Preparing creative professionals for changing digital needs.
+          </p>
+
+        </div>
+
+        <div class="initiative-body">
+
+          <h4>
+            The opportunity
+          </h4>
+
+          <p>
+            Develop a continuing education
+            pathway combining visual design,
+            storytelling, copywriting, multimedia
+            production and AI-assisted content
+            creation.
+          </p>
+
+          <h4>
+            Proposed credential structure
+          </h4>
+
+          <ul>
+
+            <li>
+              Digital storytelling and
+              visual design.
+            </li>
+
+            <li>
+              Copywriting and AI tools.
+            </li>
+
+            <li>
+              Social media production
+              and analytics.
+            </li>
+
+            <li>
+              Video and multimedia creation.
+            </li>
+
+            <li>
+              Individual digital badges
+              leading to a proposed certificate.
+            </li>
+
+          </ul>
+
+          <h4>
+            Strategic considerations
+          </h4>
+
+          <p>
+            Explored short-format credentials,
+            workforce training, flexible
+            enrollment options, potential
+            revenue diversification and future
+            academic pathways.
+          </p>
+
+        </div>
+
+        <div class="initiative-footer">
+          AI integration / Stackable credentials /
+          Professional development
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- STACKABLE CREDENTIAL EXAMPLE -->
+
+<section class="section tint">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Program architecture / Proposed model
+    </div>
+
+    <h2>
+      Building flexible learning pathways.
+    </h2>
+
+    <p class="intro">
+      The Social Media and AI Content Creation
+      proposal explored a stackable credential
+      model. Learners could complete individual
+      tracks for professional advancement or
+      combine all four tracks to earn a
+      proposed certificate.
+    </p>
+
+    <div class="pathway">
+
+      <article class="badge-card">
+
+        <div class="kicker">
+          Track 01
+        </div>
+
+        <span class="hours">~60 hrs</span>
+
+        <h3>
+          Digital Storytelling &amp; Design
+        </h3>
+
+        <p>
+          Visual communication, branding
+          and creative storytelling.
+        </p>
+
+        <div class="badge-label">
+          Proposed badge: Visual Storytelling
+        </div>
+
+      </article>
+
+      <article class="badge-card">
+
+        <div class="kicker">
+          Track 02
+        </div>
+
+        <span class="hours">~60 hrs</span>
+
+        <h3>
+          Copywriting &amp; AI Tools
+        </h3>
+
+        <p>
+          Content development, writing
+          and AI-assisted workflows.
+        </p>
+
+        <div class="badge-label">
+          Proposed badge: AI Copy &amp; Strategy
+        </div>
+
+      </article>
+
+      <article class="badge-card">
+
+        <div class="kicker">
+          Track 03
+        </div>
+
+        <span class="hours">~60 hrs</span>
+
+        <h3>
+          Social Media Production &amp; Analytics
+        </h3>
+
+        <p>
+          Campaign development,
+          audience engagement and
+          performance measurement.
+        </p>
+
+        <div class="badge-label">
+          Proposed badge: Content Performance
+        </div>
+
+      </article>
+
+      <article class="badge-card">
+
+        <div class="kicker">
+          Track 04
+        </div>
+
+        <span class="hours">~60 hrs</span>
+
+        <h3>
+          Video &amp; Multimedia Creation
+        </h3>
+
+        <p>
+          Digital video, multimedia
+          storytelling and content production.
+        </p>
+
+        <div class="badge-label">
+          Proposed badge: Video for Creators
+        </div>
+
+      </article>
+
+    </div>
+
+    <div class="pathway-arrow"
+         aria-hidden="true">
+
+      &darr;
+
+    </div>
+
+    <div class="certificate">
+
+      <div class="kicker">
+        Four proposed tracks / Approximately 240 hours
+      </div>
+
+      <h3>
+        Certificate in Social Media &amp; AI Content Creation
+      </h3>
+
+      <p>
+        A proposed continuing education pathway
+        combining creative, technical and
+        professional skills.
+      </p>
+
+    </div>
+
+    <p class="pathway-note">
+      Future academic credit articulation could
+      be explored, subject to institutional
+      and regulatory approval.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- STRATEGIC CONSIDERATIONS -->
+
+<section class="section">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Strategic planning considerations
+    </div>
+
+    <h2>
+      More than curriculum development.
+    </h2>
+
+    <p class="intro">
+      Developing a new educational offering
+      requires understanding how the program
+      could fit within the larger organization.
+      My proposals considered both the learning
+      experience and the operational requirements
+      needed to support it.
+    </p>
+
+    <div class="considerations">
+
+      <article class="consideration">
+
+        <div class="kicker">01</div>
+
+        <h3>
+          Market research
+        </h3>
+
+        <p>
+          Examined comparable programs,
+          educational trends, target audiences
+          and opportunities to differentiate
+          proposed offerings.
+        </p>
+
+      </article>
+
+      <article class="consideration">
+
+        <div class="kicker">02</div>
+
+        <h3>
+          Financial considerations
+        </h3>
+
+        <p>
+          Explored alternative revenue
+          opportunities, development costs,
+          technology needs and potential
+          resource requirements.
+        </p>
+
+      </article>
+
+      <article class="consideration">
+
+        <div class="kicker">03</div>
+
+        <h3>
+          Curriculum architecture
+        </h3>
+
+        <p>
+          Developed proposed course sequences,
+          learning modules, credential
+          structures and practical learning
+          experiences.
+        </p>
+
+      </article>
+
+      <article class="consideration">
+
+        <div class="kicker">04</div>
+
+        <h3>
+          Policy &amp; accreditation
+        </h3>
+
+        <p>
+          Considered admissions policies,
+          accreditation requirements and
+          approval processes relevant to
+          proposed educational offerings.
+        </p>
+
+      </article>
+
+      <article class="consideration">
+
+        <div class="kicker">05</div>
+
+        <h3>
+          Operational readiness
+        </h3>
+
+        <p>
+          Identified potential staffing,
+          faculty mentorship, learning
+          technology, software and student
+          support requirements.
+        </p>
+
+      </article>
+
+      <article class="consideration">
+
+        <div class="kicker">06</div>
+
+        <h3>
+          Workforce alignment
+        </h3>
+
+        <p>
+          Considered industry skills,
+          certification options, career
+          pathways and opportunities for
+          professional advancement.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROJECT DELIVERABLES -->
+
+<section class="section tint">
+
+  <div class="wrap split">
+
+    <div>
+
+      <div class="kicker">
+        Project deliverables
+      </div>
+
+      <h2>
+        Turning research into recommendations.
+      </h2>
+
+      <p>
+        My work resulted in written proposals
+        and presentation materials designed
+        to communicate educational opportunities
+        and support institutional decision making.
+      </p>
+
+      <p>
+        The original institutional documents
+        are summarized here to demonstrate
+        my work while respecting internal
+        organizational information.
+      </p>
+
+    </div>
+
+    <div class="deliverables">
+
+      <article class="deliverable">
+
+        <div class="num">01</div>
+
+        <div>
+
+          <h3>
+            Strategic program proposals
+          </h3>
+
+          <p>
+            Written proposals outlining program
+            purpose, objectives, target audiences,
+            anticipated benefits and potential
+            implementation considerations.
+          </p>
+
+        </div>
+
+      </article>
+
+      <article class="deliverable">
+
+        <div class="num">02</div>
+
+        <div>
+
+          <h3>
+            Market &amp; competitive analysis
+          </h3>
+
+          <p>
+            Research into educational trends,
+            competing programs, skill needs
+            and opportunities for differentiation.
+          </p>
+
+        </div>
+
+      </article>
+
+      <article class="deliverable">
+
+        <div class="num">03</div>
+
+        <div>
+
+          <h3>
+            Proposed curriculum frameworks
+          </h3>
+
+          <p>
+            Course outlines, module structures,
+            learning pathways and stackable
+            credential concepts.
+          </p>
+
+        </div>
+
+      </article>
+
+      <article class="deliverable">
+
+        <div class="num">04</div>
+
+        <div>
+
+          <h3>
+            Implementation considerations
+          </h3>
+
+          <p>
+            Proposed delivery models, resource
+            needs, policy considerations,
+            technology and faculty support.
+          </p>
+
+        </div>
+
+      </article>
+
+      <article class="deliverable">
+
+        <div class="num">05</div>
+
+        <div>
+
+          <h3>
+            Leadership presentation materials
+          </h3>
+
+          <p>
+            Presentation decks communicating
+            proposed initiatives, strategic
+            opportunities, target audiences
+            and educational value.
+          </p>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROJECT OUTCOMES -->
+
+<section class="section">
+
+  <div class="wrap split">
+
+    <div>
+
+      <div class="kicker">
+        Project outcomes
+      </div>
+
+      <h2>
+        Developing a vision for growth.
+      </h2>
+
+    </div>
+
+    <div>
+
+      <p>
+        This work demonstrates my ability
+        to identify opportunities beyond
+        existing program operations and
+        develop structured recommendations
+        that consider educational value,
+        organizational needs and workforce
+        trends.
+      </p>
+
+      <p>
+        Through these initiatives, I applied
+        strategic planning, market research,
+        curriculum development, competitive
+        analysis and operational planning
+        to the development of new educational
+        opportunities.
+      </p>
+
+      <p>
+        This experience complements my
+        leadership of four successfully
+        launched online academic programs
+        and demonstrates my ability to
+        approach program development from
+        both strategic and operational
+        perspectives.
+      </p>
+
+      <div class="status">
+
+        <div class="kicker">
+          Project status
+        </div>
+
+        <h3>
+          Strategic proposals
+        </h3>
+
+        <p>
+          These initiatives were developed
+          for institutional consideration
+          and were not implemented.
+          The outcomes presented in this
+          case study reflect completed
+          research, planning and proposal
+          development rather than program
+          launches or measured enrollment
+          and revenue results.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROFESSIONAL COMPETENCIES -->
+
+<section class="section tint">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Professional competencies
+    </div>
+
+    <h2>
+      Skills demonstrated.
+    </h2>
+
+    <div class="skills">
+
+      <span class="skill">
+        Strategic Planning
+      </span>
+
+      <span class="skill">
+        Institutional Growth Strategy
+      </span>
+
+      <span class="skill">
+        Market Research
+      </span>
+
+      <span class="skill">
+        Competitive Analysis
+      </span>
+
+      <span class="skill">
+        Strategic Proposal Development
+      </span>
+
+      <span class="skill">
+        Program Development
+      </span>
+
+      <span class="skill">
+        Curriculum Planning
+      </span>
+
+      <span class="skill">
+        Workforce Development
+      </span>
+
+      <span class="skill">
+        Continuing Education
+      </span>
+
+      <span class="skill">
+        Resource Planning
+      </span>
+
+      <span class="skill">
+        Enrollment Strategy
+      </span>
+
+      <span class="skill">
+        Educational Innovation
+      </span>
+
+      <span class="skill">
+        Microcredentials
+      </span>
+
+      <span class="skill">
+        Stackable Credentials
+      </span>
+
+      <span class="skill">
+        AI Integration
+      </span>
+
+      <span class="skill">
+        Flexible Learning Models
+      </span>
+
+      <span class="skill">
+        Professional Development
+      </span>
+
+      <span class="skill">
+        Academic Policy Considerations
+      </span>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- RELATED CASE STUDIES -->
+
+<section class="section">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Continue exploring
+    </div>
+
+    <h2>
+      Related leadership projects.
+    </h2>
+
+    <div class="related">
+
+      <a href="program-development.html">
+
+        <div class="kicker">
+          Program strategy / Implementation
+        </div>
+
+        <h3>
+          Building &amp; Launching Four Online Programs
+        </h3>
+
+        <p>
+          From program planning and curriculum
+          development to faculty leadership
+          and ongoing academic operations.
+        </p>
+
+        <span class="quiet">
+          Explore case study &rarr;
+        </span>
+
+      </a>
+
+      <a href="student-success.html">
+
+        <div class="kicker">
+          Analytics / Operational improvement
+        </div>
+
+        <h3>
+          Student Success &amp; Process Improvement
+        </h3>
+
+        <p>
+          Using data, collaboration and
+          early intervention to remove
+          barriers to student success.
+        </p>
+
+        <span class="quiet">
+          Explore case study &rarr;
+        </span>
+
+      </a>
+
+    </div>
+
+    <a class="btn"
+       href="portfolio.html"
+       style="margin-top:24px">
+
+      &larr; View all portfolio projects
+
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- CONTACT FOOTER -->
+
+<footer class="dark">
+
+  <div class="wrap">
+
+    <div class="foot">
+
+      <div>
+
+        <div class="kicker">
+          Get in touch
+        </div>
+
+        <h2>
+          Let us connect.
+        </h2>
+
+      </div>
+
+      <a class="btn" href="contact.html">
+
+        Contact me &rarr;
+
+      </a>
+
+    </div>
+
+    <div class="copyright">
+
+      &copy; 2026 Rosetta Lilly |
+      Professional Portfolio
+
+    </div>
+
+  </div>
+
+</footer>
+
+</body>
+
+</html>
