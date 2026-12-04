@@ -1,4 +1,3 @@
-       
 <!DOCTYPE html>
 <html lang="en">
 
@@ -10,7 +9,7 @@
 <title>Program &amp; Curriculum Development | Rosetta Lilly</title>
 
 <meta name="description"
-content="Leadership case study: developing curriculum, launching four online programs, leading faculty and improving academic operations.">
+content="Leadership case study: strategic planning, developing and launching four online programs, faculty leadership, curriculum development, academic operations and continuous improvement.">
 
 <style>
 
@@ -100,7 +99,8 @@ nav {
   font-weight: 600;
 }
 
-.navlinks .active {
+.navlinks .active,
+.navlinks a[aria-current] {
   border-bottom: 1px solid var(--gold);
 }
 
@@ -170,6 +170,14 @@ nav {
   border-color: #d8bd8c;
 }
 
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  margin-top: 24px;
+}
+
 /* SIGNATURE ARTWORK */
 
 .art {
@@ -211,12 +219,12 @@ nav {
 
 .metric-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
 .metric {
   border-left: 1px solid var(--line);
-  padding: 0 23px;
+  padding: 0 20px;
 }
 
 .metric:first-child {
@@ -226,7 +234,7 @@ nav {
 
 .metric strong {
   display: block;
-  font: 42px Georgia, serif;
+  font: clamp(30px, 3.5vw, 42px) Georgia, serif;
 }
 
 .metric span {
@@ -253,6 +261,10 @@ nav {
 
 .section p {
   color: var(--muted);
+}
+
+.section.dark p {
+  color: #d7dfd8;
 }
 
 .split {
@@ -414,8 +426,45 @@ tbody tr:nth-child(even) {
 }
 
 .entry p {
-  margin: 0;
+  margin: 0 0 10px;
   font-size: 14px;
+}
+
+.entry p:last-child {
+  margin-bottom: 0;
+}
+
+/* PROGRAM EVALUATION */
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+  margin-top: 25px;
+}
+
+.review {
+  border-top: 1px solid var(--gold);
+  padding-top: 18px;
+}
+
+.review p {
+  font-size: 14px;
+}
+
+.review-highlight {
+  background: #e8dfcd;
+  border-left: 3px solid var(--gold);
+  padding: 28px;
+  margin-top: 30px;
+}
+
+.review-highlight h3 {
+  margin: 8px 0 12px;
+}
+
+.review-highlight p {
+  margin-bottom: 0;
 }
 
 /* STUDENT SUCCESS OUTCOMES */
@@ -446,25 +495,53 @@ tbody tr:nth-child(even) {
   color: var(--cream);
 }
 
+/* PROFESSIONAL COMPETENCIES */
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.skill {
+  background: var(--cream);
+  border: 1px solid #cbd3c9;
+  padding: 9px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
 /* RELATED PROJECTS */
 
 .related {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  margin-bottom: 24px;
 }
 
 .related a {
   border-top: 1px solid var(--line);
   padding: 16px 0;
   text-decoration: none;
-  font: 23px Georgia, serif;
+}
+
+.related h3 {
+  font: 25px Georgia, serif;
+  margin: 10px 0 12px;
+}
+
+.related p {
+  font-size: 14px;
 }
 
 .related a span {
-  display: block;
+  display: inline-block;
   font: 600 13px 'Segoe UI', Arial, sans-serif;
-  margin-top: 12px;
+  margin-top: 8px;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 4px;
 }
 
 /* FOOTER */
@@ -505,6 +582,30 @@ footer {
   color: #83663e;
 }
 
+/* TABLET RESPONSIVE DESIGN */
+
+@media (min-width: 741px) and (max-width: 1000px) {
+
+  .metric-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .metric:nth-child(4) {
+    border: 0;
+    padding-left: 0;
+  }
+
+  .progression {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .split {
+    gap: 30px;
+  }
+
+}
+
 /* MOBILE RESPONSIVE DESIGN */
 
 @media (max-width: 740px) {
@@ -524,7 +625,8 @@ footer {
   .programs,
   .phases,
   .progression,
-  .related {
+  .related,
+  .review-grid {
     grid-template-columns: 1fr;
     gap: 24px;
   }
@@ -554,7 +656,7 @@ footer {
     padding-left: 12px;
   }
 
-  .metric:nth-child(3) {
+  .metric:nth-child(odd) {
     border: 0;
     padding-left: 0;
   }
@@ -582,6 +684,14 @@ footer {
 
 }
 
+@media (prefers-reduced-motion: reduce) {
+
+  * {
+    scroll-behavior: auto !important;
+  }
+
+}
+
 </style>
 
 </head>
@@ -604,7 +714,9 @@ footer {
 
       <a href="about.html">About</a>
 
-      <a class="active" href="portfolio.html">
+      <a class="active"
+         href="portfolio.html"
+         aria-current="true">
         Portfolio
       </a>
 
@@ -631,7 +743,7 @@ footer {
     <div>
 
       <div class="kicker">
-        Leadership case study / Bryan University
+        Case study 01 / Program leadership / Bryan University
       </div>
 
       <h1>
@@ -640,18 +752,35 @@ footer {
       </h1>
 
       <p>
-        As Program Director, I developed the
-        curriculum and led the implementation
-        of four online certificate and associate
-        degree programs in UX/UI Design and
-        Graphic Design within five months.
+        As Program Director, I led the development
+        and implementation of four online certificate
+        and associate degree programs in UX/UI Design
+        and Graphic Design within five months.
       </p>
 
-      <a class="btn" href="#programs">
+      <p>
+        My responsibilities extended from program
+        strategy, curriculum development and faculty
+        recruitment to ongoing academic operations,
+        program evaluation, workforce alignment
+        and student success.
+      </p>
 
-        Explore the programs &rarr;
+      <div class="actions">
 
-      </a>
+        <a class="btn" href="#programs">
+
+          Explore the programs &rarr;
+
+        </a>
+
+        <a class="quiet" href="portfolio.html">
+
+          &larr; Back to portfolio
+
+        </a>
+
+      </div>
 
     </div>
 
@@ -728,10 +857,10 @@ footer {
 
     <div class="metric">
 
-      <strong>~130</strong>
+      <strong>150</strong>
 
       <span>
-        Students supported
+        Students supported at peak enrollment
       </span>
 
     </div>
@@ -742,6 +871,16 @@ footer {
 
       <span>
         Student retention
+      </span>
+
+    </div>
+
+    <div class="metric">
+
+      <strong>02</strong>
+
+      <span>
+        Formal program reviews led
       </span>
 
     </div>
@@ -772,6 +911,22 @@ footer {
         resources, and prepare four programs
         for launch while maintaining academic
         quality and industry relevance.
+      </p>
+
+      <p>
+        This required managing multiple
+        initiatives simultaneously, coordinating
+        timelines and deliverables, collaborating
+        across departments and establishing
+        processes to support faculty and students.
+      </p>
+
+      <p>
+        Following the launch, I continued
+        to manage academic operations,
+        monitor program performance and
+        identify opportunities for continuous
+        improvement.
       </p>
 
     </div>
@@ -838,6 +993,13 @@ footer {
       From strategy to continuous improvement.
     </h2>
 
+    <p>
+      My approach to program development
+      connected strategic planning, curriculum
+      design, operational readiness, faculty
+      leadership and ongoing evaluation.
+    </p>
+
     <div class="phases">
 
       <article class="phase">
@@ -847,9 +1009,11 @@ footer {
         <h3>Plan</h3>
 
         <p>
-          Establish priorities, review requirements,
-          coordinate resources and consider
-          workforce needs.
+          Establish program priorities,
+          review requirements, identify
+          workforce needs, coordinate
+          resources and develop implementation
+          timelines.
         </p>
 
       </article>
@@ -861,9 +1025,10 @@ footer {
         <h3>Develop</h3>
 
         <p>
-          Build curriculum, map outcomes,
-          sequence courses, create assessments
-          and online learning materials.
+          Build curriculum, map program
+          outcomes, sequence courses,
+          align assessments and create
+          online learning materials.
         </p>
 
       </article>
@@ -876,8 +1041,9 @@ footer {
 
         <p>
           Recruit and train faculty,
-          establish instructional expectations
-          and coordinate resources.
+          establish instructional expectations,
+          coordinate resources and develop
+          quality assurance processes.
         </p>
 
       </article>
@@ -890,8 +1056,9 @@ footer {
 
         <p>
           Coordinate LMS readiness,
-          scheduling, faculty assignments
-          and course delivery.
+          scheduling, faculty assignments,
+          course delivery and communication
+          across departments.
         </p>
 
       </article>
@@ -904,8 +1071,9 @@ footer {
 
         <p>
           Lead faculty, manage academic
-          operations and monitor student
-          performance and retention.
+          operations, monitor program
+          performance and coordinate
+          student support.
         </p>
 
       </article>
@@ -917,9 +1085,11 @@ footer {
         <h3>Improve</h3>
 
         <p>
-          Evaluate outcomes, incorporate
-          feedback and improve curriculum
-          and support processes.
+          Evaluate learning outcomes,
+          conduct program reviews,
+          analyze performance data
+          and improve curriculum
+          and operational processes.
         </p>
 
       </article>
@@ -937,7 +1107,7 @@ footer {
   <div class="wrap">
 
     <div class="kicker">
-      Curriculum development / Supporting work
+      Curriculum development / Workforce alignment
     </div>
 
     <h2>
@@ -951,9 +1121,22 @@ footer {
       and worked with subject matter experts
       and Program Advisory Committee members
       to incorporate workforce expectations.
-      I led curriculum improvements emphasizing
-      project-based learning, authentic assessments
-      and portfolio development.
+    </p>
+
+    <p>
+      I established a portfolio-focused approach
+      across the curriculum so students could
+      develop professional work throughout
+      their programs rather than waiting
+      until their final capstone courses.
+    </p>
+
+    <p>
+      Curriculum improvements emphasized
+      project-based learning, authentic
+      assessments, practical application
+      and the development of industry-relevant
+      skills.
     </p>
 
     <div class="progression">
@@ -1076,6 +1259,15 @@ footer {
       skills were introduced, reinforced
       and mastered, supporting assessment
       planning and program review.
+    </p>
+
+    <p>
+      I used these mappings to evaluate
+      curriculum alignment, identify
+      opportunities for improvement and
+      ensure students developed the knowledge
+      and skills associated with program
+      learning outcomes.
     </p>
 
     <div class="matrix"
@@ -1239,8 +1431,17 @@ footer {
       <p>
         Beyond curriculum development,
         I was responsible for faculty
-        performance, program delivery
-        and ongoing academic quality.
+        performance, program delivery,
+        resource coordination and
+        ongoing academic quality.
+      </p>
+
+      <p>
+        My leadership approach emphasized
+        clear expectations, consistent
+        communication, professional
+        development and collaboration
+        across departments.
       </p>
 
     </div>
@@ -1260,20 +1461,12 @@ footer {
           evaluations and professional development.
         </p>
 
-      </article>
-
-      <article class="entry">
-
-        <h3>
-          Operations &amp; coordination
-        </h3>
-
         <p>
-          Managed scheduling, staffing,
-          faculty assignments and resource
-          coordination. Collaborated with
-          instructional design, Admissions,
-          IT and student support.
+          Conducted regular individual meetings
+          with faculty to discuss instructional
+          performance, student concerns,
+          professional development and
+          opportunities for improvement.
         </p>
 
       </article>
@@ -1281,14 +1474,80 @@ footer {
       <article class="entry">
 
         <h3>
-          Quality assurance &amp; accreditation
+          Operations &amp; resource coordination
+        </h3>
+
+        <p>
+          Managed academic operations supporting
+          up to 150 students, including course
+          scheduling, staffing, faculty assignments,
+          resource coordination and student support.
+        </p>
+
+        <p>
+          Collaborated with instructional design,
+          Admissions, IT, academic leadership
+          and student support teams to maintain
+          consistent program delivery.
+        </p>
+
+      </article>
+
+      <article class="entry">
+
+        <h3>
+          Cross-functional project management
+        </h3>
+
+        <p>
+          Managed multiple initiatives across
+          departments, coordinating project
+          timelines, priorities, resources,
+          responsibilities and deliverables.
+        </p>
+
+        <p>
+          Used collaboration and project
+          management tools to support communication,
+          monitor progress and coordinate work
+          across academic and operational teams.
+        </p>
+
+      </article>
+
+      <article class="entry">
+
+        <h3>
+          Quality assurance &amp; faculty accountability
+        </h3>
+
+        <p>
+          Established quality assurance processes
+          to monitor course readiness,
+          instructional consistency,
+          grading practices and faculty communication.
+        </p>
+
+        <p>
+          Quality checks included grading
+          within four days, accurate live
+          session links, course welcome pages
+          and weekly announcements.
+        </p>
+
+      </article>
+
+      <article class="entry">
+
+        <h3>
+          Assessment &amp; accreditation
         </h3>
 
         <p>
           Developed Program Learning Outcomes
           Assessment Plans (PLOAPs),
-          established benchmarks, conducted
-          program reviews and supported
+          established benchmarks, led two
+          formal program reviews and supported
           accreditation documentation,
           accessibility and Universal Design
           for Learning.
@@ -1304,12 +1563,17 @@ footer {
 
         <p>
           Used Canvas Analytics, Power BI
-          and Excel to monitor performance.
+          and Excel to monitor program performance,
+          identify challenges and guide
+          curriculum and operational improvements.
+        </p>
+
+        <p>
           Developed online courses and
-          assessments, drawing on experience
-          with Canvas, Cidi Labs, HTML,
-          Storyline, Rise 360, SCORM
-          and LTI integration.
+          assessments using Canvas, Cidi Labs,
+          HTML, CSS, JavaScript, Storyline,
+          Rise 360, SCORM 1.2, SCORM 2004
+          and LTI integrations.
         </p>
 
         <a class="quiet"
@@ -1320,6 +1584,204 @@ footer {
         </a>
 
       </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROGRAM EVALUATION AND CONTINUOUS IMPROVEMENT -->
+
+<section class="section tint">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Program evaluation &amp; continuous improvement
+    </div>
+
+    <h2>
+      Building a process for academic quality.
+    </h2>
+
+    <p>
+      Program development did not end at launch.
+      I regularly evaluated curriculum,
+      instructional performance, student
+      learning outcomes and operational
+      processes to identify opportunities
+      for improvement.
+    </p>
+
+    <div class="review-grid">
+
+      <article class="review">
+
+        <div class="kicker">
+          01 / Assessment planning
+        </div>
+
+        <h3>
+          Measure learning outcomes.
+        </h3>
+
+        <p>
+          Developed Program Learning Outcomes
+          Assessment Plans, established
+          assessment measures and reviewed
+          student performance against
+          program learning outcomes.
+        </p>
+
+      </article>
+
+      <article class="review">
+
+        <div class="kicker">
+          02 / Performance analysis
+        </div>
+
+        <h3>
+          Identify challenges.
+        </h3>
+
+        <p>
+          Reviewed course completion,
+          student retention, faculty performance,
+          assessment results and learning
+          management system analytics.
+        </p>
+
+      </article>
+
+      <article class="review">
+
+        <div class="kicker">
+          03 / Improvement planning
+        </div>
+
+        <h3>
+          Implement improvements.
+        </h3>
+
+        <p>
+          Collaborated with faculty and
+          academic teams to revise curriculum,
+          improve instructional practices,
+          align assessments and strengthen
+          student support processes.
+        </p>
+
+      </article>
+
+    </div>
+
+    <div class="review-highlight">
+
+      <div class="kicker">
+        Leadership accomplishment
+      </div>
+
+      <h3>
+        Two formal program reviews
+      </h3>
+
+      <p>
+        Led two formal program reviews,
+        coordinating the evaluation of
+        curriculum, student learning outcomes,
+        program performance, industry alignment
+        and opportunities for improvement.
+        Findings informed curriculum revisions,
+        assessment planning and ongoing
+        academic operations.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CURRICULUM AND PROCESS IMPROVEMENT EXAMPLE -->
+
+<section class="section">
+
+  <div class="wrap split">
+
+    <div>
+
+      <div class="kicker">
+        Continuous improvement in practice
+      </div>
+
+      <h2>
+        Using data to guide curriculum decisions.
+      </h2>
+
+      <p>
+        Reviewing program performance helped
+        me identify challenges that were not
+        always visible through individual
+        course evaluations.
+      </p>
+
+    </div>
+
+    <div>
+
+      <h3>
+        Improving course completion
+      </h3>
+
+      <p>
+        Through the review of student
+        performance and course completion
+        data, I identified a core course
+        that was contributing to student
+        attrition.
+      </p>
+
+      <p>
+        I evaluated the instructional
+        approach, curriculum structure
+        and student experience to identify
+        areas requiring improvement.
+      </p>
+
+      <p>
+        Changes to faculty assignments
+        and course design helped improve
+        student persistence and course
+        completion.
+      </p>
+
+      <h3>
+        Strengthening workforce preparation
+      </h3>
+
+      <p>
+        I also developed the Designing
+        Change Together initiative,
+        connecting students with nonprofit
+        organizations to complete real-world
+        design projects.
+      </p>
+
+      <p>
+        The initiative brought together
+        curriculum, professional communication,
+        client relationships, portfolio
+        development and career preparation.
+      </p>
+
+      <a class="quiet"
+         href="designing-change.html">
+
+        Explore Designing Change Together &rarr;
+
+      </a>
 
     </div>
 
@@ -1347,6 +1809,10 @@ footer {
 
         <strong>~95%</strong>
 
+        <h3>
+          Fewer late cancellations
+        </h3>
+
         <p>
           Reduction in technology-related
           late cancellations through laptop
@@ -1360,6 +1826,10 @@ footer {
 
         <strong>~85%</strong>
 
+        <h3>
+          Student retention
+        </h3>
+
         <p>
           Student retention supported by
           early intervention and collaborative
@@ -1370,11 +1840,16 @@ footer {
 
       <article class="outcome">
 
-        <strong>&lt;3%</strong>
+        <strong>~3%</strong>
+
+        <h3>
+          Students below SAP standards
+        </h3>
 
         <p>
-          Students below Satisfactory
-          Academic Progress (SAP) standards.
+          Proportion of students below
+          Satisfactory Academic Progress
+          standards.
         </p>
 
       </article>
@@ -1388,12 +1863,129 @@ footer {
       student success coaches and tutors.
     </p>
 
+    <p>
+      These initiatives connected academic
+      leadership, data analysis, operational
+      improvement and cross-functional
+      collaboration to better support
+      student success.
+    </p>
+
+    <p class="note">
+      Results reflect their respective
+      reporting periods. Retention and
+      academic progress outcomes reflect
+      combined support efforts.
+    </p>
+
     <a class="btn"
        href="student-success.html">
 
       Explore student success initiatives &rarr;
 
     </a>
+
+  </div>
+
+</section>
+
+<!-- PROFESSIONAL COMPETENCIES -->
+
+<section class="section tint">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Professional competencies
+    </div>
+
+    <h2>
+      Skills demonstrated.
+    </h2>
+
+    <div class="skills">
+
+      <span class="skill">
+        Program Development &amp; Implementation
+      </span>
+
+      <span class="skill">
+        Strategic Planning &amp; Execution
+      </span>
+
+      <span class="skill">
+        Academic Operations
+      </span>
+
+      <span class="skill">
+        Faculty Leadership &amp; Development
+      </span>
+
+      <span class="skill">
+        Project Management
+      </span>
+
+      <span class="skill">
+        Resource Planning
+      </span>
+
+      <span class="skill">
+        Curriculum Development
+      </span>
+
+      <span class="skill">
+        Curriculum Mapping
+      </span>
+
+      <span class="skill">
+        Program Evaluation &amp; Assessment
+      </span>
+
+      <span class="skill">
+        Performance Measurement
+      </span>
+
+      <span class="skill">
+        Quality Assurance
+      </span>
+
+      <span class="skill">
+        Process Improvement
+      </span>
+
+      <span class="skill">
+        Cross-Functional Collaboration
+      </span>
+
+      <span class="skill">
+        Stakeholder Engagement
+      </span>
+
+      <span class="skill">
+        Workforce Development
+      </span>
+
+      <span class="skill">
+        Learning Technology
+      </span>
+
+      <span class="skill">
+        Instructional Design
+      </span>
+
+      <span class="skill">
+        Accreditation Documentation
+      </span>
+
+      <span class="skill">
+        Accessibility &amp; Inclusive Learning
+      </span>
+
+      <span class="skill">
+        Data-Informed Decision Making
+      </span>
+
+    </div>
 
   </div>
 
@@ -1415,9 +2007,47 @@ footer {
 
     <div class="related">
 
+      <!-- STRATEGIC GROWTH -->
+
+      <a href="strategic-growth.html">
+
+        <div class="kicker">
+          Strategy / Institutional growth
+        </div>
+
+        <h3>
+          Strategic Growth &amp; Educational Innovation
+        </h3>
+
+        <p>
+          Market research, strategic proposals,
+          continuing education, new student
+          markets and workforce learning pathways.
+        </p>
+
+        <span>
+          Explore strategic growth &rarr;
+        </span>
+
+      </a>
+
+      <!-- STUDENT SUCCESS -->
+
       <a href="student-success.html">
 
-        Student Success &amp; Process Improvement
+        <div class="kicker">
+          Analytics / Operational improvement
+        </div>
+
+        <h3>
+          Student Success &amp; Process Improvement
+        </h3>
+
+        <p>
+          Early intervention, technology
+          readiness and student support
+          initiatives.
+        </p>
 
         <span>
           Read case study &rarr;
@@ -1425,9 +2055,23 @@ footer {
 
       </a>
 
+      <!-- DESIGNING CHANGE TOGETHER -->
+
       <a href="designing-change.html">
 
-        Designing Change Together
+        <div class="kicker">
+          Partnerships / Workforce development
+        </div>
+
+        <h3>
+          Designing Change Together
+        </h3>
+
+        <p>
+          Connecting students with
+          nonprofit organizations through
+          real-world design projects.
+        </p>
 
         <span>
           Explore initiative &rarr;
@@ -1435,9 +2079,23 @@ footer {
 
       </a>
 
+      <!-- INSTRUCTIONAL DESIGN -->
+
       <a href="inclusive-design.html">
 
-        Instructional Design &amp; eLearning
+        <div class="kicker">
+          Curriculum / Learning technology
+        </div>
+
+        <h3>
+          Instructional Design &amp; eLearning
+        </h3>
+
+        <p>
+          Online course development,
+          authentic assessments and
+          interactive learning experiences.
+        </p>
 
         <span>
           View work samples &rarr;
@@ -1500,4 +2158,3 @@ footer {
 
 </body>
 </html>
-
