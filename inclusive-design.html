@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +8,7 @@
 <title>Instructional Design &amp; eLearning | Rosetta Lilly</title>
 
 <meta name="description"
-content="Curriculum leadership, instructional design, eLearning development, graphic design, UX/UI, Canvas, Articulate Storyline, Rise 360, SCORM, LTI and learning technology.">
+content="Curriculum leadership, instructional design, learning and development, eLearning development, graphic design, UX/UI, Canvas, Articulate Storyline, Rise 360, SCORM 1.2, SCORM 2004, LTI and learning technology.">
 
 <style>
 
@@ -99,7 +98,8 @@ nav {
   font-weight:600;
 }
 
-.navlinks .active {
+.navlinks .active,
+.navlinks a[aria-current] {
   border-bottom:1px solid var(--gold);
 }
 
@@ -326,6 +326,14 @@ nav {
   text-align:center;
 }
 
+.course-tools {
+  font-size:11px;
+  font-weight:600;
+  color:#83663e;
+  letter-spacing:.5px;
+  margin-bottom:16px;
+}
+
 /* FEATURED CANVAS PROJECT */
 
 .featured {
@@ -362,6 +370,44 @@ nav {
 
 .feature-copy p {
   font-size:15px;
+}
+
+/* COURSE IMPROVEMENT */
+
+.improvement {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+  margin-top:25px;
+}
+
+.improvement-card {
+  padding:26px;
+  background:#e8dfcd;
+  border-top:2px solid var(--gold);
+}
+
+.improvement-card:nth-child(2) {
+  background:#dce5da;
+}
+
+.improvement-card h3 {
+  font-size:28px;
+}
+
+.improvement-card p {
+  font-size:14px;
+}
+
+.improvement-card ul {
+  color:var(--muted);
+  padding-left:20px;
+  font-size:14px;
+  margin-bottom:0;
+}
+
+.improvement-card li {
+  margin-bottom:8px;
 }
 
 /* CANVAS GALLERY */
@@ -456,6 +502,28 @@ nav {
   margin:0;
 }
 
+/* INSTRUCTIONAL DESIGN METHODOLOGIES */
+
+.methods {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:25px;
+  margin-top:25px;
+}
+
+.method {
+  border-top:2px solid var(--gold);
+  padding-top:18px;
+}
+
+.method h3 {
+  font-size:27px;
+}
+
+.method p {
+  font-size:14px;
+}
+
 /* LEARNING TECHNOLOGY */
 
 .rows {
@@ -469,7 +537,11 @@ nav {
 
 .entry p {
   font-size:14px;
-  margin:0;
+  margin:0 0 10px;
+}
+
+.entry p:last-child {
+  margin-bottom:0;
 }
 
 /* MULTIMEDIA FEATURE */
@@ -515,9 +587,13 @@ nav {
   font-size:32px;
 }
 
-.video-copy p {
+.section .video-copy p {
   color:#d7dfd8;
   font-size:15px;
+}
+
+.section .video-copy .note {
+  font-size:12px;
 }
 
 .video-copy .quiet {
@@ -557,22 +633,36 @@ nav {
 
 .related {
   display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-template-columns:repeat(2,minmax(0,1fr));
   gap:24px;
-  margin-bottom:20px;
+  margin-bottom:24px;
 }
 
 .related a {
   border-top:1px solid var(--line);
   padding:16px 0;
   text-decoration:none;
-  font:23px Georgia,serif;
+}
+
+.related h3 {
+  font:25px Georgia,serif;
+  margin:10px 0 12px;
+}
+
+.related p {
+  font-size:14px;
 }
 
 .related a span {
-  display:block;
+  display:inline-block;
   font:600 13px 'Segoe UI',Arial,sans-serif;
-  margin-top:12px;
+  margin-top:8px;
+  border-bottom:1px solid var(--gold);
+  padding-bottom:4px;
+}
+
+.related a:hover {
+  color:#83663e;
 }
 
 /* FOOTER */
@@ -620,6 +710,10 @@ footer {
     padding:20px;
   }
 
+  .methods {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
 }
 
 /* MOBILE RESPONSIVE DESIGN */
@@ -644,7 +738,9 @@ footer {
   .assessments,
   .video-feature,
   .skills,
-  .related {
+  .related,
+  .improvement,
+  .methods {
     grid-template-columns:1fr;
     gap:24px;
   }
@@ -697,6 +793,22 @@ footer {
 
 }
 
+@media(max-width:420px) {
+
+  .phases {
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  * {
+    scroll-behavior:auto !important;
+  }
+
+}
+
 </style>
 
 </head>
@@ -719,7 +831,9 @@ footer {
 
       <a href="about.html">About</a>
 
-      <a class="active" href="portfolio.html">
+      <a class="active"
+         href="portfolio.html"
+         aria-current="true">
         Portfolio
       </a>
 
@@ -746,7 +860,7 @@ footer {
     <div>
 
       <div class="kicker">
-        Instructional design / Learning technology
+        Case study 05 / Instructional design / Learning technology
       </div>
 
       <h1>
@@ -759,10 +873,23 @@ footer {
         My experience combines curriculum
         leadership with hands-on instructional
         design, graphic design, UX/UI and
-        educational technology. I develop
-        complete online courses, interactive
-        eLearning, assessments and digital
-        learning environments.
+        educational technology.
+      </p>
+
+      <p>
+        I develop complete online courses,
+        interactive eLearning, professional
+        development resources, assessments
+        and digital learning environments
+        aligned with learner needs and
+        organizational objectives.
+      </p>
+
+      <p>
+        My approach incorporates adult learning
+        principles, accessibility, practical
+        application, learning technology
+        and continuous improvement.
       </p>
 
       <div class="actions">
@@ -776,6 +903,12 @@ footer {
         <a class="quiet" href="#work-samples">
 
           View Canvas samples
+
+        </a>
+
+        <a class="quiet" href="portfolio.html">
+
+          &larr; Back to portfolio
 
         </a>
 
@@ -930,10 +1063,18 @@ footer {
     </h2>
 
     <p>
-      Explore three interactive eLearning
-      modules demonstrating self-paced
-      learning development across
-      design, accessibility and technology.
+      Explore interactive eLearning modules
+      demonstrating self-paced learning
+      development across design,
+      accessibility and technology.
+    </p>
+
+    <p>
+      These examples demonstrate my approach
+      to organizing instructional content,
+      incorporating interactive elements,
+      presenting practical examples and
+      supporting independent learning.
     </p>
 
     <div class="courses">
@@ -961,6 +1102,10 @@ footer {
             accessibility, learner scenarios
             and practical design decisions.
           </p>
+
+          <div class="course-tools">
+            Articulate Rise 360 / Self-paced learning
+          </div>
 
           <a class="btn"
              href="rise-inclusive-design/index.html"
@@ -1001,6 +1146,10 @@ footer {
             explanations and examples.
           </p>
 
+          <div class="course-tools">
+            Articulate Rise 360 / Visual learning
+          </div>
+
           <a class="btn"
              href="rise-graphic-design/content/index.html"
              target="_blank"
@@ -1039,6 +1188,10 @@ footer {
             training designed to support
             digital literacy.
           </p>
+
+          <div class="course-tools">
+            Articulate Rise 360 / Software training
+          </div>
 
           <a class="btn"
              href="rise-excel/content/index.html"
@@ -1147,10 +1300,25 @@ footer {
       </p>
 
       <p>
+        The course connects foundational
+        academic skills with the technology
+        students need to participate
+        successfully in an online
+        learning environment.
+      </p>
+
+      <p>
         <strong>Development focus:</strong>
         Curriculum alignment, learning
-        experience design, student readiness
-        and independent learning.
+        experience design, student readiness,
+        accessibility and independent learning.
+      </p>
+
+      <p>
+        <strong>Tools:</strong>
+        Canvas LMS, Cidi Labs, HTML,
+        digital instructional resources
+        and interactive learning development.
       </p>
 
     </div>
@@ -1159,9 +1327,129 @@ footer {
 
 </section>
 
+<!-- COURSE REDESIGN EXAMPLE -->
+
+<section class="section">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Instructional improvement / Learning experience redesign
+    </div>
+
+    <h2>
+      Moving from passive content to active learning.
+    </h2>
+
+    <p>
+      Course improvement involves more than
+      updating the appearance of instructional
+      materials. I review how information
+      is presented, how learners engage
+      with the content and how activities
+      support the intended learning objectives.
+    </p>
+
+    <p>
+      In reviewing instructional content for
+      UNV-101, I identified an opportunity
+      to improve a lengthy instructional
+      segment by incorporating opportunities
+      for learner participation.
+    </p>
+
+    <div class="improvement">
+
+      <article class="improvement-card">
+
+        <div class="kicker">
+          Before / Identified challenge
+        </div>
+
+        <h3>
+          28-minute instructional segment
+        </h3>
+
+        <p>
+          The original instructional segment
+          presented information without
+          sufficient opportunities for learners
+          to interact with the material.
+        </p>
+
+        <ul>
+
+          <li>
+            Extended passive instruction.
+          </li>
+
+          <li>
+            Limited opportunities for reflection.
+          </li>
+
+          <li>
+            Limited opportunities to check understanding.
+          </li>
+
+        </ul>
+
+      </article>
+
+      <article class="improvement-card">
+
+        <div class="kicker">
+          After / Instructional redesign
+        </div>
+
+        <h3>
+          More opportunities to engage
+        </h3>
+
+        <p>
+          The revised approach incorporated
+          opportunities for learners to
+          reflect, check their understanding
+          and apply the instructional content.
+        </p>
+
+        <ul>
+
+          <li>
+            More manageable learning activities.
+          </li>
+
+          <li>
+            Knowledge checks and reflection.
+          </li>
+
+          <li>
+            Greater emphasis on learner participation.
+          </li>
+
+          <li>
+            Opportunities to connect information
+            with practical application.
+          </li>
+
+        </ul>
+
+      </article>
+
+    </div>
+
+    <p class="note">
+      This example illustrates instructional
+      design improvements rather than a
+      measured change in learner performance.
+    </p>
+
+  </div>
+
+</section>
+
 <!-- REAL CANVAS SCREENSHOTS -->
 
-<section class="section" id="work-samples">
+<section class="section tint" id="work-samples">
 
   <div class="wrap">
 
@@ -1178,9 +1466,14 @@ footer {
       includes customized course homepages,
       weekly learning modules, instructional
       materials, assignments and assessments.
-      I use Cidi Labs and HTML to create
-      organized, consistent and visually
-      engaging learning environments.
+    </p>
+
+    <p>
+      I use Cidi Labs, HTML and CSS
+      to create organized, consistent
+      and visually engaging learning
+      environments that support navigation,
+      accessibility and instructional alignment.
     </p>
 
     <div class="gallery">
@@ -1387,7 +1680,7 @@ footer {
 
 <!-- CURRICULUM AND ASSESSMENT DEVELOPMENT -->
 
-<section class="section tint">
+<section class="section">
 
   <div class="wrap">
 
@@ -1405,6 +1698,15 @@ footer {
       that connect learning objectives
       with practical skills and professional
       portfolio development.
+    </p>
+
+    <p>
+      My approach emphasizes alignment
+      between learning outcomes,
+      instructional activities,
+      assessment criteria and the
+      skills learners are expected
+      to demonstrate.
     </p>
 
     <div class="assessments">
@@ -1499,7 +1801,7 @@ footer {
 
 <!-- SCORM, LTI AND LEARNING MANAGEMENT SYSTEMS -->
 
-<section class="section">
+<section class="section tint">
 
   <div class="wrap split">
 
@@ -1528,8 +1830,16 @@ footer {
         This combination of instructional
         design and technology experience
         supports course development,
-        implementation and ongoing
-        learning operations.
+        implementation, learning operations
+        and professional development.
+      </p>
+
+      <p>
+        I consider how learning content
+        will be delivered, how learners
+        will interact with it and how
+        performance and completion
+        information can support evaluation.
       </p>
 
     </div>
@@ -1544,8 +1854,16 @@ footer {
 
         <p>
           Interactive eLearning development,
-          self-paced learning experiences
-          and digital instructional content.
+          self-paced learning experiences,
+          microlearning and digital instructional
+          content.
+        </p>
+
+        <p>
+          Storyline development includes
+          interactive buttons, object states,
+          triggers, slide layers, navigation
+          and learner-controlled interactions.
           My authoring experience also includes
           Adobe Captivate.
         </p>
@@ -1555,16 +1873,33 @@ footer {
       <article class="entry">
 
         <h3>
-          SCORM publishing &amp; integration
+          SCORM 1.2 &amp; SCORM 2004
         </h3>
 
         <p>
           Experience publishing eLearning
-          content using SCORM and integrating
-          it into compatible learning management
-          systems. SCORM supports tracking
-          completion, progress and assessment
-          results when appropriately configured.
+          content using SCORM 1.2 and
+          SCORM 2004 for delivery through
+          compatible learning management
+          systems.
+        </p>
+
+        <p>
+          SCORM supports communication
+          between learning content and
+          an LMS, including completion
+          status, learner progress,
+          assessment results and resume
+          functionality when supported
+          and appropriately configured.
+        </p>
+
+        <p>
+          Familiarity with publishing
+          settings, LMS-compatible content
+          packages and the relationship
+          between course completion
+          requirements and learner reporting.
         </p>
 
       </article>
@@ -1593,10 +1928,187 @@ footer {
 
         <p>
           Canvas, Blackboard, Brightspace (D2L)
-          and Moodle. Experience developing
-          and organizing learning environments,
-          instructional content and course
-          delivery across LMS platforms.
+          and Moodle.
+        </p>
+
+        <p>
+          Experience developing and organizing
+          learning environments, instructional
+          content, course administration
+          and instructional delivery
+          across LMS platforms.
+        </p>
+
+      </article>
+
+      <article class="entry">
+
+        <h3>
+          Customized learning environments
+        </h3>
+
+        <p>
+          Canvas course customization,
+          Cidi Labs, HTML, CSS and
+          web development experience
+          supporting consistent navigation,
+          visual communication and
+          learner-centered interfaces.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- INSTRUCTIONAL DESIGN METHODOLOGIES -->
+
+<section class="section">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Instructional design methodologies
+    </div>
+
+    <h2>
+      Choosing the right approach for the learning need.
+    </h2>
+
+    <p>
+      My instructional design approach
+      considers the audience, learning
+      objectives, content requirements,
+      delivery environment and desired
+      performance outcomes.
+    </p>
+
+    <p>
+      I draw on established instructional
+      design models and learning principles
+      when planning, developing and
+      evaluating educational experiences.
+    </p>
+
+    <div class="methods">
+
+      <article class="method">
+
+        <div class="kicker">
+          01 / Instructional design
+        </div>
+
+        <h3>
+          ADDIE
+        </h3>
+
+        <p>
+          Analysis, design, development,
+          implementation and evaluation.
+          A structured approach to connecting
+          learning needs with instructional
+          solutions and ongoing improvement.
+        </p>
+
+      </article>
+
+      <article class="method">
+
+        <div class="kicker">
+          02 / Iterative development
+        </div>
+
+        <h3>
+          SAM
+        </h3>
+
+        <p>
+          Successive Approximation Model.
+          An iterative approach incorporating
+          prototypes, feedback and revision
+          throughout the development process.
+        </p>
+
+      </article>
+
+      <article class="method">
+
+        <div class="kicker">
+          03 / Curriculum alignment
+        </div>
+
+        <h3>
+          Backward design
+        </h3>
+
+        <p>
+          Begin with the desired learning
+          outcomes, determine appropriate
+          evidence of learning and develop
+          instructional activities that
+          support those outcomes.
+        </p>
+
+      </article>
+
+      <article class="method">
+
+        <div class="kicker">
+          04 / Learning objectives
+        </div>
+
+        <h3>
+          Bloom's Taxonomy
+        </h3>
+
+        <p>
+          Develop measurable learning
+          objectives and align assessments
+          with the intended level of
+          knowledge, application,
+          analysis and skill development.
+        </p>
+
+      </article>
+
+      <article class="method">
+
+        <div class="kicker">
+          05 / Adult learning
+        </div>
+
+        <h3>
+          Practical application
+        </h3>
+
+        <p>
+          Incorporate relevant examples,
+          authentic problems, learner
+          experience, independent learning
+          and opportunities for immediate
+          application of knowledge.
+        </p>
+
+      </article>
+
+      <article class="method">
+
+        <div class="kicker">
+          06 / Evaluation
+        </div>
+
+        <h3>
+          Kirkpatrick model
+        </h3>
+
+        <p>
+          Consider reaction, learning,
+          behavior and results when
+          planning how to evaluate
+          training and its effectiveness.
         </p>
 
       </article>
@@ -1681,6 +2193,14 @@ footer {
           digital instructional resources.
         </p>
 
+        <p>
+          I incorporate multimedia and
+          AI-assisted tools when they
+          support instructional objectives,
+          improve content presentation
+          or help streamline development.
+        </p>
+
         <a class="quiet" href="contact.html">
 
           Request video sample &rarr;
@@ -1718,13 +2238,29 @@ footer {
     </h2>
 
     <p>
-      As Program Director, I developed
-      curriculum for four online programs,
-      supervised faculty, established
-      learning outcomes and assessment
-      plans, reviewed instructional quality
-      and used student performance data
-      to guide improvements.
+      As Program Director, I led the
+      development and launch of four online
+      certificate and associate degree
+      programs within five months,
+      supervised 18 faculty members and
+      managed academic operations supporting
+      up to 150 students.
+    </p>
+
+    <p>
+      My responsibilities included curriculum
+      development, instructional quality,
+      learning outcomes, assessment planning,
+      faculty development and the evaluation
+      of program performance.
+    </p>
+
+    <p>
+      I also led two formal program reviews,
+      using curriculum evaluation, assessment
+      results and student performance
+      information to identify opportunities
+      for improvement.
     </p>
 
     <div class="phases">
@@ -1738,7 +2274,8 @@ footer {
         <p>
           Identify learner needs,
           program requirements,
-          learning goals and skill gaps.
+          learning goals, workforce
+          expectations and skill gaps.
         </p>
 
       </article>
@@ -1752,8 +2289,8 @@ footer {
         <p>
           Establish learning objectives,
           instructional approaches,
-          content structure and
-          assessment strategies.
+          content structure, storyboards
+          and assessment strategies.
         </p>
 
       </article>
@@ -1767,8 +2304,8 @@ footer {
         <p>
           Create online courses,
           interactive learning materials,
-          multimedia, assignments
-          and assessments.
+          multimedia, microlearning,
+          assignments and assessments.
         </p>
 
       </article>
@@ -1781,8 +2318,9 @@ footer {
 
         <p>
           Prepare LMS delivery,
-          integrate learning tools
-          and support faculty readiness.
+          integrate learning tools,
+          review course readiness and
+          support faculty preparation.
         </p>
 
       </article>
@@ -1795,8 +2333,9 @@ footer {
 
         <p>
           Review learner performance,
-          engagement, assessment results
-          and faculty feedback.
+          engagement, assessment results,
+          instructional quality and
+          faculty feedback.
         </p>
 
       </article>
@@ -1811,7 +2350,8 @@ footer {
           Refine instructional content,
           curriculum alignment,
           accessibility and student
-          support processes.
+          support processes based
+          on findings and feedback.
         </p>
 
       </article>
@@ -1872,7 +2412,7 @@ footer {
           Figma, user research, personas,
           journey mapping, wireframing,
           prototyping, usability testing,
-          Cidi Labs, HTML and CSS.
+          Cidi Labs, HTML, CSS and JavaScript.
         </p>
 
       </article>
@@ -1887,7 +2427,9 @@ footer {
           Articulate Storyline 360,
           Rise 360 and Adobe Captivate.
           Interactive content, self-paced
-          instruction and assessment development.
+          instruction, microlearning,
+          storyboarding and assessment
+          development.
         </p>
 
       </article>
@@ -1899,10 +2441,13 @@ footer {
         </h3>
 
         <p>
-          Canvas, Blackboard, Brightspace,
-          Moodle, SCORM and LTI.
+          Canvas, Canvas Catalog,
+          Blackboard, Brightspace (D2L),
+          Moodle, SCORM 1.2,
+          SCORM 2004 and LTI.
           Course development, content
-          integration and learning delivery.
+          integration, LMS administration
+          and learning delivery.
         </p>
 
       </article>
@@ -1916,8 +2461,8 @@ footer {
         <p>
           Adobe Premiere Pro, After Effects,
           Adobe Animate, Camtasia,
-          Screencast-O-Matic, Synthesia
-          and ElevenLabs.
+          ScreenPal / Screencast-O-Matic,
+          Synthesia and ElevenLabs.
         </p>
 
       </article>
@@ -1929,11 +2474,13 @@ footer {
         </h3>
 
         <p>
-          ChatGPT, Claude, Adobe AI,
+          ChatGPT, Claude, Microsoft Copilot,
+          Adobe Firefly, Adobe AI,
           Synthesia and ElevenLabs.
           AI-assisted learning development,
-          multimedia, course development
-          guidance and workflow improvement.
+          prompt development, multimedia,
+          course development guidance
+          and workflow improvement.
         </p>
 
       </article>
@@ -1949,8 +2496,8 @@ footer {
           outcomes, adult learning principles,
           course sequencing, project-based
           learning, authentic assessments,
-          rubrics and formative and
-          summative assessments.
+          rubrics, formative assessments
+          and summative assessments.
         </p>
 
       </article>
@@ -1964,8 +2511,10 @@ footer {
         <p>
           Universal Design for Learning,
           ADA accessibility practices,
-          WCAG guidelines, Quality Matters
-          principles, instructional alignment
+          WCAG 2.1, Section 508,
+          Quality Matters principles,
+          Regular and Substantive Interaction,
+          instructional alignment
           and course quality review.
         </p>
 
@@ -1979,9 +2528,11 @@ footer {
 
         <p>
           Canvas Analytics, Power BI,
-          Microsoft Excel, academic
-          reporting, performance analysis
-          and retention monitoring.
+          Microsoft Excel, LMS reporting,
+          academic reporting,
+          performance analysis,
+          program evaluation and
+          retention monitoring.
         </p>
 
       </article>
@@ -1996,8 +2547,41 @@ footer {
           Faculty recruitment, onboarding,
           instructional coaching,
           professional development,
-          course delivery support
-          and performance feedback.
+          course delivery support,
+          quality assurance and
+          performance feedback.
+        </p>
+
+      </article>
+
+      <article class="skill">
+
+        <h3>
+          Instructional Design Methodologies
+        </h3>
+
+        <p>
+          ADDIE, SAM, backward design,
+          Bloom's Taxonomy, adult learning
+          principles, Kirkpatrick evaluation
+          and continuous improvement.
+        </p>
+
+      </article>
+
+      <article class="skill">
+
+        <h3>
+          Workforce &amp; Professional Development
+        </h3>
+
+        <p>
+          Industry-aligned learning,
+          continuing education,
+          professional development,
+          flexible learning pathways,
+          proposed microcredentials
+          and stackable credential models.
         </p>
 
       </article>
@@ -2052,9 +2636,23 @@ footer {
 
     <div class="related">
 
+      <!-- PROGRAM DEVELOPMENT -->
+
       <a href="program-development.html">
 
-        Program &amp; Curriculum Development
+        <div class="kicker">
+          Program leadership / Academic operations
+        </div>
+
+        <h3>
+          Building &amp; Launching Four Online Programs
+        </h3>
+
+        <p>
+          Program strategy, curriculum development,
+          faculty leadership, academic operations
+          and continuous improvement.
+        </p>
 
         <span>
           Read case study &rarr;
@@ -2062,9 +2660,47 @@ footer {
 
       </a>
 
+      <!-- STRATEGIC GROWTH -->
+
+      <a href="strategic-growth.html">
+
+        <div class="kicker">
+          Strategic planning / Institutional growth
+        </div>
+
+        <h3>
+          Strategic Growth &amp; Educational Innovation
+        </h3>
+
+        <p>
+          Market research, strategic proposals,
+          continuing education, flexible learning
+          and proposed stackable credentials.
+        </p>
+
+        <span>
+          Explore strategic growth &rarr;
+        </span>
+
+      </a>
+
+      <!-- STUDENT SUCCESS -->
+
       <a href="student-success.html">
 
-        Student Success &amp; Process Improvement
+        <div class="kicker">
+          Analytics / Operational improvement
+        </div>
+
+        <h3>
+          Student Success &amp; Process Improvement
+        </h3>
+
+        <p>
+          Learning analytics, technology readiness,
+          early intervention and coordinated
+          student support.
+        </p>
 
         <span>
           Explore initiatives &rarr;
@@ -2072,9 +2708,24 @@ footer {
 
       </a>
 
+      <!-- DESIGNING CHANGE TOGETHER -->
+
       <a href="designing-change.html">
 
-        Designing Change Together
+        <div class="kicker">
+          Partnerships / Workforce development
+        </div>
+
+        <h3>
+          Designing Change Together
+        </h3>
+
+        <p>
+          Authentic learning experiences,
+          community partnerships,
+          professional development and
+          real-world design projects.
+        </p>
 
         <span>
           Explore community partnerships &rarr;
