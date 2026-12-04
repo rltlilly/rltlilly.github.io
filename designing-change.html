@@ -1,7 +1,5 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 
 <meta charset="UTF-8">
@@ -10,7 +8,7 @@
 <title>Designing Change Together | Rosetta Lilly</title>
 
 <meta name="description"
-content="A leadership case study connecting curriculum, workforce preparation and nonprofit partnerships.">
+content="Leadership case study in strategic initiative development, nonprofit partnerships, workforce preparation, experiential learning and project management.">
 
 <style>
 
@@ -100,7 +98,8 @@ nav {
   font-weight:600;
 }
 
-.navlinks .active {
+.navlinks .active,
+.navlinks a[aria-current] {
   border-bottom:1px solid var(--gold);
 }
 
@@ -297,8 +296,12 @@ nav {
 }
 
 .entry p {
-  margin:0;
+  margin:0 0 10px;
   font-size:14px;
+}
+
+.entry p:last-child {
+  margin-bottom:0;
 }
 
 /* NONPROFIT PROJECTS */
@@ -419,26 +422,57 @@ nav {
   margin-bottom:0;
 }
 
+/* PROFESSIONAL COMPETENCIES */
+
+.skills {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:24px;
+}
+
+.skill {
+  background:var(--cream);
+  border:1px solid #cbd3c9;
+  padding:9px 14px;
+  font-size:13px;
+  font-weight:600;
+}
+
 /* RELATED PROJECTS */
 
 .related {
   display:grid;
-  grid-template-columns:1fr 1fr;
+  grid-template-columns:repeat(2,minmax(0,1fr));
   gap:24px;
-  margin-bottom:20px;
+  margin-bottom:24px;
 }
 
 .related a {
   border-top:1px solid var(--line);
   padding:16px 0;
   text-decoration:none;
-  font:23px Georgia,serif;
 }
 
-.related span {
-  display:block;
+.related h3 {
+  font:25px Georgia,serif;
+  margin:10px 0 12px;
+}
+
+.related p {
+  font-size:14px;
+}
+
+.related a span {
+  display:inline-block;
   font:600 13px 'Segoe UI',Arial,sans-serif;
-  margin-top:12px;
+  margin-top:8px;
+  border-bottom:1px solid var(--gold);
+  padding-bottom:4px;
+}
+
+.related a:hover {
+  color:#83663e;
 }
 
 /* FOOTER */
@@ -465,6 +499,20 @@ footer {
   margin-top:25px;
   color:#d7dfd8;
   font-size:11px;
+}
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media(min-width:741px) and (max-width:1000px) {
+
+  .split {
+    gap:30px;
+  }
+
+  .hero-grid {
+    gap:30px;
+  }
+
 }
 
 /* MOBILE RESPONSIVE DESIGN */
@@ -547,6 +595,22 @@ footer {
 
 }
 
+@media(max-width:420px) {
+
+  .steps {
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  * {
+    scroll-behavior:auto !important;
+  }
+
+}
+
 </style>
 
 </head>
@@ -569,7 +633,9 @@ footer {
 
       <a href="about.html">About</a>
 
-      <a class="active" href="portfolio.html">
+      <a class="active"
+         href="portfolio.html"
+         aria-current="true">
         Portfolio
       </a>
 
@@ -596,7 +662,7 @@ footer {
     <div>
 
       <div class="kicker">
-        Leadership case study / Bryan University
+        Case study 04 / Workforce development / Bryan University
       </div>
 
       <h1>
@@ -613,14 +679,33 @@ footer {
         and prepare for the workforce.
       </p>
 
+      <p>
+        The initiative brought together strategic
+        partnership development, curriculum
+        alignment, project coordination,
+        experiential learning and professional
+        development while supporting meaningful
+        community needs.
+      </p>
+
       <div class="actions">
 
         <a class="btn" href="#community-projects">
+
           Explore the projects &rarr;
+
         </a>
 
         <a class="quiet" href="#leadership">
+
           My leadership role
+
+        </a>
+
+        <a class="quiet" href="portfolio.html">
+
+          &larr; Back to portfolio
+
         </a>
 
       </div>
@@ -757,6 +842,23 @@ footer {
         while supporting nonprofit organizations.
       </p>
 
+      <p>
+        As Program Director, I saw an
+        opportunity to connect our existing
+        curriculum with community needs
+        and create a learning experience
+        that reflected the expectations
+        students would encounter in the
+        workplace.
+      </p>
+
+      <p>
+        My role was to establish the initiative,
+        develop the partnerships, coordinate
+        the experience and support students
+        throughout the professional learning process.
+      </p>
+
     </div>
 
     <div class="rows">
@@ -764,14 +866,37 @@ footer {
       <article class="entry">
 
         <h3>
-          Initiative &amp; partnership development
+          Strategic initiative development
+        </h3>
+
+        <p>
+          Identified an opportunity to expand
+          applied learning experiences and
+          developed Designing Change Together
+          to connect academic programs with
+          community needs.
+        </p>
+
+      </article>
+
+      <article class="entry">
+
+        <h3>
+          Community partnership development
         </h3>
 
         <p>
           Established the educational purpose
-          and connected students with nonprofit
-          organizations needing website design
-          and development support.
+          of the initiative and connected students
+          with nonprofit organizations needing
+          website design and development support.
+        </p>
+
+        <p>
+          Established a shared understanding
+          of the educational experience and
+          the needs of the participating
+          community organizations.
         </p>
 
       </article>
@@ -789,6 +914,13 @@ footer {
           and professional portfolios.
         </p>
 
+        <p>
+          Used real client projects as
+          opportunities for authentic learning
+          and practical application of
+          industry-relevant skills.
+        </p>
+
       </article>
 
       <article class="entry">
@@ -801,9 +933,37 @@ footer {
           Facilitated student and client
           communication, meetings, website
           proposals and opportunities to
-          respond to feedback. Students
-          developed the websites; I led
-          and supported the initiative.
+          respond to feedback.
+        </p>
+
+        <p>
+          Coordinated the learning experience
+          while supporting professional
+          expectations, project requirements
+          and communication between
+          students and nonprofit partners.
+        </p>
+
+      </article>
+
+      <article class="entry">
+
+        <h3>
+          Student professional development
+        </h3>
+
+        <p>
+          Supported students in developing
+          resumes, preparing for interviews,
+          presenting design concepts,
+          communicating with clients
+          and building professional portfolios.
+        </p>
+
+        <p>
+          Students developed the websites;
+          I created, led and supported
+          the initiative.
         </p>
 
       </article>
@@ -828,6 +988,14 @@ footer {
     <h2>
       Real projects. Real community needs.
     </h2>
+
+    <p>
+      Through these partnerships, students
+      applied the knowledge and skills
+      developed in their academic programs
+      to projects that supported actual
+      nonprofit organizations.
+    </p>
 
     <div class="projects">
 
@@ -855,6 +1023,14 @@ footer {
             applying graphic design, UX/UI
             and web development skills to
             an actual organizational need.
+          </p>
+
+          <p>
+            The project provided an opportunity
+            to connect classroom learning with
+            professional design practice,
+            visual communication and
+            community engagement.
           </p>
 
           <a class="quiet"
@@ -895,6 +1071,14 @@ footer {
             the website, incorporated client
             feedback and implemented payment
             processing and data collection features.
+          </p>
+
+          <p>
+            The experience provided opportunities
+            to practice client communication,
+            project presentation, technical
+            problem solving and professional
+            website development.
           </p>
 
           <a class="quiet"
@@ -940,9 +1124,17 @@ footer {
     </h2>
 
     <p>
-      Students had opportunities to practice
-      the professional skills needed throughout
-      a client-based design project.
+      I designed the initiative to give
+      students opportunities to practice
+      professional skills throughout the
+      client-based design experience.
+    </p>
+
+    <p>
+      The process connected career preparation
+      with authentic learning, technical
+      application, client communication
+      and professional portfolio development.
     </p>
 
     <div class="steps">
@@ -956,6 +1148,8 @@ footer {
         <p>
           Develop resumes and communicate
           qualifications, skills and experience.
+          Identify strengths relevant to
+          professional design opportunities.
         </p>
 
       </article>
@@ -967,8 +1161,10 @@ footer {
         <h3>Interview</h3>
 
         <p>
-          Practice professional interviews
-          and discuss strengths and interests.
+          Practice professional interviews,
+          discuss strengths and interests,
+          and develop confidence in
+          communicating qualifications.
         </p>
 
       </article>
@@ -980,8 +1176,9 @@ footer {
         <h3>Connect</h3>
 
         <p>
-          Communicate with nonprofit clients
-          and understand organizational needs.
+          Communicate with nonprofit clients,
+          understand organizational needs
+          and identify project requirements.
         </p>
 
       </article>
@@ -993,8 +1190,9 @@ footer {
         <h3>Propose</h3>
 
         <p>
-          Present website concepts and
-          explain how design decisions
+          Present website concepts,
+          communicate design decisions
+          and explain how proposed solutions
           address client needs.
         </p>
 
@@ -1008,7 +1206,9 @@ footer {
 
         <p>
           Apply design and development
-          skills and incorporate client feedback.
+          skills, respond to feedback
+          and create solutions based
+          on organizational needs.
         </p>
 
       </article>
@@ -1020,9 +1220,10 @@ footer {
         <h3>Showcase</h3>
 
         <p>
-          Use completed work to support
-          professional portfolios and
-          employment conversations.
+          Use completed work, client
+          feedback and project experience
+          to support professional portfolios
+          and employment conversations.
         </p>
 
       </article>
@@ -1055,6 +1256,13 @@ footer {
         my role in connecting the organization
         with students, facilitating meetings
         and supporting the website proposal process.
+      </p>
+
+      <p>
+        Community partner recognition also
+        provided meaningful evidence of the
+        professional experience students gained
+        through working with actual clients.
       </p>
 
     </div>
@@ -1118,6 +1326,21 @@ footer {
         professional experience.
       </p>
 
+      <p>
+        Designing Change Together demonstrates
+        my ability to identify an educational
+        opportunity, develop a meaningful
+        initiative, establish partnerships
+        and coordinate its implementation.
+      </p>
+
+      <p>
+        It also reflects my commitment to
+        connecting learning with practical
+        application, professional development
+        and community engagement.
+      </p>
+
     </div>
 
     <div>
@@ -1128,9 +1351,34 @@ footer {
           Strategic initiative development:
         </strong>
 
-        Identifying an opportunity and
-        translating it into an applied
-        learning initiative.
+        Identified an opportunity and
+        translated it into an applied
+        learning initiative supporting
+        academic and community goals.
+
+      </p>
+
+      <p>
+
+        <strong>
+          Partnership &amp; stakeholder engagement:
+        </strong>
+
+        Established nonprofit partnerships
+        and facilitated communication
+        between students and community clients.
+
+      </p>
+
+      <p>
+
+        <strong>
+          Project management:
+        </strong>
+
+        Coordinated client meetings,
+        student proposals, project requirements
+        and professional communication.
 
       </p>
 
@@ -1140,9 +1388,22 @@ footer {
           Workforce development:
         </strong>
 
-        Connecting curriculum, authentic
-        projects, professional communication
-        and career preparation.
+        Connected curriculum, authentic
+        projects, professional communication,
+        portfolio development and career preparation.
+
+      </p>
+
+      <p>
+
+        <strong>
+          Experiential learning:
+        </strong>
+
+        Created opportunities for students
+        to apply academic knowledge and
+        technical skills in professional
+        client-based projects.
 
       </p>
 
@@ -1152,10 +1413,22 @@ footer {
           Creative &amp; technical leadership:
         </strong>
 
-        Supporting the application of
+        Supported the application of
         graphic design, UX/UI, visual
         communication and web development
         to real client needs.
+
+      </p>
+
+      <p>
+
+        <strong>
+          Community impact:
+        </strong>
+
+        Connected student talent with
+        nonprofit organizations requiring
+        website design and development support.
 
       </p>
 
@@ -1171,9 +1444,111 @@ footer {
 
 </section>
 
-<!-- RELATED PROJECTS -->
+<!-- PROFESSIONAL COMPETENCIES -->
 
 <section class="section">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Professional competencies
+    </div>
+
+    <h2>
+      Skills demonstrated.
+    </h2>
+
+    <div class="skills">
+
+      <span class="skill">
+        Strategic Initiative Development
+      </span>
+
+      <span class="skill">
+        Program Development &amp; Implementation
+      </span>
+
+      <span class="skill">
+        Strategic Planning &amp; Execution
+      </span>
+
+      <span class="skill">
+        Project Management
+      </span>
+
+      <span class="skill">
+        Stakeholder Engagement
+      </span>
+
+      <span class="skill">
+        Community Partnership Development
+      </span>
+
+      <span class="skill">
+        Workforce Development
+      </span>
+
+      <span class="skill">
+        Career Readiness
+      </span>
+
+      <span class="skill">
+        Curriculum Alignment
+      </span>
+
+      <span class="skill">
+        Experiential Learning
+      </span>
+
+      <span class="skill">
+        Project-Based Learning
+      </span>
+
+      <span class="skill">
+        Authentic Assessment
+      </span>
+
+      <span class="skill">
+        Professional Development
+      </span>
+
+      <span class="skill">
+        Portfolio Development
+      </span>
+
+      <span class="skill">
+        Client Relationship Management
+      </span>
+
+      <span class="skill">
+        Professional Communication
+      </span>
+
+      <span class="skill">
+        Creative Leadership
+      </span>
+
+      <span class="skill">
+        UX/UI &amp; Graphic Design
+      </span>
+
+      <span class="skill">
+        Website Development
+      </span>
+
+      <span class="skill">
+        Community Engagement
+      </span>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- RELATED PROJECTS -->
+
+<section class="section tint">
 
   <div class="wrap">
 
@@ -1187,9 +1562,23 @@ footer {
 
     <div class="related">
 
+      <!-- PROGRAM DEVELOPMENT -->
+
       <a href="program-development.html">
 
-        Program &amp; Curriculum Development
+        <div class="kicker">
+          Program leadership / Academic operations
+        </div>
+
+        <h3>
+          Building &amp; Launching Four Online Programs
+        </h3>
+
+        <p>
+          Program strategy, curriculum development,
+          faculty leadership, academic operations
+          and continuous improvement.
+        </p>
 
         <span>
           Read case study &rarr;
@@ -1197,9 +1586,72 @@ footer {
 
       </a>
 
+      <!-- STRATEGIC GROWTH -->
+
+      <a href="strategic-growth.html">
+
+        <div class="kicker">
+          Strategic planning / Institutional growth
+        </div>
+
+        <h3>
+          Strategic Growth &amp; Educational Innovation
+        </h3>
+
+        <p>
+          Market research, strategic proposals,
+          new educational markets and
+          workforce learning pathways.
+        </p>
+
+        <span>
+          Explore strategic growth &rarr;
+        </span>
+
+      </a>
+
+      <!-- STUDENT SUCCESS -->
+
+      <a href="student-success.html">
+
+        <div class="kicker">
+          Analytics / Operational improvement
+        </div>
+
+        <h3>
+          Student Success &amp; Process Improvement
+        </h3>
+
+        <p>
+          Data-informed decisions, technology
+          readiness, early intervention and
+          coordinated student support.
+        </p>
+
+        <span>
+          Explore student success &rarr;
+        </span>
+
+      </a>
+
+      <!-- INSTRUCTIONAL DESIGN -->
+
       <a href="inclusive-design.html">
 
-        Instructional Design &amp; eLearning
+        <div class="kicker">
+          Curriculum / Learning technology
+        </div>
+
+        <h3>
+          Instructional Design &amp; eLearning
+        </h3>
+
+        <p>
+          Online course development,
+          authentic assessments,
+          interactive learning experiences
+          and accessibility.
+        </p>
 
         <span>
           View work samples &rarr;
