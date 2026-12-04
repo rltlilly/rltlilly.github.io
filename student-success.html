@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -10,7 +9,7 @@
 <title>Student Success &amp; Process Improvement | Rosetta Lilly</title>
 
 <meta name="description"
-content="Leadership case study in student retention, learning analytics, early intervention and operational process improvement.">
+content="Leadership case study in student retention, learning analytics, early intervention, cross-functional leadership, performance measurement and operational process improvement.">
 
 <style>
 
@@ -100,7 +99,8 @@ nav {
   font-weight:600;
 }
 
-.navlinks .active {
+.navlinks .active,
+.navlinks a[aria-current] {
   border-bottom:1px solid var(--gold);
 }
 
@@ -164,6 +164,14 @@ nav {
   background:#d8bd8c;
   color:var(--deep);
   border-color:#d8bd8c;
+}
+
+.actions {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:24px;
+  margin-top:24px;
 }
 
 /* SIGNATURE HERO ARTWORK */
@@ -252,6 +260,10 @@ nav {
   color:var(--muted);
 }
 
+.section.dark p {
+  color:#d7dfd8;
+}
+
 .split {
   display:grid;
   grid-template-columns:.85fr 1.15fr;
@@ -261,6 +273,11 @@ nav {
 
 .tint {
   background:#e5e9e0;
+}
+
+.note {
+  font-size:12px;
+  margin-top:18px;
 }
 
 /* STUDENT JOURNEY */
@@ -343,6 +360,35 @@ nav {
   margin-bottom:0;
 }
 
+/* TECHNOLOGY READINESS PROCESS */
+
+.readiness-process {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px;
+  margin-top:25px;
+}
+
+.readiness-step {
+  background:var(--cream);
+  border-top:2px solid var(--gold);
+  padding:22px;
+}
+
+.readiness-step .num {
+  font:32px Georgia,serif;
+  color:#83663e;
+}
+
+.readiness-step h3 {
+  font-size:23px;
+}
+
+.readiness-step p {
+  font-size:14px;
+  margin-bottom:0;
+}
+
 /* ANALYTICS WORKFLOW */
 
 .workflow {
@@ -383,6 +429,23 @@ nav {
   margin:0;
 }
 
+/* PROFESSIONAL COMPETENCIES */
+
+.skills {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:24px;
+}
+
+.skill {
+  background:var(--cream);
+  border:1px solid #cbd3c9;
+  padding:9px 14px;
+  font-size:13px;
+  font-weight:600;
+}
+
 /* RELATED PROJECTS */
 
 .related {
@@ -396,13 +459,23 @@ nav {
   border-top:1px solid var(--line);
   padding:16px 0;
   text-decoration:none;
-  font:23px Georgia,serif;
+}
+
+.related h3 {
+  font:25px Georgia,serif;
+  margin:10px 0 12px;
+}
+
+.related p {
+  font-size:14px;
 }
 
 .related a span {
-  display:block;
+  display:inline-block;
   font:600 13px 'Segoe UI',Arial,sans-serif;
-  margin-top:12px;
+  margin-top:8px;
+  padding-bottom:4px;
+  border-bottom:1px solid var(--gold);
 }
 
 /* FOOTER */
@@ -441,6 +514,20 @@ footer {
 
 .related a:hover {
   color:#83663e;
+}
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media(min-width:741px) and (max-width:1000px) {
+
+  .readiness-process {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+  .split {
+    gap:30px;
+  }
+
 }
 
 /* MOBILE RESPONSIVE DESIGN */
@@ -501,7 +588,8 @@ footer {
   }
 
   .journey,
-  .workflow {
+  .workflow,
+  .readiness-process {
     grid-template-columns:repeat(2,minmax(0,1fr));
     gap:20px;
   }
@@ -521,6 +609,28 @@ footer {
 
   .foot .btn {
     margin-top:12px;
+  }
+
+}
+
+@media(max-width:420px) {
+
+  .journey,
+  .workflow,
+  .readiness-process {
+    grid-template-columns:1fr;
+  }
+
+  .case-aside strong {
+    font-size:40px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  * {
+    scroll-behavior:auto !important;
   }
 
 }
@@ -547,7 +657,9 @@ footer {
 
       <a href="about.html">About</a>
 
-      <a class="active" href="portfolio.html">
+      <a class="active"
+         href="portfolio.html"
+         aria-current="true">
         Portfolio
       </a>
 
@@ -574,7 +686,7 @@ footer {
     <div>
 
       <div class="kicker">
-        Leadership case study / Bryan University
+        Case study 03 / Student success / Bryan University
       </div>
 
       <h1>
@@ -586,18 +698,34 @@ footer {
       <p>
         As Program Director, I was responsible
         for student retention and academic
-        performance across four online programs.
-        I used learning analytics and cross-functional
-        collaboration to develop processes that
-        supported students from program entry
-        through ongoing enrollment.
+        performance across four online programs,
+        supporting up to 150 students at peak
+        enrollment.
       </p>
 
-      <a class="btn" href="#case-studies">
+      <p>
+        I used learning analytics, performance
+        reporting and cross-functional collaboration
+        to identify challenges, improve operational
+        processes and develop support strategies
+        throughout the student experience.
+      </p>
 
-        Explore the initiatives &rarr;
+      <div class="actions">
 
-      </a>
+        <a class="btn" href="#case-studies">
+
+          Explore the initiatives &rarr;
+
+        </a>
+
+        <a class="quiet" href="portfolio.html">
+
+          &larr; Back to portfolio
+
+        </a>
+
+      </div>
 
     </div>
 
@@ -678,7 +806,7 @@ footer {
 
     <div class="metric">
 
-      <strong>&lt;3%</strong>
+      <strong>~3%</strong>
 
       <span>
         Enrolled students below Satisfactory
@@ -709,6 +837,14 @@ footer {
       My approach focused on identifying barriers
       early and developing processes appropriate
       to each stage of the student experience.
+    </p>
+
+    <p>
+      Rather than waiting for academic or
+      technology-related problems to affect
+      student performance, I worked to establish
+      proactive support processes involving
+      academic and operational teams.
     </p>
 
     <div class="journey">
@@ -859,10 +995,17 @@ footer {
         <p>
           I analyzed data from students entering
           our Launch Pad course to identify
-          potential drops. Using those findings,
-          I developed an early intervention
+          potential withdrawal risks. Using those
+          findings, I developed an early intervention
           process to assist students during
           their transition into the programs.
+        </p>
+
+        <p>
+          This process helped connect student
+          engagement and performance information
+          with appropriate academic support before
+          challenges became more difficult to address.
         </p>
 
         <div class="kicker">
@@ -923,7 +1066,8 @@ footer {
           students needed computers capable
           of running required design software.
           Equipment readiness issues contributed
-          to late cancellations.
+          to late cancellations and created
+          barriers to beginning coursework.
         </p>
 
         <div class="kicker">
@@ -931,11 +1075,20 @@ footer {
         </div>
 
         <p>
+          I identified the need to address
+          computer readiness earlier in the
+          admissions process rather than waiting
+          until students were preparing to
+          begin their programs.
+        </p>
+
+        <p>
           I worked with Admissions and IT
-          to improve the laptop process,
-          identify equipment concerns earlier,
-          clarify technology requirements
-          and strengthen communication
+          to establish a computer verification
+          process before students started classes.
+          This included clarifying technology
+          requirements, identifying equipment
+          concerns and improving communication
           between departments.
         </p>
 
@@ -947,7 +1100,9 @@ footer {
           The improved readiness process
           contributed to approximately 95%
           fewer technology-related late
-          cancellations.
+          cancellations and helped students
+          begin their programs better prepared
+          for the required coursework.
         </p>
 
       </div>
@@ -996,6 +1151,8 @@ footer {
           Students could begin falling behind
           before their difficulties were fully
           reflected in course grades.
+          Academic, technical and personal
+          barriers required timely attention.
         </p>
 
         <div class="kicker">
@@ -1009,6 +1166,13 @@ footer {
           I developed a collaborative support
           process involving faculty,
           student success coaches and tutors.
+        </p>
+
+        <p>
+          Through regular faculty communication
+          and performance monitoring, I helped
+          identify students requiring assistance
+          and coordinate appropriate support.
         </p>
 
         <div class="kicker">
@@ -1046,7 +1210,7 @@ footer {
 
         <div>
 
-          <strong>&lt;3%</strong>
+          <strong>~3%</strong>
 
           <span>
             Enrolled students below SAP standards.
@@ -1081,6 +1245,14 @@ footer {
           and monitor progress.
         </p>
 
+        <p>
+          This approach connected performance
+          monitoring with individualized student
+          support and ongoing communication
+          among the teams responsible for
+          academic success.
+        </p>
+
         <div class="kicker">
           The outcome
         </div>
@@ -1089,16 +1261,14 @@ footer {
           Combined academic monitoring and
           support efforts helped maintain
           the proportion of enrolled students
-          below SAP standards at less than 3%.
+          below SAP standards at approximately 3%.
         </p>
 
       </div>
 
     </article>
 
-    <p style="font-size:12px;
-              margin-top:18px;
-              margin-bottom:0;">
+    <p class="note" style="margin-bottom:0;">
 
       Results reflect their respective program
       reporting periods. Retention and SAP
@@ -1106,6 +1276,99 @@ footer {
       not a single intervention.
 
     </p>
+
+  </div>
+
+</section>
+
+<!-- TECHNOLOGY READINESS PROCESS -->
+
+<section class="section">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Process improvement in practice
+    </div>
+
+    <h2>
+      Moving technology readiness earlier.
+    </h2>
+
+    <p>
+      The computer verification initiative
+      demonstrates how identifying the source
+      of an operational problem can lead to
+      a practical process improvement.
+    </p>
+
+    <div class="readiness-process">
+
+      <article class="readiness-step">
+
+        <div class="num">01</div>
+
+        <h3>
+          Identify the barrier.
+        </h3>
+
+        <p>
+          Review technology-related cancellations
+          and determine how equipment readiness
+          affected incoming students.
+        </p>
+
+      </article>
+
+      <article class="readiness-step">
+
+        <div class="num">02</div>
+
+        <h3>
+          Clarify requirements.
+        </h3>
+
+        <p>
+          Establish clear computer and software
+          expectations for UX/UI and Graphic
+          Design students.
+        </p>
+
+      </article>
+
+      <article class="readiness-step">
+
+        <div class="num">03</div>
+
+        <h3>
+          Verify before launch.
+        </h3>
+
+        <p>
+          Work with Admissions and IT to verify
+          computer readiness and identify concerns
+          before students begin classes.
+        </p>
+
+      </article>
+
+      <article class="readiness-step">
+
+        <div class="num">04</div>
+
+        <h3>
+          Monitor results.
+        </h3>
+
+        <p>
+          Evaluate technology-related cancellations
+          following the process change and
+          identify opportunities for improvement.
+        </p>
+
+      </article>
+
+    </div>
 
   </div>
 
@@ -1124,6 +1387,12 @@ footer {
     <h2>
       Turning data into action.
     </h2>
+
+    <p>
+      Performance data is most valuable when
+      it helps identify the underlying problem
+      and informs a practical response.
+    </p>
 
     <div class="workflow">
 
@@ -1214,6 +1483,21 @@ footer {
         the challenges.
       </p>
 
+      <p>
+        As Program Director, I supervised
+        18 faculty members and coordinated
+        support across departments while
+        managing academic operations for
+        up to 150 students.
+      </p>
+
+      <p>
+        I focused on establishing clear
+        communication, shared responsibilities
+        and practical processes that supported
+        both students and faculty.
+      </p>
+
     </div>
 
     <div class="rows">
@@ -1225,7 +1509,8 @@ footer {
         </h3>
 
         <p>
-          Technology readiness, incoming student
+          Technology readiness, computer
+          verification, incoming student
           communication and onboarding improvements.
         </p>
 
@@ -1234,12 +1519,29 @@ footer {
       <article class="entry">
 
         <h3>
-          Faculty, coaches &amp; tutors
+          Faculty leadership
+        </h3>
+
+        <p>
+          Regular faculty communication,
+          individual meetings, instructional
+          performance monitoring, early
+          identification of student concerns
+          and academic support coordination.
+        </p>
+
+      </article>
+
+      <article class="entry">
+
+        <h3>
+          Student success coaches &amp; tutors
         </h3>
 
         <p>
           Academic intervention, student engagement,
-          progress monitoring and coordinated support.
+          progress monitoring, individualized
+          assistance and coordinated support.
         </p>
 
       </article>
@@ -1252,8 +1554,8 @@ footer {
 
         <p>
           Program accountability, performance
-          reporting, quality assurance
-          and ongoing improvement.
+          reporting, quality assurance,
+          program evaluation and ongoing improvement.
         </p>
 
       </article>
@@ -1280,6 +1582,13 @@ footer {
         Evidence-informed decisions.
       </h2>
 
+      <p>
+        My use of technology supported
+        performance monitoring, operational
+        improvements and communication
+        across academic teams.
+      </p>
+
       <a class="quiet" href="expertise.html">
 
         View all expertise &rarr;
@@ -1296,8 +1605,9 @@ footer {
           Canvas LMS &amp; Canvas Analytics:
         </strong>
 
-        Student engagement, course activity
-        and academic performance.
+        Student engagement, course activity,
+        academic performance and identification
+        of students requiring assistance.
 
       </p>
 
@@ -1307,8 +1617,21 @@ footer {
           Power BI &amp; Excel:
         </strong>
 
-        Performance reporting, trend analysis
-        and student outcome monitoring.
+        Performance reporting, dashboard analysis,
+        trend identification, retention monitoring
+        and student outcome evaluation.
+
+      </p>
+
+      <p>
+
+        <strong>
+          Salesforce:
+        </strong>
+
+        Experience with student information
+        and communication workflows supporting
+        academic operations.
 
       </p>
 
@@ -1318,8 +1641,8 @@ footer {
           Microsoft Teams &amp; Zoom:
         </strong>
 
-        Faculty communication and
-        cross-functional coordination.
+        Faculty communication, individual
+        meetings and cross-functional coordination.
 
       </p>
 
@@ -1331,8 +1654,10 @@ footer {
 
         Data analysis, process development,
         stakeholder collaboration,
-        operational improvement and
-        performance evaluation.
+        performance measurement,
+        operational improvement,
+        risk identification and
+        continuous improvement.
 
       </p>
 
@@ -1342,9 +1667,95 @@ footer {
 
 </section>
 
-<!-- RELATED PROJECTS -->
+<!-- PROFESSIONAL COMPETENCIES -->
 
 <section class="section">
+
+  <div class="wrap">
+
+    <div class="kicker">
+      Professional competencies
+    </div>
+
+    <h2>
+      Skills demonstrated.
+    </h2>
+
+    <div class="skills">
+
+      <span class="skill">
+        Process Improvement
+      </span>
+
+      <span class="skill">
+        Operations Management
+      </span>
+
+      <span class="skill">
+        Data Analysis
+      </span>
+
+      <span class="skill">
+        Performance Measurement &amp; Reporting
+      </span>
+
+      <span class="skill">
+        Risk Identification
+      </span>
+
+      <span class="skill">
+        Early Intervention
+      </span>
+
+      <span class="skill">
+        Retention Management
+      </span>
+
+      <span class="skill">
+        Cross-Functional Collaboration
+      </span>
+
+      <span class="skill">
+        Stakeholder Engagement
+      </span>
+
+      <span class="skill">
+        Team Leadership
+      </span>
+
+      <span class="skill">
+        Quality Assurance
+      </span>
+
+      <span class="skill">
+        Continuous Improvement
+      </span>
+
+      <span class="skill">
+        Learning Analytics
+      </span>
+
+      <span class="skill">
+        Program Evaluation &amp; Assessment
+      </span>
+
+      <span class="skill">
+        Workflow Development
+      </span>
+
+      <span class="skill">
+        Data-Informed Decision Making
+      </span>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- RELATED PROJECTS -->
+
+<section class="section tint">
 
   <div class="wrap">
 
@@ -1358,9 +1769,23 @@ footer {
 
     <div class="related">
 
+      <!-- PROGRAM DEVELOPMENT -->
+
       <a href="program-development.html">
 
-        Program &amp; Curriculum Development
+        <div class="kicker">
+          Program leadership / Academic operations
+        </div>
+
+        <h3>
+          Building &amp; Launching Four Online Programs
+        </h3>
+
+        <p>
+          Program strategy, curriculum development,
+          faculty leadership, academic operations
+          and continuous improvement.
+        </p>
 
         <span>
           Read case study &rarr;
@@ -1368,12 +1793,74 @@ footer {
 
       </a>
 
+      <!-- STRATEGIC GROWTH -->
+
+      <a href="strategic-growth.html">
+
+        <div class="kicker">
+          Strategic planning / Institutional growth
+        </div>
+
+        <h3>
+          Strategic Growth &amp; Educational Innovation
+        </h3>
+
+        <p>
+          Market research, educational growth
+          opportunities, strategic proposals
+          and workforce learning pathways.
+        </p>
+
+        <span>
+          Explore strategic growth &rarr;
+        </span>
+
+      </a>
+
+      <!-- DESIGNING CHANGE TOGETHER -->
+
       <a href="designing-change.html">
 
-        Designing Change Together
+        <div class="kicker">
+          Partnerships / Career readiness
+        </div>
+
+        <h3>
+          Designing Change Together
+        </h3>
+
+        <p>
+          Connecting students with nonprofit
+          organizations through applied
+          learning and real-world design projects.
+        </p>
 
         <span>
           Explore initiative &rarr;
+        </span>
+
+      </a>
+
+      <!-- INSTRUCTIONAL DESIGN -->
+
+      <a href="inclusive-design.html">
+
+        <div class="kicker">
+          Curriculum / Learning technology
+        </div>
+
+        <h3>
+          Instructional Design &amp; eLearning
+        </h3>
+
+        <p>
+          Online course development,
+          interactive learning experiences,
+          accessibility and authentic assessment.
+        </p>
+
+        <span>
+          View work samples &rarr;
         </span>
 
       </a>
