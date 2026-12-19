@@ -1,189 +1,189 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Building a Student CRM | Rosetta Lilly</title>
-<meta name="description" content="How Rosetta Lilly designed a student CRM, used AI to develop features, and tested record accuracy with a sibling scenario.">
+<title>Student Management &amp; Billing | Rosetta Lilly</title>
+<meta name="description" content="Rosetta Lilly’s student CRM project covers inquiry management, enrollment, advising, progress tracking, and family billing.">
 <style>
 
 :root {
-  --g: #243b32;
-  --deep: #182e26;
-  --gold: #bc9a66;
-  --cream: #f8f6f0;
-  --muted: #59635b;
-  --line: #d9d6cc;
+--g: #243b32;
+--deep: #182e26;
+--gold: #bc9a66;
+--cream: #f8f6f0;
+--muted: #59635b;
+--line: #d9d6cc;
 }
 
-* {
-  box-sizing: border-box;
+{
+box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  background: var(--cream);
-  color: var(--g);
-  font: 16px/1.65 "Segoe UI", Arial, sans-serif;
+margin: 0;
+background: var(--cream);
+color: var(--g);
+font: 16px/1.65 "Segoe UI", Arial, sans-serif;
 }
 
 a {
-  color: inherit;
+color: inherit;
 }
 
 a:focus-visible {
-  outline: 3px solid var(--gold);
-  outline-offset: 4px;
+outline: 3px solid var(--gold);
+outline-offset: 4px;
 }
 
 .wrap {
-  width: min(1180px, 90%);
-  margin: auto;
+width: min(1180px, 90%);
+margin: auto;
 }
 
 h1, h2, h3 {
-  font: 400 1em/1.12 Georgia, serif;
-  margin: 0;
+font: 400 1em/1.12 Georgia, serif;
+margin: 0;
 }
 
 p {
-  margin: 0 0 16px;
+margin: 0 0 16px;
 }
 
 .kicker {
-  font-size: 11px;
-  letter-spacing: 2.4px;
-  text-transform: uppercase;
-  font-weight: 700;
-  color: #83663e;
+font-size: 11px;
+letter-spacing: 2.4px;
+text-transform: uppercase;
+font-weight: 700;
+color: #83663e;
 }
 
 /* NAVIGATION */
 
 nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-  min-height: 78px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 24px;
+min-height: 78px;
 }
 
 .logo {
-  font: 27px Georgia, serif;
-  text-decoration: none;
+font: 27px Georgia, serif;
+text-decoration: none;
 }
 
 .logo small {
-  font: 11px Arial, sans-serif;
-  letter-spacing: 1px;
+font: 11px Arial, sans-serif;
+letter-spacing: 1px;
 }
 
 .navlinks {
-  display: flex;
-  align-items: center;
-  gap: 27px;
-  flex-wrap: wrap;
+display: flex;
+align-items: center;
+gap: 27px;
+flex-wrap: wrap;
 }
 
 .navlinks a {
-  font-size: 13px;
-  text-decoration: none;
-  font-weight: 600;
+font-size: 13px;
+text-decoration: none;
+font-weight: 600;
 }
 
 .navlinks a[aria-current] {
-  border-bottom: 1px solid var(--gold);
+border-bottom: 1px solid var(--gold);
 }
 
 .btn {
-  display: inline-block;
-  padding: 12px 20px;
-  background: var(--g);
-  color: white;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: 700;
-  border: 1px solid var(--g);
+display: inline-block;
+padding: 12px 20px;
+background: var(--g);
+color: white;
+text-decoration: none;
+font-size: 13px;
+font-weight: 700;
+border: 1px solid var(--g);
 }
 
 .quiet {
-  font-size: 13px;
-  text-decoration: none;
-  border-bottom: 1px solid var(--gold);
-  padding-bottom: 4px;
-  font-weight: 600;
+font-size: 13px;
+text-decoration: none;
+border-bottom: 1px solid var(--gold);
+padding-bottom: 4px;
+font-weight: 600;
 }
 
 /* HERO */
 
 .dark,
 .hero {
-  background: var(--deep);
-  color: var(--cream);
+background: var(--deep);
+color: var(--cream);
 }
 
 .dark .kicker,
 .hero .kicker {
-  color: #e0c491;
+color: #e0c491;
 }
 
 .hero-grid {
-  display: grid;
-  grid-template-columns: 1.2fr .8fr;
-  gap: 60px;
-  align-items: center;
-  padding: 65px 0;
+display: grid;
+grid-template-columns: 1.2fr .8fr;
+gap: 60px;
+align-items: center;
+padding: 65px 0;
 }
 
 .hero h1 {
-  font-size: clamp(44px, 5.6vw, 82px);
-  letter-spacing: -3px;
-  margin: 20px 0 0;
+font-size: clamp(44px, 5.6vw, 82px);
+letter-spacing: -3px;
+margin: 20px 0 0;
 }
 
 .hero h1 em {
-  color: #d8bd8c;
+color: #d8bd8c;
 }
 
 .hero p,
 .dark p {
-  color: #d7dfd8;
+color: #d7dfd8;
 }
 
 .hero-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  margin-top: 22px;
+display: flex;
+flex-wrap: wrap;
+gap: 18px;
+margin-top: 22px;
 }
 
 /* SHARED SECTION STYLING */
 
 .section {
-  padding: 54px 0;
+padding: 54px 0;
 }
 
 .heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: 24px;
-  margin-bottom: 26px;
+display: flex;
+justify-content: space-between;
+align-items: end;
+gap: 24px;
+margin-bottom: 26px;
 }
 
 h2 {
-  font-size: clamp(32px, 4vw, 50px);
-  letter-spacing: -1px;
-  margin: 10px 0 16px;
+font-size: clamp(32px, 4vw, 50px);
+letter-spacing: -1px;
+margin: 10px 0 16px;
 }
 
 h3 {
-  font-size: 29px;
-  margin: 12px 0;
+font-size: 29px;
+margin: 12px 0;
 }
-
 
 .hero h1{font-size:clamp(42px,5.3vw,75px);letter-spacing:-.04em;margin:22px 0}
 .hero p{font-size:18px;max-width:52ch;margin-bottom:26px}
@@ -195,14 +195,14 @@ small,.muted{color:var(--muted);font-size:14px}
 .pill{font-size:13px;background:#dce8dd;padding:4px 12px;border-radius:20px;font-weight:600}
 .off{background:#eee1cc;color:#65431b}
 button{cursor:pointer;font:inherit}
-.btn:hover{background:#365745}
-:focus-visible{outline:3px solid #b98336;outline-offset:4px}
+.btn
+
 #report{font-size:15px;color:var(--g);margin:14px 0 0}
 .sage{background:#e5e9df}
 .split,.steps{display:grid;grid-template-columns:2fr 3fr;gap:clamp(24px,5vw,72px)}
 .steps{grid-template-columns:repeat(3,1fr);gap:32px;margin-top:28px}
 article{padding-top:20px;border-top:1px solid #a4b2a4}
-article p,.split p:last-child{margin-bottom:0}
+article p,.split p
 .split p{font-size:17px}
 footer{padding:42px 0}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
@@ -215,33 +215,34 @@ nav{align-items:start;flex-direction:column;padding:18px 0;gap:14px}
 h2{margin-bottom:6px}
 }
 </style>
+
 </head>
 <body>
 <header>
 
   <nav class="wrap" aria-label="Main navigation">
 
-    <a class="logo" href="index.html">
-      Rosetta Lilly <small>MS, MA</small>
-    </a>
+<a class="logo" href="index.html">
+  Rosetta Lilly <small>MS, MA</small>
+</a>
 
-    <div class="navlinks">
+<div class="navlinks">
 
-      <a href="index.html">Home</a>
+  <a href="index.html">Home</a>
 
-      <a href="about.html">About</a>
+  <a href="about.html">About</a>
 
-      <a href="portfolio.html" aria-current="location">
-        Portfolio
-      </a>
+  <a href="portfolio.html" aria-current="location">
+    Portfolio
+  </a>
 
-      <a href="expertise.html">Expertise</a>
+  <a href="expertise.html">Expertise</a>
 
-      <a class="btn" href="contact.html">
-        Contact
-      </a>
+  <a class="btn" href="contact.html">
+    Contact
+  </a>
 
-    </div>
+</div>
 
   </nav>
 
@@ -251,12 +252,58 @@ h2{margin-bottom:6px}
 <section class="hero">
 <div class="wrap hero-grid">
 <div>
-<div class="kicker">05 / Technology leadership</div>
-<h1>Building a <em>student CRM</em> from the ground up</h1>
-<p>Two siblings can share a parent, an email address, and a phone number. What should happen when one student leaves and the other stays?</p>
-<p>That question shaped how I designed the database and tested the portal. Try the example to see the rule in action.</p>
-<a class="quiet" href="portfolio.html#crm-development">← Back to portfolio</a>
+<div class="kicker">05 / Independent project · In development</div>
+<h1>One system for <em>student services</em> and billing</h1>
+<p>I am building a CRM and student management system from the ground up. It will take staff from a family’s first inquiry through enrollment, advising, progress reviews, and billing.</p>
+<p>I decide how the records fit together, design the screens, and test the workflows. I use AI to help write and troubleshoot the code.</p>
+<a class="quiet" href="#family">Follow a family through the system ↓</a>
 </div>
+<aside class="panel">
+<div class="kicker">System overview</div>
+<h2>What I am building</h2>
+<div class="row"><strong>Prospects &amp; contacts</strong><span class="pill">Working prototype</span></div>
+<div class="row"><strong>Enrollment &amp; student records</strong><span class="pill off">Planned workflow</span></div>
+<div class="row"><strong>Scheduling &amp; session notes</strong><span class="pill off">Planned workflow</span></div>
+<div class="row"><strong>Assessments &amp; progress</strong><span class="pill off">Planned workflow</span></div>
+<div class="row"><strong>Billing &amp; payments</strong><span class="pill off">Planned workflow</span></div>
+</aside></div>
+</section>
+<section class="section wrap split">
+<div><div class="kicker">Project leadership</div><h2>What belongs to a student, and what belongs to a family?</h2></div>
+<div><p>A parent might call once about two children, schedule separate meetings for them, and pay for both with one payment. I used that scenario to decide how to organize the system.</p>
+<p>I gave each student a unique ID and linked family contacts to those records. That lets staff update a shared contact once while keeping each student’s goals, meeting history, and progress separate.</p>
+<p>I started with the directory because every later step depends on finding the right student. The prototype supports intake, linked contacts, duplicate warnings, status filters, and archiving.</p></div>
+</section>
+<section id="family" class="section sage">
+<div class="wrap">
+<div class="kicker">Workflow walkthrough / Fictional family</div>
+<h2>Following Alex and Sam Reed</h2>
+<p>This example shows how the pieces will work together. The amounts and records are fictional.</p>
+<div class="steps">
+<article><div class="kicker">01 / Inquiry</div><h3>One call, two students</h3><p>Morgan asks about services for Alex and Sam. The portal flags a matching email address. Staff can check the contact, link both siblings, and follow up on each inquiry separately.</p></article>
+<article><div class="kicker">02 / Enrollment</div><h3>Different starting points</h3><p>Alex is ready to enroll. Sam needs another conversation. I want staff to carry Alex’s existing information into enrollment without retyping it or changing Sam’s status.</p></article>
+<article><div class="kicker">03 / Advising</div><h3>Individual plans</h3><p>Once both students enroll, Alex needs a college application roadmap and Sam needs career exploration. Each plan will connect assessment results to goals, resources, and next steps.</p></article>
+<article><div class="kicker">04 / Scheduling</div><h3>Separate appointments</h3><p>The scheduling workflow will account for the student’s and consultant’s time zones. Each meeting and its notes will stay with the student who attended.</p></article>
+<article><div class="kicker">05 / Progress</div><h3>Prepare for the next visit</h3><p>Before meeting Alex, a consultant should be able to see which applications are complete, what is overdue, and what they agreed to discuss next.</p></article>
+<article><div class="kicker">06 / Billing</div><h3>One family payment</h3><p>Morgan wants to pay for both students at once. The billing design needs to show which charges the payment covers and how much each student still owes.</p></article>
+</div></div></section>
+<section class="section wrap split">
+<div><div class="kicker">Billing design / Interactive example</div><h2>How should one payment cover two balances?</h2>
+<p>Try a partial payment. In this illustration, Morgan directs $100 to Alex and $50 to Sam. The two allocations must add up to the payment, and the remaining balances must match the family total.</p>
+<p class="muted">This is a design example. No money moves and no information is saved.</p></div>
+<div class="panel" style="background:#e5e9df">
+<div class="kicker">Reed family / Sample balances</div>
+<div class="row"><strong>Alex · Advising</strong><span id="aDue">$120</span></div>
+<div class="row"><strong>Sam · Assessment</strong><span id="sDue">$80</span></div>
+<div class="row"><strong>Family balance</strong><strong id="total">$200</strong></div>
+<button type="button" class="btn" id="pay">Apply $150 sample payment</button>
+<p id="receipt" role="status" style="margin-top:14px">No payment applied.</p>
+</div></section>
+<section class="section sage">
+<div class="wrap split">
+<div><div class="kicker">Quality assurance / Prototype</div><h2>The test that caught a problem</h2>
+<p>When I archived one student during testing, both siblings disappeared from the active list. I corrected the workflow so it used the selected student’s ID, then repeated the test and confirmed that the sibling stayed active.</p>
+<p>Try the corrected behavior here. The example runs entirely in your browser.</p></div>
 <section class="panel" aria-labelledby="demo-title">
 <div class="kicker">Interactive example / Fictional data</div>
 <h2 id="demo-title">One family, two students</h2>
@@ -267,42 +314,27 @@ h2{margin-bottom:6px}
 <p id="report" role="status">Alex is taking a break. Archive Alex and check what happens to Sam.</p>
 <noscript>Enable JavaScript to try this example.</noscript>
 </section>
-</div>
-</section>
+</div></section>
 <section class="section wrap split">
-<div><div class="kicker">Independent project / In development</div>
-<h2>Where I started</h2></div>
-<div><p>I wanted staff to enter a family’s contact information once and still manage each student separately. I mapped the steps from an initial inquiry to follow-up, then decided which details belonged to the student and which belonged to a shared contact.</p>
-<p>I lead the project from planning through testing. I write the requirements, design the database, build the forms, and decide whether each feature works well enough to move forward.</p></div>
-</section>
-<section class="section sage">
-<div class="wrap">
-<div class="kicker">Design decisions</div>
-<h2>How the intake process works</h2>
-<div class="steps">
-<article><div class="kicker">01 / Records</div><h3>Start with the student</h3><p>Each student gets a unique ID. A parent can be linked to more than one student, while each student keeps a separate inquiry status and history.</p></article>
-<article><div class="kicker">02 / Intake</div><h3>Check as staff type</h3><p>I replaced a separate search step with a check for matching names, phone numbers, and email addresses. Staff can review a possible match before saving a record.</p></article>
-<article><div class="kicker">03 / Follow-up</div><h3>Keep changes reversible</h3><p>Staff can archive an inactive inquiry and restore it later. That lets them pick up where they left off if a student returns.</p></article>
-</div></div>
-</section>
-<section class="section wrap split">
-<div><div class="kicker">Quality assurance</div><h2>The test that caught a problem</h2></div>
-<div><p><strong>What I found.</strong> When I archived one student during testing, both siblings disappeared from the active list. The action had affected the whole family.</p>
-<p><strong>What I changed.</strong> I narrowed the archive action to the selected student’s ID. Then I repeated the test with two students linked to the same contact and confirmed that the second student stayed active.</p>
-<p><strong>What I learned.</strong> Testing with one student per family would have missed the problem. Now I include shared contacts when I check changes to student records.</p></div>
-</section>
-<section class="section sage">
-<div class="wrap split"><div><div class="kicker">AI-assisted development</div><h2>How I use AI</h2></div>
-<div><p>I use ChatGPT to draft JavaScript and SQL and help troubleshoot unexpected results. Before I try a suggested change, I spell out what should happen and what should stay the same. In the sibling example, that meant checking both student records after a single action.</p>
-<p><strong>Tools</strong> · Supabase, PostgreSQL, GitHub, HTML, CSS, JavaScript, and ChatGPT</p></div></div>
-</section>
-<section class="section wrap split"><div><div class="kicker">Project status</div><h2>What comes next</h2></div>
-<div><p>The working prototype includes student intake, linked contacts, duplicate warnings, and a searchable directory. Staff can filter inquiries by status and archive or restore individual records.</p>
-<p>I am planning scheduling, assessments, individual roadmaps, progress tracking, and payments. One question I will revisit is how a single family payment can cover several students while keeping each student’s progress separate.</p>
-<a class="quiet" href="portfolio.html#crm-development">← Return to portfolio</a></div>
+<div><div class="kicker">Development process</div><h2>Where AI fits into my work</h2></div>
+<div><p>I define the rule before I ask ChatGPT to draft JavaScript or SQL. For the archive feature, I wrote down what should change for Alex and what should stay the same for Sam. I tested both records after the change.</p>
+<p>I am using that same approach to plan billing tests. For a partial payment, I need to check the amount credited to each student, the remaining family balance, and what happens if staff enter the payment twice.</p>
+<p><strong>Tools</strong> · Supabase, PostgreSQL, SQL, JavaScript, HTML, CSS, GitHub, and ChatGPT</p>
+<a class="quiet" href="portfolio.html#crm-development">← Back to portfolio</a></div>
 </section>
 </main>
 <script>
+const pay=document.getElementById('pay');
+let applied=false;
+pay.addEventListener('click',()=>{
+ applied=!applied;
+ const alexDue=120-(applied?100:0), samDue=80-(applied?50:0);
+ document.getElementById('aDue').textContent='$'+alexDue;
+ document.getElementById('sDue').textContent='$'+samDue;
+ document.getElementById('total').textContent='$'+(alexDue+samDue);
+ document.getElementById('receipt').textContent=applied?'Applied $100 to Alex and $50 to Sam. The family owes $50.':'No payment applied.';
+ pay.textContent=applied?'Reset example':'Apply $150 sample payment';
+});
 const action = document.getElementById('toggle');
 const alex = document.getElementById('alex');
 const report = document.getElementById('report');
@@ -319,34 +351,34 @@ action.addEventListener('click', () => {
 
   <div class="wrap">
 
-    <div class="foot">
+<div class="foot">
 
-      <div>
+  <div>
 
-        <div class="kicker">
-          Get in touch
-        </div>
-
-        <h2>
-          Let us connect.
-        </h2>
-
-      </div>
-
-      <a class="btn" href="contact.html">
-
-        Contact me &rarr;
-
-      </a>
-
+    <div class="kicker">
+      Get in touch
     </div>
 
-    <div class="copyright">
+    <h2>
+      Let us connect.
+    </h2>
 
-      &copy; 2026 Rosetta Lilly |
-      Professional Portfolio
+  </div>
 
-    </div>
+  <a class="btn" href="contact.html">
+
+    Contact me &rarr;
+
+  </a>
+
+</div>
+
+<div class="copyright">
+
+  &copy; 2026 Rosetta Lilly |
+  Professional Portfolio
+
+</div>
 
   </div>
 
