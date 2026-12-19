@@ -968,46 +968,134 @@ footer {
 
   <!-- AI-ASSISTED CRM DEVELOPMENT -->
 
-<section class="section" id="crm-development">
+<style>
+.crm-feature {
+  width: min(1180px, 90%);
+  margin: -20px auto 54px;
+  background: #e5e9df;
+  padding: 42px;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
 
-  <div class="wrap">
+.crm-feature h3 {
+  font-size: clamp(28px, 3vw, 38px);
+  margin: 12px 0 18px;
+}
 
-    <a class="case" href="crm-development.html"
-       style="display:block;">
+.crm-status {
+  display: inline-block;
+  background: #d4ddcf;
+  color: #243b32;
+  padding: 5px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
 
-      <div class="kicker">
-        05 / Technology Leadership / AI Integration
-      </div>
+.crm-responsibilities {
+  border-left: 1px solid #bcc8b8;
+  padding-left: 36px;
+}
 
-      <h3>
-        AI-Assisted CRM &amp; Student Management System
-      </h3>
+.crm-responsibilities h4 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 400;
+  margin: 0 0 16px;
+}
 
-      <div class="result">
-        Independent Project | In Development
-      </div>
+.crm-responsibilities ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
 
-      <p>
-        Leading the development of a custom student
-        management system from the ground up, from
-        identifying business needs and designing
-        database structures to building workflows
-        and testing functionality.
-      </p>
+.crm-responsibilities li {
+  padding: 10px 0;
+  border-bottom: 1px solid #cbd4c6;
+  font-size: 15px;
+}
 
-      <p>
-        Using generative AI throughout the development
-        process to assist with coding, troubleshooting
-        and automation while maintaining responsibility
-        for technical decisions, usability and quality
-        assurance.
-      </p>
+.crm-responsibilities li:last-child {
+  border-bottom: none;
+}
 
-      <span class="quiet">
-        View case study &rarr;
-      </span>
+.crm-responsibilities li::before {
+  content: "✓";
+  color: #49634e;
+  font-weight: bold;
+  margin-right: 10px;
+}
 
+@media (max-width: 800px) {
+  .crm-feature {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 26px;
+    margin-top: 0;
+  }
+
+  .crm-responsibilities {
+    border-left: none;
+    border-top: 1px solid #bcc8b8;
+    padding-left: 0;
+    padding-top: 24px;
+  }
+}
+</style>
+
+<section class="crm-feature" id="crm-development">
+
+  <div>
+
+    <div class="kicker">
+      05 / Technology Leadership / AI Integration
+    </div>
+
+    <h3>
+      AI-Assisted CRM &amp; Student Management System
+    </h3>
+
+    <div class="crm-status">
+      Independent Project | In Development
+    </div>
+
+    <p>
+      I am building a custom student management
+      system from the ground up to simplify
+      administrative processes and manage the
+      student experience from initial inquiry
+      through ongoing academic support.
+    </p>
+
+    <p>
+      I use generative AI to assist with development
+      while managing the project requirements,
+      database design, testing and technical
+      decisions.
+    </p>
+
+    <a class="btn" href="crm-development.html">
+      View case study &rarr;
     </a>
+
+  </div>
+
+  <div class="crm-responsibilities">
+
+    <h4>Project Responsibilities</h4>
+
+    <ul>
+      <li>Project Planning &amp; Management</li>
+      <li>Business Process Analysis</li>
+      <li>Database &amp; Workflow Design</li>
+      <li>AI-Assisted Application Development</li>
+      <li>Functional &amp; Usability Testing</li>
+      <li>Quality Assurance &amp; Troubleshooting</li>
+    </ul>
 
   </div>
 
